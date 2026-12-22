@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语解放 - 英语教育革新战略</title>
+    <meta name="description" content="为革新英语教育构建高品质音源环境的战略 - 最大限度提升发音学习与AI学习效果">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mp3-free.org/zh/english.html">
+    <meta property="og:title" content="英语解放 - 英语教育革新战略">
+    <meta property="og:description" content="英语教育数字音源质量监管政策提案 - 优化WAV学习环境">
+    <meta property="og:image" content="https://mp3-free.org/docs/english/Slide1.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://mp3-free.org/english">
+    <meta property="twitter:title" content="英语解放 - 英语教育革新战略">
+    <meta property="twitter:description" content="英语教育数字音源质量监管政策提案 - 优化WAV学习环境">
+    <meta property="twitter:image" content="https://mp3-free.org/docs/english/Slide1.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #ffffff;
+            color: #1a202c;
+            line-height: 1.7;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #1925FA 0%, #005A9C 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-gradient::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 15s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(0, 90, 156, 0.1);
+            transition: all 0.3s ease;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 70px rgba(0, 90, 156, 0.15);
+        }
+
+        .section-title {
+            color: #005A9C;
+            font-weight: 900;
+        }
+
+        .policy-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-weight: 700;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+        }
+
+        .badge-defense {
+            background: linear-gradient(135deg, #2C5F2D 0%, #1A472A 100%);
+            color: white;
+        }
+
+        .badge-sports {
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            color: #1a202c;
+        }
+
+        .badge-public {
+            background: linear-gradient(135deg, #E53E3E 0%, #C53030 100%);
+            color: white;
+        }
+
+        .badge-education {
+            background: linear-gradient(135deg, #4299E1 0%, #3182CE 100%);
+            color: white;
+        }
+
+        .badge-parliament {
+            background: linear-gradient(135deg, #805AD5 0%, #6B46C1 100%);
+            color: white;
+        }
+
+        .key-stat {
+            background: linear-gradient(135deg, #FFF5F5 0%, #FED7D7 100%);
+            border-left: 5px solid #E53E3E;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            margin: 1rem 0;
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, #1925FA 0%, #005A9C 100%);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(25, 37, 250, 0.3);
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(25, 37, 250, 0.4);
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #EBF8FF 0%, #BEE3F8 100%);
+            border-left: 5px solid #3182CE;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            margin: 1.5rem 0;
+        }
+
+        blockquote {
+            border-left: 5px solid #005A9C;
+            padding-left: 1.5rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+            color: #2d3748;
+            background: rgba(0, 90, 156, 0.05);
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* 이미지 갤러리 슬라이더 */
+        .gallery-container {
+            position: relative;
+            width: 100%;
+            max-height: 600px;
+            margin: 2rem 0;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            background: #f8f9fa;
+        }
+
+        .gallery-slider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+            height: 600px;
+        }
+
+        .gallery-slide {
+            width: 100%;
+            min-width: 100%;
+            max-width: 100%;
+            flex-shrink: 0;
+            flex-grow: 0;
+            flex-basis: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+        }
+
+        .gallery-slide img {
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-container {
+                max-height: 400px;
+            }
+
+            .gallery-slider {
+                height: 400px;
+            }
+        }
+
+        .gallery-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 1rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            z-index: 10;
+        }
+
+        .gallery-nav:hover {
+            background: rgba(0, 0, 0, 0.7);
+        }
+
+        .gallery-nav.prev {
+            left: 0;
+        }
+
+        .gallery-nav.next {
+            right: 0;
+        }
+
+        .gallery-dots {
+            position: absolute;
+            bottom: 1rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 0.5rem;
+            z-index: 10;
+        }
+
+        .gallery-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-dot.active {
+            background: white;
+            transform: scale(1.3);
+        }
+
+        .gallery-counter {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            z-index: 10;
+        }
+
+        .gallery-autoplay-controls {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            z-index: 10;
+        }
+
+        .autoplay-btn {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            border: none;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s ease;
+        }
+
+        .autoplay-btn:hover {
+            background: rgba(0, 0, 0, 0.9);
+        }
+
+        .autoplay-btn.playing {
+            background: rgba(25, 37, 250, 0.8);
+        }
+
+        .speed-selector {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            border: none;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .speed-selector:hover {
+            background: rgba(0, 0, 0, 0.9);
+        }
+
+        @media (max-width: 768px) {
+            .gallery-nav {
+                padding: 0.5rem;
+            }
+
+            .gallery-autoplay-controls {
+                flex-direction: column;
+                gap: 0.25rem;
+            }
+
+            .speed-selector {
+                font-size: 0.75rem;
+                padding: 0.25rem 0.5rem;
+            }
+
+            .autoplay-btn {
+                padding: 0.4rem;
+            }
+        }
+    </style>
+    <!-- Vercel Web Analytics -->
+    <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+    <style>
+        nav a, nav button { white-space: nowrap; }
+        a.enhanced-btn { display: inline-block; max-width: 100%; }
+        @media (min-width: 768px) and (max-width: 1439px) {
+            nav .max-w-7xl > .flex > .hidden { gap: 2px; }
+            nav .max-w-7xl > .flex > .hidden > * { margin-left: 0 !important; font-size: 12px; padding-left: 6px; padding-right: 6px; }
+            nav .max-w-7xl > .flex > a { font-size: 16px; }
+        }
+        @media (min-width: 768px) and (max-width: 1023px) {
+            nav .max-w-7xl > .flex { flex-wrap: wrap; }
+            nav .max-w-7xl > .flex > .hidden { flex-wrap: wrap; row-gap: 4px; }
+        }
+        @media (max-width: 767px) {
+            a.enhanced-btn { font-size: 15px; padding: 14px 22px; }
+            nav .max-w-7xl > .flex { flex-wrap: wrap; row-gap: 6px; }
+            nav .text-2xl, nav a.text-xl { white-space: normal; font-size: 17px; line-height: 1.25; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>html body, body * { font-family: 'Noto Sans SC','PingFang SC','Microsoft YaHei', sans-serif !important; }</style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full shadow-lg z-50" style="background: #1925FA; backdrop-filter: blur(10px);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-3">
+                    <a href="/zh/" class="text-white hover:bg-white hover:bg-opacity-10 p-2 rounded-lg transition-all flex items-center justify-center" title="返回首页">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                        </svg>
+                    </a>
+                    <span class="text-white font-black text-xl">英语解放运动本部</span>
+                </div>
+                <div class="hidden md:flex space-x-4">
+                    <a href="/zh/" class="nav-link">首页</a>
+                    <a href="/zh/policy.html" class="nav-link bg-white bg-opacity-20">政策提案</a>
+                    <a href="/zh/policy.html#parliament" class="nav-link">🏛️ 国会</a>
+                    <a href="/zh/policy.html#education" class="nav-link">📚 教育</a>
+                    <a href="/zh/policy.html#public" class="nav-link">🏢 公共</a>
+                    <a href="/zh/policy.html#sports" class="nav-link">🏅 体育</a>
+                    <a href="/zh/policy.html#defense" class="nav-link">🛡️ 国防</a>
+                    <a href="#english-liberation" class="nav-link">🌏 英语解放</a>
+                    <a href="/zh/#expert" class="nav-link">专家意见</a>
+                    <a href="/zh/#comparison" class="nav-link">对比</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-white p-2">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-blue-900">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="/zh/" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">首页</a>
+                <a href="/zh/policy.html" class="block px-3 py-2 text-white bg-blue-800 rounded">政策提案</a>
+                <a href="/zh/policy.html#parliament" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🏛️ 国会</a>
+                <a href="/zh/policy.html#education" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">📚 教育</a>
+                <a href="/zh/policy.html#public" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🏢 公共</a>
+                <a href="/zh/policy.html#sports" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🏅 体育</a>
+                <a href="/zh/policy.html#defense" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🛡️ 国防</a>
+                <a href="#english-liberation" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🌏 英语解放</a>
+                <a href="/zh/#expert" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">专家意见</a>
+                <a href="/zh/#comparison" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">对比</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient flex items-center justify-center relative pt-20 md:pt-32 py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-black text-white mb-6"> 数字音源监管与<br>听觉环境改善政策提案 </h1>
+            <p class="text-xl md:text-2xl text-white text-opacity-90 mb-8 max-w-3xl mx-auto"> 国会、教育、公共、体育、国防、英语解放六大核心领域<br> 解决0.087秒反应延迟与三角肌肌力下降问题 </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="/zh/policy.html#parliament" class="policy-badge badge-parliament cursor-pointer hover:scale-110 transition-transform">🏛️ 国会</a>
+                <a href="/zh/policy.html#education" class="policy-badge badge-education cursor-pointer hover:scale-110 transition-transform">📚 教育</a>
+                <a href="/zh/policy.html#public" class="policy-badge badge-public cursor-pointer hover:scale-110 transition-transform">🏢 公共</a>
+                <a href="/zh/policy.html#sports" class="policy-badge badge-sports cursor-pointer hover:scale-110 transition-transform">🏅 体育</a>
+                <a href="/zh/policy.html#defense" class="policy-badge badge-defense cursor-pointer hover:scale-110 transition-transform">🛡️ 国防</a>
+                <a href="#english-liberation" class="policy-badge badge-parliament cursor-pointer hover:scale-110 transition-transform">🌏 英语解放</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Hero Section -->
+    <section class="hero-gradient py-20 md:py-32 relative overflow-hidden" style="margin-top: 64px;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center">
+                <span class="policy-badge badge-parliament mb-6 inline-block text-lg">🌏 英语解放</span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6"> 英语解放 - 英语教育革新战略 </h1>
+                <p class="text-xl md:text-2xl text-white text-opacity-90 mb-8 max-w-3xl mx-auto"> 为革新英语教育构建高品质音源环境的战略 - 最大限度提升发音学习与AI学习效果 </p>
+                <a href="/zh/policy.html" class="download-btn inline-block"> 📋 查看全部政策 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="py-16 bg-gradient-to-b from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<section id="english-liberation" class="mb-16">
+                <div class="glass-card">
+                    <span class="policy-badge badge-parliament">🌏 英语解放</span>
+                    <h2 class="text-3xl md:text-4xl font-black mb-6 section-title"> 为革新韩国英语教育<br>构建高品质音源环境的战略 </h2>
+
+                    <!-- 핵심 요약 -->
+                    <div class="bg-purple-50 border-l-4 border-purple-600 p-6 mb-8 rounded-r-lg">
+                        <h3 class="text-xl font-bold text-purple-900 mb-3">📌 核心摘要</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-purple-600 mr-2">•</span>
+                                <span><strong>听力考试的陷阱</strong> - 韩国高考、托业、托福等考试中低品质音源造成的不公平</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-purple-600 mr-2">•</span>
+                                <span><strong>阻碍发音学习</strong> - 无法识别细微的发音差异和语感</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-purple-600 mr-2">•</span>
+                                <span><strong>AI学习的局限</strong> - 语音识别（STT）准确率下降，导致学习效果减半</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 상세 설명 -->
+                    <div class="bg-white border border-purple-200 p-6 mb-8 rounded-lg">
+                        <p class="text-gray-800 leading-relaxed"> 英语学习的核心，是分辨准确发音和微妙语感的能力。然而，MP3等有损压缩音源会删除高频段，使“s”与“th”、“l”与“r”之类的细微发音差异变得模糊。在韩国高考英语听力考试中，0.087秒的反应延迟会让考生错过下一句话；在基于AI语音识别的学习中，则会使学习者无法获得准确的反馈。高品质无损音源是保障英语教育公平与效率的必备基础设施。 </p>
+                    </div>
+
+                    <!-- 이미지 갤러리 -->
+                    <div class="gallery-container" id="gallery-english-liberation">
+                        <div class="gallery-autoplay-controls">
+                            <button class="autoplay-btn" onclick="toggleAutoplay('gallery-english-liberation')" id="autoplay-btn-english-liberation">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </button>
+                            <select class="speed-selector" onchange="changeSpeed('gallery-english-liberation', this.value)">
+                                <option value="3000">3秒</option>
+                                <option value="5000" selected>5秒</option>
+                                <option value="7000">7秒</option>
+                                <option value="10000">10秒</option>
+                                <option value="30000">30秒</option>
+                                <option value="60000">1分钟</option>
+                                <option value="120000">2分钟</option>
+                            </select>
+                        </div>
+                        <div class="gallery-counter">
+                            <span class="current-slide">1</span> / <span class="total-slides">15</span>
+                        </div>
+                        <button class="gallery-nav prev" onclick="changeSlide('gallery-english-liberation', -1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-slider">
+                            <div class="gallery-slide"><img src="/docs/english/Slide1.png" loading="lazy" alt="英语解放资料 1"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide2.png" loading="lazy" alt="英语解放资料 2"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide3.png" loading="lazy" alt="英语解放资料 3"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide4.png" loading="lazy" alt="英语解放资料 4"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide5.png" loading="lazy" alt="英语解放资料 5"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide6.png" loading="lazy" alt="英语解放资料 6"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide7.png" loading="lazy" alt="英语解放资料 7"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide8.png" loading="lazy" alt="英语解放资料 8"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide9.png" loading="lazy" alt="英语解放资料 9"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide10.png" loading="lazy" alt="英语解放资料 10"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide11.png" loading="lazy" alt="英语解放资料 11"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide12.png" loading="lazy" alt="英语解放资料 12"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide13.png" loading="lazy" alt="英语解放资料 13"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide14.png" loading="lazy" alt="英语解放资料 14"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide15.png" loading="lazy" alt="英语解放资料 15"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide16.png" loading="lazy" alt="英语解放资料 16"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide17.png" loading="lazy" alt="英语解放资料 17"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide18.png" loading="lazy" alt="英语解放资料 18"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide19.png" loading="lazy" alt="英语解放资料 19"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide20.png" loading="lazy" alt="英语解放资料 20"></div>
+                        </div>
+                        <button class="gallery-nav next" onclick="changeSlide('gallery-english-liberation', 1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-dots" id="dots-english-liberation"></div>
+                    </div>
+
+                    <blockquote class="text-lg"> “英语学习的成功始于听到准确的声音。高品质音源是保障公平教育机会的基础设施。” </blockquote>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">🎓 英语教育革新方案</h3>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">📝 考试公平性</h4>
+                            <ul class="space-y-2">
+                                <li>• 韩国高考英语听力考试提供高音质音源</li>
+                                <li>• 托业、托福等权威认证考试音质标准化</li>
+                                <li>• 模拟考试音源质量监管</li>
+                            </ul>
+                        </div>
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">🤖 AI学习环境</h4>
+                            <ul class="space-y-2">
+                                <li>• 提升语音识别（STT）准确率</li>
+                                <li>• 提高发音纠正系统的精度</li>
+                                <li>• 强制要求AI辅导老师使用高品质音源</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="key-stat">
+                        <h3 class="text-xl font-bold text-purple-600 mb-3">高品质音源的教育价值</h3>
+                        <p class="mb-2"><strong>发音分辨能力</strong>：能够识别细微的发音差异</p>
+                        <p class="mb-2"><strong>学习效率</strong>：减轻大脑疲劳，从而提升专注力</p>
+                        <p><strong>保障公平</strong>：为所有学习者提供平等的学习机会</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+<!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">WAV原音</h3>
+                    <p class="text-gray-400">通过改善数字音源质量保护国民健康权</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">快速链接</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/zh/" class="text-gray-400 hover:text-white">首页</a></li>
+                        <li><a href="/zh/policy.html#parliament" class="text-gray-400 hover:text-white">国会论坛</a></li>
+                        <li><a href="/zh/policy.html#education" class="text-gray-400 hover:text-white">教育领域</a></li>
+                        <li><a href="/zh/policy.html#sports" class="text-gray-400 hover:text-white">体育领域</a></li>
+                        <li><a href="/zh/policy.html#public" class="text-gray-400 hover:text-white">公共场所</a></li>
+                        <li><a href="/zh/policy.html#defense" class="text-gray-400 hover:text-white">国防领域</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">联系我们</h3>
+                    <p class="text-gray-400">欢迎提出政策建议及洽谈合作</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>© 2025 WAV原音. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Gallery functionality
+        const galleries = {};
+
+        function initGallery(galleryId) {
+            const gallery = document.getElementById(galleryId);
+            if (!gallery) return;
+
+            const slider = gallery.querySelector('.gallery-slider');
+            const slides = gallery.querySelectorAll('.gallery-slide');
+            const dotsContainer = document.getElementById('dots-' + galleryId.replace('gallery-', ''));
+            const currentSlideEl = gallery.querySelector('.current-slide');
+            const totalSlidesEl = gallery.querySelector('.total-slides');
+
+            galleries[galleryId] = {
+                currentIndex: 0,
+                totalSlides: slides.length,
+                slider: slider,
+                currentSlideEl: currentSlideEl,
+                totalSlidesEl: totalSlidesEl,
+                isPlaying: false,
+                intervalId: null,
+                speed: 5000
+            };
+
+            // Create dots
+            if (dotsContainer) {
+                for (let i = 0; i < slides.length; i++) {
+                    const dot = document.createElement('div');
+                    dot.className = 'gallery-dot';
+                    if (i === 0) dot.classList.add('active');
+                    dot.onclick = () => goToSlide(galleryId, i);
+                    dotsContainer.appendChild(dot);
+                }
+            }
+
+            totalSlidesEl.textContent = slides.length;
+        }
+
+        function changeSlide(galleryId, direction, fromAutoplay = false) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            // Stop autoplay if manually navigating
+            if (gallery.isPlaying && !fromAutoplay) {
+                toggleAutoplay(galleryId);
+            }
+
+            gallery.currentIndex += direction;
+
+            if (gallery.currentIndex < 0) {
+                gallery.currentIndex = gallery.totalSlides - 1;
+            } else if (gallery.currentIndex >= gallery.totalSlides) {
+                gallery.currentIndex = 0;
+            }
+
+            updateGallery(galleryId);
+        }
+
+        function goToSlide(galleryId, index) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            // Stop autoplay when clicking dots
+            if (gallery.isPlaying) {
+                toggleAutoplay(galleryId);
+            }
+
+            gallery.currentIndex = index;
+            updateGallery(galleryId);
+        }
+
+        function updateGallery(galleryId) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            const offset = -gallery.currentIndex * 100;
+            gallery.slider.style.transform = `translateX(${offset}%)`;
+            gallery.currentSlideEl.textContent = gallery.currentIndex + 1;
+
+            // Update dots
+            const dotsContainer = document.getElementById('dots-' + galleryId.replace('gallery-', ''));
+            if (dotsContainer) {
+                const dots = dotsContainer.querySelectorAll('.gallery-dot');
+                dots.forEach((dot, index) => {
+                    if (index === gallery.currentIndex) {
+                        dot.classList.add('active');
+                    } else {
+                        dot.classList.remove('active');
+                    }
+                });
+            }
+        }
+
+        function toggleAutoplay(galleryId) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            const btn = document.getElementById('autoplay-btn-' + galleryId.replace('gallery-', ''));
+            if (!btn) return;
+
+            if (gallery.isPlaying) {
+                // Stop autoplay
+                clearInterval(gallery.intervalId);
+                gallery.isPlaying = false;
+                btn.classList.remove('playing');
+                // Change to play icon
+                btn.innerHTML = `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>`;
+            } else {
+                // Start autoplay
+                gallery.isPlaying = true;
+                btn.classList.add('playing');
+                // Change to pause icon
+                btn.innerHTML = `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 9v6m4-6v6m7-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>`;
+
+                gallery.intervalId = setInterval(() => {
+                    changeSlide(galleryId, 1, true);
+                }, gallery.speed);
+            }
+        }
+
+        function changeSpeed(galleryId, speed) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            gallery.speed = parseInt(speed);
+
+            // If currently playing, restart with new speed
+            if (gallery.isPlaying) {
+                clearInterval(gallery.intervalId);
+                gallery.intervalId = setInterval(() => {
+                    changeSlide(galleryId, 1, true);
+                }, gallery.speed);
+            }
+        }
+
+        // Initialize all galleries
+        document.addEventListener('DOMContentLoaded', () => {
+            initGallery('gallery-parliament');
+            initGallery('gallery-education');
+            initGallery('gallery-sports');
+            initGallery('gallery-public');
+            initGallery('gallery-defense');
+            initGallery('gallery-english-liberation');
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+    <a href="/english.html" data-lang-switch style="position:fixed;left:12px;bottom:12px;z-index:2147483000;background:#111827;color:#fff;font:600 13px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.3);text-decoration:none">한국어</a>
+</body>
+</html>

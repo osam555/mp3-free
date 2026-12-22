@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教育领域 - 改善数字学习环境</title>
+    <meta name="description" content="教育领域数字音源质量监管政策提案 - 以高品质音源提升学习效率">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mp3-free.org/zh/education.html">
+    <meta property="og:title" content="教育领域 - 数字音源教育标准">
+    <meta property="og:description" content="教育领域数字音源质量监管政策提案 - 学习效率最优化">
+    <meta property="og:image" content="https://mp3-free.org/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_1.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://mp3-free.org/education">
+    <meta property="twitter:title" content="教育领域 - 数字音源教育标准">
+    <meta property="twitter:description" content="教育领域数字音源质量监管政策提案 - 学习效率最优化">
+    <meta property="twitter:image" content="https://mp3-free.org/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_1.webp">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #ffffff;
+            color: #1a202c;
+            line-height: 1.7;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #1925FA 0%, #005A9C 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-gradient::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 15s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(0, 90, 156, 0.1);
+            transition: all 0.3s ease;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 70px rgba(0, 90, 156, 0.15);
+        }
+
+        .section-title {
+            color: #005A9C;
+            font-weight: 900;
+        }
+
+        .policy-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-weight: 700;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+        }
+
+        .badge-defense {
+            background: linear-gradient(135deg, #2C5F2D 0%, #1A472A 100%);
+            color: white;
+        }
+
+        .badge-sports {
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            color: #1a202c;
+        }
+
+        .badge-public {
+            background: linear-gradient(135deg, #E53E3E 0%, #C53030 100%);
+            color: white;
+        }
+
+        .badge-education {
+            background: linear-gradient(135deg, #4299E1 0%, #3182CE 100%);
+            color: white;
+        }
+
+        .badge-parliament {
+            background: linear-gradient(135deg, #805AD5 0%, #6B46C1 100%);
+            color: white;
+        }
+
+        .key-stat {
+            background: linear-gradient(135deg, #FFF5F5 0%, #FED7D7 100%);
+            border-left: 5px solid #E53E3E;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            margin: 1rem 0;
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, #1925FA 0%, #005A9C 100%);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(25, 37, 250, 0.3);
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(25, 37, 250, 0.4);
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #EBF8FF 0%, #BEE3F8 100%);
+            border-left: 5px solid #3182CE;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            margin: 1.5rem 0;
+        }
+
+        blockquote {
+            border-left: 5px solid #005A9C;
+            padding-left: 1.5rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+            color: #2d3748;
+            background: rgba(0, 90, 156, 0.05);
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* 이미지 갤러리 슬라이더 */
+        .gallery-container {
+            position: relative;
+            width: 100%;
+            max-height: 600px;
+            margin: 2rem 0;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            background: #f8f9fa;
+        }
+
+        .gallery-slider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+            height: 600px;
+        }
+
+        .gallery-slide {
+            width: 100%;
+            min-width: 100%;
+            max-width: 100%;
+            flex-shrink: 0;
+            flex-grow: 0;
+            flex-basis: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+        }
+
+        .gallery-slide img {
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-container {
+                max-height: 400px;
+            }
+
+            .gallery-slider {
+                height: 400px;
+            }
+        }
+
+        .gallery-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 1rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            z-index: 10;
+        }
+
+        .gallery-nav:hover {
+            background: rgba(0, 0, 0, 0.7);
+        }
+
+        .gallery-nav.prev {
+            left: 0;
+        }
+
+        .gallery-nav.next {
+            right: 0;
+        }
+
+        .gallery-dots {
+            position: absolute;
+            bottom: 1rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 0.5rem;
+            z-index: 10;
+        }
+
+        .gallery-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-dot.active {
+            background: white;
+            transform: scale(1.3);
+        }
+
+        .gallery-counter {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            z-index: 10;
+        }
+
+        .gallery-autoplay-controls {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            z-index: 10;
+        }
+
+        .autoplay-btn {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            border: none;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s ease;
+        }
+
+        .autoplay-btn:hover {
+            background: rgba(0, 0, 0, 0.9);
+        }
+
+        .autoplay-btn.playing {
+            background: rgba(25, 37, 250, 0.8);
+        }
+
+        .speed-selector {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            border: none;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .speed-selector:hover {
+            background: rgba(0, 0, 0, 0.9);
+        }
+
+        @media (max-width: 768px) {
+            .gallery-nav {
+                padding: 0.5rem;
+            }
+
+            .gallery-autoplay-controls {
+                flex-direction: column;
+                gap: 0.25rem;
+            }
+
+            .speed-selector {
+                font-size: 0.75rem;
+                padding: 0.25rem 0.5rem;
+            }
+
+            .autoplay-btn {
+                padding: 0.4rem;
+            }
+        }
+    </style>
+    <!-- Vercel Web Analytics -->
+    <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+    <style>
+        nav a, nav button { white-space: nowrap; }
+        a.enhanced-btn { display: inline-block; max-width: 100%; }
+        @media (min-width: 768px) and (max-width: 1439px) {
+            nav .max-w-7xl > .flex > .hidden { gap: 2px; }
+            nav .max-w-7xl > .flex > .hidden > * { margin-left: 0 !important; font-size: 12px; padding-left: 6px; padding-right: 6px; }
+            nav .max-w-7xl > .flex > a { font-size: 16px; }
+        }
+        @media (min-width: 768px) and (max-width: 1023px) {
+            nav .max-w-7xl > .flex { flex-wrap: wrap; }
+            nav .max-w-7xl > .flex > .hidden { flex-wrap: wrap; row-gap: 4px; }
+        }
+        @media (max-width: 767px) {
+            a.enhanced-btn { font-size: 15px; padding: 14px 22px; }
+            nav .max-w-7xl > .flex { flex-wrap: wrap; row-gap: 6px; }
+            nav .text-2xl, nav a.text-xl { white-space: normal; font-size: 17px; line-height: 1.25; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>html body, body * { font-family: 'Noto Sans SC','PingFang SC','Microsoft YaHei', sans-serif !important; }</style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full shadow-lg z-50" style="background: #1925FA; backdrop-filter: blur(10px);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="/zh/" class="text-white font-black text-xl">英语解放运动本部</a>
+                </div>
+                <div class="hidden md:flex space-x-4">
+                    <a href="/zh/" class="nav-link">首页</a>
+                    <a href="/zh/policy.html" class="nav-link bg-white bg-opacity-20">政策提案</a>
+                    <a href="#parliament" class="nav-link">🏛️ 国会</a>
+                    <a href="#education" class="nav-link">📚 教育</a>
+                    <a href="#public" class="nav-link">🏢 公共</a>
+                    <a href="#sports" class="nav-link">🏅 体育</a>
+                    <a href="#defense" class="nav-link">🛡️ 国防</a>
+                    <a href="#english-liberation" class="nav-link">🌏 英语解放</a>
+                    <a href="/zh/#expert" class="nav-link">专家意见</a>
+                    <a href="/zh/#comparison" class="nav-link">对比</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-white p-2">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-blue-900">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="/zh/" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">首页</a>
+                <a href="/zh/policy.html" class="block px-3 py-2 text-white bg-blue-800 rounded">政策提案</a>
+                <a href="#parliament" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🏛️ 国会</a>
+                <a href="#education" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">📚 教育</a>
+                <a href="#public" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🏢 公共</a>
+                <a href="#sports" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🏅 体育</a>
+                <a href="#defense" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🛡️ 国防</a>
+                <a href="#english-liberation" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🌏 英语解放</a>
+                <a href="/zh/#expert" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">专家意见</a>
+                <a href="/zh/#comparison" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">对比</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient flex items-center justify-center relative pt-20 md:pt-32 py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-black text-white mb-6"> 数字音源监管及<br>听觉环境改善政策提案 </h1>
+            <p class="text-xl md:text-2xl text-white text-opacity-90 mb-8 max-w-3xl mx-auto"> 国会·教育·公共·体育·国防·英语解放六大核心领域<br> 解决0.087秒反应延迟与三角肌肌力下降问题 </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#parliament" class="policy-badge badge-parliament cursor-pointer hover:scale-110 transition-transform">🏛️ 国会</a>
+                <a href="#education" class="policy-badge badge-education cursor-pointer hover:scale-110 transition-transform">📚 教育</a>
+                <a href="#public" class="policy-badge badge-public cursor-pointer hover:scale-110 transition-transform">🏢 公共</a>
+                <a href="#sports" class="policy-badge badge-sports cursor-pointer hover:scale-110 transition-transform">🏅 体育</a>
+                <a href="#defense" class="policy-badge badge-defense cursor-pointer hover:scale-110 transition-transform">🛡️ 国防</a>
+                <a href="#english-liberation" class="policy-badge badge-parliament cursor-pointer hover:scale-110 transition-transform">🌏 英语解放</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Hero Section -->
+    <section class="hero-gradient py-20 md:py-32 relative overflow-hidden" style="margin-top: 64px;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center">
+                <span class="policy-badge badge-parliament mb-6 inline-block text-lg">🎓 教育领域</span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6"> 教育领域 - 改善数字学习环境 </h1>
+                <p class="text-xl md:text-2xl text-white text-opacity-90 mb-8 max-w-3xl mx-auto"> 教育领域数字音源质量监管政策提案 - 以高品质音源提升学习效率 </p>
+                <a href="/zh/policy.html" class="download-btn inline-block"> 📋 查看全部政策 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="py-16 bg-gradient-to-b from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<section id="education" class="mb-16">
+                <div class="glass-card">
+                    <span class="policy-badge badge-education">📚 教育领域</span>
+                    <h2 class="text-3xl md:text-4xl font-black mb-6 section-title"> 为改善数字学习环境<br>强制采用高解析度音源的法律提案 </h2>
+
+                    <!-- 핵심 요약 -->
+                    <div class="bg-green-50 border-l-4 border-green-600 p-6 mb-8 rounded-r-lg">
+                        <h3 class="text-xl font-bold text-green-900 mb-3">📌 核心摘要</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">🎓</span>
+                                <span><strong>高等教育领域</strong> - 网络大学及普通大学在线课程的LMS点播视频、K-MOOC的低品质音源需要改善</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">📚</span>
+                                <span><strong>中小学教育</strong> - EBS网课、韩国高考英语听力0.087秒延迟、教育厅在线课堂亟需标准化</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">🌐</span>
+                                <span><strong>语言考试备考</strong> - 提升YBM·Hackers托业、能率·千一文、托福·雅思MP3教材的音质</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">💼</span>
+                                <span><strong>成人职业·兴趣教育</strong> - 改善CLASS101、Fast Campus、Udemy、Inflearn、Millie的书斋的听觉信息质量</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">⚖️</span>
+                                <span><strong>2025年AI数字教科书</strong> - 缺乏音质标准，需强制采用至少48kHz/16bit的无损音源</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 상세 설명 -->
+                    <div class="bg-white border border-green-200 p-6 mb-8 rounded-lg">
+                        <p class="text-gray-800 leading-relaxed"> 数字教育环境中使用的低品质AAC/MP3音源，迫使学习者的大脑进行过度的补偿工作，从而引发“数字疲劳”。大脑为复原断裂的阶梯状波形而浪费能量，导致专注力和学习效率下降。在2025年AI数字教科书即将引入之际，为了保证语音识别（STT）和发音纠正的准确度，也需要以法律形式强制采用至少48kHz/16bit的无损音源。 </p>
+                    </div>
+
+                    <!-- 이미지 갤러리 -->
+                    <div class="gallery-container" id="gallery-education">
+                        <div class="gallery-autoplay-controls">
+                            <button class="autoplay-btn" onclick="toggleAutoplay('gallery-education')" id="autoplay-btn-education">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </button>
+                            <select class="speed-selector" onchange="changeSpeed('gallery-education', this.value)">
+                                <option value="3000">3秒</option>
+                                <option value="5000" selected>5秒</option>
+                                <option value="7000">7秒</option>
+                                <option value="10000">10秒</option>
+                            </select>
+                        </div>
+                        <div class="gallery-counter">
+                            <span class="current-slide">1</span> / <span class="total-slides">15</span>
+                        </div>
+                        <button class="gallery-nav prev" onclick="changeSlide('gallery-education', -1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-slider">
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_1.webp" loading="lazy" alt="教育资料 1"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_2.webp" loading="lazy" alt="教育资料 2"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_3.webp" loading="lazy" alt="教育资料 3"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_4.webp" loading="lazy" alt="教育资料 4"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_5.webp" loading="lazy" alt="教育资料 5"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_6.webp" loading="lazy" alt="教育资料 6"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_7.webp" loading="lazy" alt="教育资料 7"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_8.webp" loading="lazy" alt="教育资料 8"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_9.webp" loading="lazy" alt="教育资料 9"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_10.webp" loading="lazy" alt="教育资料 10"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_11.webp" loading="lazy" alt="教育资料 11"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_12.webp" loading="lazy" alt="教育资料 12"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_13.webp" loading="lazy" alt="教育资料 13"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_14.webp" loading="lazy" alt="教育资料 14"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_15.webp" loading="lazy" alt="教育资料 15"></div>
+                        </div>
+                        <button class="gallery-nav next" onclick="changeSlide('gallery-education', 1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-dots" id="dots-education"></div>
+                    </div>
+
+                    <blockquote class="text-lg"> “有损压缩音源使大脑因补偿工作而浪费学习能量，并引发数字疲劳和专注力下降。” </blockquote>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">📺 数字教育现场的音源使用现状</h3>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">🎓 高等教育（大学·网络大学）</h4>
+                            <ul class="space-y-2">
+                                <li>• <strong>网络大学</strong>：LMS平台点播视频，128kbps AAC压缩</li>
+                                <li>• <strong>普通大学在线课程</strong>：Zoom、Teams录制内容品质低</li>
+                                <li>• <strong>MOOC（K-MOOC）</strong>：优先削减大容量流量，音质居于次位</li>
+                                <li class="text-red-600">→ 加速成人学习者听觉认知能力下降</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">📚 中小学教育（高考·校内成绩）</h4>
+                            <ul class="space-y-2">
+                                <li>• <strong>EBS网络课程</strong>：初高中生必备，提供MP3音源</li>
+                                <li>• <strong>韩国高考英语听力</strong>：因0.087秒延迟而漏听下一句</li>
+                                <li>• <strong>教育厅在线课堂</strong>：音质管理缺乏标准</li>
+                                <li class="text-red-600">→ 造成学习缺失与成绩差距</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">🌐 语言考试备考（MP3教材）</h4>
+                            <ul class="space-y-2">
+                                <li>• <strong>YBM、Hackers托业</strong>：提供MP3文件，快速版收费销售</li>
+                                <li>• <strong>能率、千一文</strong>：教材音源采用MP3下载方式</li>
+                                <li>• <strong>托福、雅思</strong>：考场音响与家中MP3环境存在差异</li>
+                                <li class="text-red-600">→ 无法进行实战准备，发音辨别能力下降</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">💼 成人职业·兴趣教育</h4>
+                            <ul class="space-y-2">
+                                <li>• <strong>CLASS101、Fast Campus</strong>：4K视频 vs 低品质音频</li>
+                                <li>• <strong>Udemy、Inflearn</strong>：开发者课程，听代码讲解产生疲劳</li>
+                                <li>• <strong>有声书（Millie的书斋）</strong>：长时间收听会引发头痛</li>
+                                <li class="text-red-600">→ 视觉信息过剩、听觉信息贫乏的失衡</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="key-stat">
+                        <h3 class="text-xl font-bold text-green-600 mb-3">🚨 现状综述</h3>
+                        <p class="mb-2"><strong>大学·网络大学</strong>：优先削减成本，缺乏音质管理</p>
+                        <p class="mb-2"><strong>中小学教育</strong>：惯用MP3，0.1秒延迟造成学习缺失</p>
+                        <p class="mb-2"><strong>语言教材</strong>：以MP3文件为主，阻碍发音学习</p>
+                        <p><strong>成人教育</strong>：重视视觉，轻视听觉信息质量</p>
+                    </div>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">🎓 AI数字教科书时代的音质标准</h3>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="key-stat">
+                            <h4 class="text-xl font-bold mb-3">📉 数字疲劳（Digital Fatigue）</h4>
+                            <p class="mb-2"><strong>MP3/AAC音源：</strong> 需要大脑持续进行补偿工作</p>
+                            <p class="mb-2"><strong>结果：</strong> 浪费学习能量，专注力下降</p>
+                            <p class="text-red-600 font-bold">高解析度音源 = 节省大脑能量 = 提升学习效率</p>
+                        </div>
+
+                        <div class="key-stat">
+                            <h4 class="text-xl font-bold mb-3">📱 2025年AI数字教科书</h4>
+                            <p class="mb-2"><strong>问题：</strong> 缺乏音质标准</p>
+                            <p class="mb-2"><strong>现状：</strong> 惯例性使用128kbps AAC</p>
+                            <p class="text-blue-600 font-bold">需要法律强制：至少48kHz/16bit无损</p>
+                        </div>
+                    </div>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">🔬 学习效率分析</h3>
+
+                    <div class="key-stat">
+                        <h3 class="text-xl font-bold text-blue-600 mb-3">低品质音源 = 学习障碍</h3>
+                        <ul class="space-y-2">
+                            <li>• 高考听力：0.1秒决定正确率</li>
+                            <li>• 语言学习：发音·语调的准确度必不可少</li>
+                            <li>• 在线课程：长时间收听时疲劳度急剧上升</li>
+                            <li>• 大脑认知负荷：复原音源消耗能量</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+<!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">WAV原音</h3>
+                    <p class="text-gray-400">通过改善数字音源质量保护国民健康权</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">快速链接</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/zh/" class="text-gray-400 hover:text-white">首页</a></li>
+                        <li><a href="#parliament" class="text-gray-400 hover:text-white">国会论坛</a></li>
+                        <li><a href="#education" class="text-gray-400 hover:text-white">教育领域</a></li>
+                        <li><a href="#sports" class="text-gray-400 hover:text-white">体育领域</a></li>
+                        <li><a href="#public" class="text-gray-400 hover:text-white">公共设施</a></li>
+                        <li><a href="#defense" class="text-gray-400 hover:text-white">国防领域</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">联系我们</h3>
+                    <p class="text-gray-400">欢迎提出政策建议及洽谈合作</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>© 2025 WAV原音. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Gallery functionality
+        const galleries = {};
+
+        function initGallery(galleryId) {
+            const gallery = document.getElementById(galleryId);
+            if (!gallery) return;
+
+            const slider = gallery.querySelector('.gallery-slider');
+            const slides = gallery.querySelectorAll('.gallery-slide');
+            const dotsContainer = document.getElementById('dots-' + galleryId.replace('gallery-', ''));
+            const currentSlideEl = gallery.querySelector('.current-slide');
+            const totalSlidesEl = gallery.querySelector('.total-slides');
+
+            galleries[galleryId] = {
+                currentIndex: 0,
+                totalSlides: slides.length,
+                slider: slider,
+                currentSlideEl: currentSlideEl,
+                totalSlidesEl: totalSlidesEl,
+                isPlaying: false,
+                intervalId: null,
+                speed: 5000
+            };
+
+            // Create dots
+            if (dotsContainer) {
+                for (let i = 0; i < slides.length; i++) {
+                    const dot = document.createElement('div');
+                    dot.className = 'gallery-dot';
+                    if (i === 0) dot.classList.add('active');
+                    dot.onclick = () => goToSlide(galleryId, i);
+                    dotsContainer.appendChild(dot);
+                }
+            }
+
+            totalSlidesEl.textContent = slides.length;
+        }
+
+        function changeSlide(galleryId, direction, fromAutoplay = false) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            // Stop autoplay if manually navigating
+            if (gallery.isPlaying && !fromAutoplay) {
+                toggleAutoplay(galleryId);
+            }
+
+            gallery.currentIndex += direction;
+
+            if (gallery.currentIndex < 0) {
+                gallery.currentIndex = gallery.totalSlides - 1;
+            } else if (gallery.currentIndex >= gallery.totalSlides) {
+                gallery.currentIndex = 0;
+            }
+
+            updateGallery(galleryId);
+        }
+
+        function goToSlide(galleryId, index) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            // Stop autoplay when clicking dots
+            if (gallery.isPlaying) {
+                toggleAutoplay(galleryId);
+            }
+
+            gallery.currentIndex = index;
+            updateGallery(galleryId);
+        }
+
+        function updateGallery(galleryId) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            const offset = -gallery.currentIndex * 100;
+            gallery.slider.style.transform = `translateX(${offset}%)`;
+            gallery.currentSlideEl.textContent = gallery.currentIndex + 1;
+
+            // Update dots
+            const dotsContainer = document.getElementById('dots-' + galleryId.replace('gallery-', ''));
+            if (dotsContainer) {
+                const dots = dotsContainer.querySelectorAll('.gallery-dot');
+                dots.forEach((dot, index) => {
+                    if (index === gallery.currentIndex) {
+                        dot.classList.add('active');
+                    } else {
+                        dot.classList.remove('active');
+                    }
+                });
+            }
+        }
+
+        function toggleAutoplay(galleryId) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            const btn = document.getElementById('autoplay-btn-' + galleryId.replace('gallery-', ''));
+            if (!btn) return;
+
+            if (gallery.isPlaying) {
+                // Stop autoplay
+                clearInterval(gallery.intervalId);
+                gallery.isPlaying = false;
+                btn.classList.remove('playing');
+                // Change to play icon
+                btn.innerHTML = `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>`;
+            } else {
+                // Start autoplay
+                gallery.isPlaying = true;
+                btn.classList.add('playing');
+                // Change to pause icon
+                btn.innerHTML = `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 9v6m4-6v6m7-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>`;
+
+                gallery.intervalId = setInterval(() => {
+                    changeSlide(galleryId, 1, true);
+                }, gallery.speed);
+            }
+        }
+
+        function changeSpeed(galleryId, speed) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            gallery.speed = parseInt(speed);
+
+            // If currently playing, restart with new speed
+            if (gallery.isPlaying) {
+                clearInterval(gallery.intervalId);
+                gallery.intervalId = setInterval(() => {
+                    changeSlide(galleryId, 1, true);
+                }, gallery.speed);
+            }
+        }
+
+        // Initialize all galleries
+        document.addEventListener('DOMContentLoaded', () => {
+            initGallery('gallery-parliament');
+            initGallery('gallery-education');
+            initGallery('gallery-sports');
+            initGallery('gallery-public');
+            initGallery('gallery-defense');
+            initGallery('gallery-english-liberation');
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+    <a href="/education.html" data-lang-switch style="position:fixed;left:12px;bottom:12px;z-index:2147483000;background:#111827;color:#fff;font:600 13px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.3);text-decoration:none">한국어</a>
+</body>
+</html>
