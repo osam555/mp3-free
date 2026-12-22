@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en" class="overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defense - Strategy for Preserving Combat Power</title>
+    <meta name="description" content="Defense policy proposal for regulating digital audio quality - Improving combat power by eliminating the 0.087-second delay">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mp3-free.org/en/defense.html">
+    <meta property="og:title" content="Defense - Audio Quality in Close Combat">
+    <meta property="og:description" content="Defense policy proposal for regulating digital audio quality - Minimizing the combat threat of a 0.1-second delay">
+    <meta property="og:image" content="https://mp3-free.org/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_1.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://mp3-free.org/defense">
+    <meta property="twitter:title" content="Defense - Audio Quality in Close Combat">
+    <meta property="twitter:description" content="Defense policy proposal for regulating digital audio quality - Minimizing the combat threat of a 0.1-second delay">
+    <meta property="twitter:image" content="https://mp3-free.org/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_1.webp">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #ffffff;
+            color: #1a202c;
+            line-height: 1.7;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #1925FA 0%, #005A9C 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-gradient::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 15s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(0, 90, 156, 0.1);
+            transition: all 0.3s ease;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 70px rgba(0, 90, 156, 0.15);
+        }
+
+        .section-title {
+            color: #005A9C;
+            font-weight: 900;
+        }
+
+        .policy-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-weight: 700;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+        }
+
+        .badge-defense {
+            background: linear-gradient(135deg, #2C5F2D 0%, #1A472A 100%);
+            color: white;
+        }
+
+        .badge-sports {
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            color: #1a202c;
+        }
+
+        .badge-public {
+            background: linear-gradient(135deg, #E53E3E 0%, #C53030 100%);
+            color: white;
+        }
+
+        .badge-education {
+            background: linear-gradient(135deg, #4299E1 0%, #3182CE 100%);
+            color: white;
+        }
+
+        .badge-parliament {
+            background: linear-gradient(135deg, #805AD5 0%, #6B46C1 100%);
+            color: white;
+        }
+
+        .key-stat {
+            background: linear-gradient(135deg, #FFF5F5 0%, #FED7D7 100%);
+            border-left: 5px solid #E53E3E;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            margin: 1rem 0;
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, #1925FA 0%, #005A9C 100%);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(25, 37, 250, 0.3);
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(25, 37, 250, 0.4);
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #EBF8FF 0%, #BEE3F8 100%);
+            border-left: 5px solid #3182CE;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            margin: 1.5rem 0;
+        }
+
+        blockquote {
+            border-left: 5px solid #005A9C;
+            padding-left: 1.5rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+            color: #2d3748;
+            background: rgba(0, 90, 156, 0.05);
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* 이미지 갤러리 슬라이더 */
+        .gallery-container {
+            position: relative;
+            width: 100%;
+            max-height: 600px;
+            margin: 2rem 0;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            background: #f8f9fa;
+        }
+
+        .gallery-slider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+            height: 600px;
+        }
+
+        .gallery-slide {
+            width: 100%;
+            min-width: 100%;
+            max-width: 100%;
+            flex-shrink: 0;
+            flex-grow: 0;
+            flex-basis: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+        }
+
+        .gallery-slide img {
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-container {
+                max-height: 400px;
+            }
+
+            .gallery-slider {
+                height: 400px;
+            }
+        }
+
+        .gallery-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 1rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            z-index: 10;
+        }
+
+        .gallery-nav:hover {
+            background: rgba(0, 0, 0, 0.7);
+        }
+
+        .gallery-nav.prev {
+            left: 0;
+        }
+
+        .gallery-nav.next {
+            right: 0;
+        }
+
+        .gallery-dots {
+            position: absolute;
+            bottom: 1rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 0.5rem;
+            z-index: 10;
+        }
+
+        .gallery-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-dot.active {
+            background: white;
+            transform: scale(1.3);
+        }
+
+        .gallery-counter {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            z-index: 10;
+        }
+
+        .gallery-autoplay-controls {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            z-index: 10;
+        }
+
+        .autoplay-btn {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            border: none;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s ease;
+        }
+
+        .autoplay-btn:hover {
+            background: rgba(0, 0, 0, 0.9);
+        }
+
+        .autoplay-btn.playing {
+            background: rgba(25, 37, 250, 0.8);
+        }
+
+        .speed-selector {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            border: none;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .speed-selector:hover {
+            background: rgba(0, 0, 0, 0.9);
+        }
+
+        @media (max-width: 768px) {
+            .gallery-nav {
+                padding: 0.5rem;
+            }
+
+            .gallery-autoplay-controls {
+                flex-direction: column;
+                gap: 0.25rem;
+            }
+
+            .speed-selector {
+                font-size: 0.75rem;
+                padding: 0.25rem 0.5rem;
+            }
+
+            .autoplay-btn {
+                padding: 0.4rem;
+            }
+        }
+    </style>
+    <!-- Vercel Web Analytics -->
+    <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+    <style>
+        nav a, nav button { white-space: nowrap; }
+        a.enhanced-btn { display: inline-block; max-width: 100%; }
+        @media (min-width: 768px) and (max-width: 1439px) {
+            nav .max-w-7xl > .flex > .hidden { gap: 2px; }
+            nav .max-w-7xl > .flex > .hidden > * { margin-left: 0 !important; font-size: 12px; padding-left: 6px; padding-right: 6px; }
+            nav .max-w-7xl > .flex > a { font-size: 16px; }
+        }
+        @media (min-width: 768px) and (max-width: 1023px) {
+            nav .max-w-7xl > .flex { flex-wrap: wrap; }
+            nav .max-w-7xl > .flex > .hidden { flex-wrap: wrap; row-gap: 4px; }
+        }
+        @media (max-width: 767px) {
+            a.enhanced-btn { font-size: 15px; padding: 14px 22px; }
+            nav .max-w-7xl > .flex { flex-wrap: wrap; row-gap: 6px; }
+            nav .text-2xl, nav a.text-xl { white-space: normal; font-size: 17px; line-height: 1.25; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full shadow-lg z-50" style="background: #1925FA; backdrop-filter: blur(10px);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="/en/" class="text-white font-black text-xl">English Liberation Movement Headquarters</a>
+                </div>
+                <div class="hidden md:flex space-x-4">
+                    <a href="/en/" class="nav-link">Home</a>
+                    <a href="/en/policy.html" class="nav-link bg-white bg-opacity-20">Policy Proposals</a>
+                    <a href="#parliament" class="nav-link">🏛️ Assembly</a>
+                    <a href="#education" class="nav-link">📚 Education</a>
+                    <a href="#public" class="nav-link">🏢 Public</a>
+                    <a href="#sports" class="nav-link">🏅 Sports</a>
+                    <a href="#defense" class="nav-link">🛡️ Defense</a>
+                    <a href="#english-liberation" class="nav-link">🌏 English Liberation</a>
+                    <a href="/en/#expert" class="nav-link">Expert Opinions</a>
+                    <a href="/en/#comparison" class="nav-link">Compare</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-white p-2">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-blue-900">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="/en/" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">Home</a>
+                <a href="/en/policy.html" class="block px-3 py-2 text-white bg-blue-800 rounded">Policy Proposals</a>
+                <a href="#parliament" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🏛️ Assembly</a>
+                <a href="#education" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">📚 Education</a>
+                <a href="#public" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🏢 Public</a>
+                <a href="#sports" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🏅 Sports</a>
+                <a href="#defense" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🛡️ Defense</a>
+                <a href="#english-liberation" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🌏 English Liberation</a>
+                <a href="/en/#expert" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">Expert Opinions</a>
+                <a href="/en/#comparison" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">Compare</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient flex items-center justify-center relative pt-20 md:pt-32 py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-black text-white mb-6"> Policy Proposals for Regulating Digital Audio and <br>Improving the Listening Environment </h1>
+            <p class="text-xl md:text-2xl text-white text-opacity-90 mb-8 max-w-3xl mx-auto"> Six key areas: National Assembly, Education, Public Facilities, Sports, Defense and English Liberation.<br> Solving the problems of the 0.087-second reaction delay and reduced deltoid muscle strength </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#parliament" class="policy-badge badge-parliament cursor-pointer hover:scale-110 transition-transform">🏛️ Assembly</a>
+                <a href="#education" class="policy-badge badge-education cursor-pointer hover:scale-110 transition-transform">📚 Education</a>
+                <a href="#public" class="policy-badge badge-public cursor-pointer hover:scale-110 transition-transform">🏢 Public</a>
+                <a href="#sports" class="policy-badge badge-sports cursor-pointer hover:scale-110 transition-transform">🏅 Sports</a>
+                <a href="#defense" class="policy-badge badge-defense cursor-pointer hover:scale-110 transition-transform">🛡️ Defense</a>
+                <a href="#english-liberation" class="policy-badge badge-parliament cursor-pointer hover:scale-110 transition-transform">🌏 English Liberation</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Hero Section -->
+    <section class="hero-gradient py-20 md:py-32 relative overflow-hidden" style="margin-top: 64px;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center">
+                <span class="policy-badge badge-parliament mb-6 inline-block text-lg">⚔️ Defense</span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6"> Defense - Strategy for Preserving Combat Power </h1>
+                <p class="text-xl md:text-2xl text-white text-opacity-90 mb-8 max-w-3xl mx-auto"> Defense policy proposal for regulating digital audio quality - Improving combat power by eliminating the 0.087-second delay </p>
+                <a href="/en/policy.html" class="download-btn inline-block"> 📋 View All Policies </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="py-16 bg-gradient-to-b from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<section id="defense" class="mb-16">
+                <div class="glass-card">
+                    <span class="policy-badge badge-defense">🛡️ Defense</span>
+                    <h2 class="text-3xl md:text-4xl font-black mb-6 section-title"> Regulations for Optimizing the Digital Listening Environment <br>to Preserve Military Combat Power </h2>
+
+                    <!-- 핵심 요약 -->
+                    <div class="bg-red-50 border-l-4 border-red-600 p-6 mb-8 rounded-r-lg">
+                        <h3 class="text-xl font-bold text-red-900 mb-3">📌 Key Summary</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-red-600 mr-2">• </span>
+                                <span><strong>Danger on the level of drunk driving</strong> - 0.087-second delay = blood alcohol concentration of 0.05% (license suspension level)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-600 mr-2">• </span>
+                                <span><strong>Reduced combat power</strong> - A Mach 1.5 fighter jet is defenseless for 51 m; a truck travels an extra 1.67 m</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-600 mr-2">• </span>
+                                <span><strong>OODA loop</strong> - Loss of a 20–30% time advantage in close combat, handing the enemy the first shot</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 상세 설명 -->
+                    <div class="bg-white border border-red-200 p-6 mb-8 rounded-lg">
+                        <p class="text-gray-800 leading-relaxed"> The 0.087-second reaction delay caused by listening to MP3 for 10 minutes is equivalent to the cognitive decline seen at a blood alcohol concentration of 0.05% (license suspension level). A 20–30% time advantage is lost in close combat, a fighter jet flying at Mach 1.5 flies 51 m in a defenseless state, and a truck moving at 60 km/h travels an extra 1.67 m. In modern warfare, where the speed of the OODA loop decides victory or defeat, optimizing the listening environment of combatants is key to preserving combat power. </p>
+                    </div>
+
+                    <!-- 이미지 갤러리 -->
+                    <div class="gallery-container" id="gallery-defense">
+                        <div class="gallery-autoplay-controls">
+                            <button class="autoplay-btn" onclick="toggleAutoplay('gallery-defense')" id="autoplay-btn-defense">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </button>
+                            <select class="speed-selector" onchange="changeSpeed('gallery-defense', this.value)">
+                                <option value="3000">3 sec</option>
+                                <option value="5000" selected>5 sec</option>
+                                <option value="7000">7 sec</option>
+                                <option value="10000">10 sec</option>
+                            </select>
+                        </div>
+                        <div class="gallery-counter">
+                            <span class="current-slide">1</span> / <span class="total-slides">15</span>
+                        </div>
+                        <button class="gallery-nav prev" onclick="changeSlide('gallery-defense', -1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-slider">
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_1.webp" loading="lazy" alt="Defense Material 1"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_2.webp" loading="lazy" alt="Defense Material 2"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_3.webp" loading="lazy" alt="Defense Material 3"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_4.webp" loading="lazy" alt="Defense Material 4"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_5.webp" loading="lazy" alt="Defense Material 5"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_6.webp" loading="lazy" alt="Defense Material 6"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_7.webp" loading="lazy" alt="Defense Material 7"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_8.webp" loading="lazy" alt="Defense Material 8"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_9.webp" loading="lazy" alt="Defense Material 9"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_10.webp" loading="lazy" alt="Defense Material 10"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_11.webp" loading="lazy" alt="Defense Material 11"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_12.webp" loading="lazy" alt="Defense Material 12"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_13.webp" loading="lazy" alt="Defense Material 13"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_14.webp" loading="lazy" alt="Defense Material 14"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_15.webp" loading="lazy" alt="Defense Material 15"></div>
+                        </div>
+                        <button class="gallery-nav next" onclick="changeSlide('gallery-defense', 1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-dots" id="dots-defense"></div>
+                    </div>
+
+                    <blockquote class="text-lg"> "A 0.1-second delay makes a fighter jet fly 51 m defenseless, makes a truck slide 1.67 m farther, and hands the enemy the first shot in close combat." </blockquote>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">⚔️ The OODA Loop and Cognitive Warfare</h3>
+
+                    <div class="key-stat">
+                        <h3 class="text-xl font-bold text-red-600 mb-3">MP3 = Cognitive delay on the level of drunk driving</h3>
+                        <p class="mb-2"><strong>0.087-second delay</strong> = blood alcohol concentration of <strong>0.05%</strong> (license suspension level)</p>
+                        <p>The same danger as having all troops stand guard duty "under the influence of alcohol"</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+<!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">WAV Original Sound</h3>
+                    <p class="text-gray-400">Protecting the public's right to health by improving digital audio quality</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/en/" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="#parliament" class="text-gray-400 hover:text-white">Assembly Forum</a></li>
+                        <li><a href="#education" class="text-gray-400 hover:text-white">Education</a></li>
+                        <li><a href="#sports" class="text-gray-400 hover:text-white">Sports</a></li>
+                        <li><a href="#public" class="text-gray-400 hover:text-white">Public Facilities</a></li>
+                        <li><a href="#defense" class="text-gray-400 hover:text-white">Defense</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact</h3>
+                    <p class="text-gray-400">Policy proposals and partnership inquiries welcome</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>© 2025 WAV Original Sound. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Gallery functionality
+        const galleries = {};
+
+        function initGallery(galleryId) {
+            const gallery = document.getElementById(galleryId);
+            if (!gallery) return;
+
+            const slider = gallery.querySelector('.gallery-slider');
+            const slides = gallery.querySelectorAll('.gallery-slide');
+            const dotsContainer = document.getElementById('dots-' + galleryId.replace('gallery-', ''));
+            const currentSlideEl = gallery.querySelector('.current-slide');
+            const totalSlidesEl = gallery.querySelector('.total-slides');
+
+            galleries[galleryId] = {
+                currentIndex: 0,
+                totalSlides: slides.length,
+                slider: slider,
+                currentSlideEl: currentSlideEl,
+                totalSlidesEl: totalSlidesEl,
+                isPlaying: false,
+                intervalId: null,
+                speed: 5000
+            };
+
+            // Create dots
+            if (dotsContainer) {
+                for (let i = 0; i < slides.length; i++) {
+                    const dot = document.createElement('div');
+                    dot.className = 'gallery-dot';
+                    if (i === 0) dot.classList.add('active');
+                    dot.onclick = () => goToSlide(galleryId, i);
+                    dotsContainer.appendChild(dot);
+                }
+            }
+
+            totalSlidesEl.textContent = slides.length;
+        }
+
+        function changeSlide(galleryId, direction, fromAutoplay = false) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            // Stop autoplay if manually navigating
+            if (gallery.isPlaying && !fromAutoplay) {
+                toggleAutoplay(galleryId);
+            }
+
+            gallery.currentIndex += direction;
+
+            if (gallery.currentIndex < 0) {
+                gallery.currentIndex = gallery.totalSlides - 1;
+            } else if (gallery.currentIndex >= gallery.totalSlides) {
+                gallery.currentIndex = 0;
+            }
+
+            updateGallery(galleryId);
+        }
+
+        function goToSlide(galleryId, index) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            // Stop autoplay when clicking dots
+            if (gallery.isPlaying) {
+                toggleAutoplay(galleryId);
+            }
+
+            gallery.currentIndex = index;
+            updateGallery(galleryId);
+        }
+
+        function updateGallery(galleryId) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            const offset = -gallery.currentIndex * 100;
+            gallery.slider.style.transform = `translateX(${offset}%)`;
+            gallery.currentSlideEl.textContent = gallery.currentIndex + 1;
+
+            // Update dots
+            const dotsContainer = document.getElementById('dots-' + galleryId.replace('gallery-', ''));
+            if (dotsContainer) {
+                const dots = dotsContainer.querySelectorAll('.gallery-dot');
+                dots.forEach((dot, index) => {
+                    if (index === gallery.currentIndex) {
+                        dot.classList.add('active');
+                    } else {
+                        dot.classList.remove('active');
+                    }
+                });
+            }
+        }
+
+        function toggleAutoplay(galleryId) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            const btn = document.getElementById('autoplay-btn-' + galleryId.replace('gallery-', ''));
+            if (!btn) return;
+
+            if (gallery.isPlaying) {
+                // Stop autoplay
+                clearInterval(gallery.intervalId);
+                gallery.isPlaying = false;
+                btn.classList.remove('playing');
+                // Change to play icon
+                btn.innerHTML = `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>`;
+            } else {
+                // Start autoplay
+                gallery.isPlaying = true;
+                btn.classList.add('playing');
+                // Change to pause icon
+                btn.innerHTML = `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 9v6m4-6v6m7-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>`;
+
+                gallery.intervalId = setInterval(() => {
+                    changeSlide(galleryId, 1, true);
+                }, gallery.speed);
+            }
+        }
+
+        function changeSpeed(galleryId, speed) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            gallery.speed = parseInt(speed);
+
+            // If currently playing, restart with new speed
+            if (gallery.isPlaying) {
+                clearInterval(gallery.intervalId);
+                gallery.intervalId = setInterval(() => {
+                    changeSlide(galleryId, 1, true);
+                }, gallery.speed);
+            }
+        }
+
+        // Initialize all galleries
+        document.addEventListener('DOMContentLoaded', () => {
+            initGallery('gallery-parliament');
+            initGallery('gallery-education');
+            initGallery('gallery-sports');
+            initGallery('gallery-public');
+            initGallery('gallery-defense');
+            initGallery('gallery-english-liberation');
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+    <a href="/defense.html" data-lang-switch style="position:fixed;left:12px;bottom:12px;z-index:2147483000;background:#111827;color:#fff;font:600 13px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.3);text-decoration:none">한국어</a>
+</body>
+</html>

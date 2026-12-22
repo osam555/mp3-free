@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="en" class="overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Policy Proposal on the State of Digital Audio and Improving the Hearing Environment</title>
+    <meta name="description" content="Policy proposal for regulating digital audio quality and optimizing the hearing environment in 5 areas: National Assembly, education, sports, public spaces and defense">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mp3-free.org/en/policy.html">
+    <meta property="og:title" content="Policy Proposal on the State of Digital Audio and Improving the Hearing Environment">
+    <meta property="og:description" content="Policy proposal for regulating digital audio quality and optimizing the hearing environment in 5 areas: National Assembly, education, sports, public spaces and defense">
+    <meta property="og:image" content="https://mp3-free.org/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_1.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://mp3-free.org/policy">
+    <meta property="twitter:title" content="Policy Proposal on the State of Digital Audio and Improving the Hearing Environment">
+    <meta property="twitter:description" content="Policy proposal for regulating digital audio quality and optimizing the hearing environment in 5 areas: National Assembly, education, sports, public spaces and defense">
+    <meta property="twitter:image" content="https://mp3-free.org/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_1.webp">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #ffffff;
+            color: #1a202c;
+            line-height: 1.7;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #1925FA 0%, #005A9C 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-gradient::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 15s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(0, 90, 156, 0.1);
+            transition: all 0.3s ease;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 70px rgba(0, 90, 156, 0.15);
+        }
+
+        .section-title {
+            color: #005A9C;
+            font-weight: 900;
+        }
+
+        .policy-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-weight: 700;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+        }
+
+        .badge-defense {
+            background: linear-gradient(135deg, #2C5F2D 0%, #1A472A 100%);
+            color: white;
+        }
+
+        .badge-sports {
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            color: #1a202c;
+        }
+
+        .badge-public {
+            background: linear-gradient(135deg, #E53E3E 0%, #C53030 100%);
+            color: white;
+        }
+
+        .badge-education {
+            background: linear-gradient(135deg, #4299E1 0%, #3182CE 100%);
+            color: white;
+        }
+
+        .badge-parliament {
+            background: linear-gradient(135deg, #805AD5 0%, #6B46C1 100%);
+            color: white;
+        }
+
+        .key-stat {
+            background: linear-gradient(135deg, #FFF5F5 0%, #FED7D7 100%);
+            border-left: 5px solid #E53E3E;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            margin: 1rem 0;
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, #1925FA 0%, #005A9C 100%);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(25, 37, 250, 0.3);
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(25, 37, 250, 0.4);
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #EBF8FF 0%, #BEE3F8 100%);
+            border-left: 5px solid #3182CE;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            margin: 1.5rem 0;
+        }
+
+        blockquote {
+            border-left: 5px solid #005A9C;
+            padding-left: 1.5rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+            color: #2d3748;
+            background: rgba(0, 90, 156, 0.05);
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* 이미지 갤러리 슬라이더 */
+        .gallery-container {
+            position: relative;
+            width: 100%;
+            max-height: 600px;
+            margin: 2rem 0;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            background: #f8f9fa;
+        }
+
+        .gallery-slider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+            height: 600px;
+        }
+
+        .gallery-slide {
+            width: 100%;
+            min-width: 100%;
+            max-width: 100%;
+            flex-shrink: 0;
+            flex-grow: 0;
+            flex-basis: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+        }
+
+        .gallery-slide img {
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-container {
+                max-height: 400px;
+            }
+
+            .gallery-slider {
+                height: 400px;
+            }
+        }
+
+        .gallery-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 1rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            z-index: 10;
+        }
+
+        .gallery-nav:hover {
+            background: rgba(0, 0, 0, 0.7);
+        }
+
+        .gallery-nav.prev {
+            left: 0;
+        }
+
+        .gallery-nav.next {
+            right: 0;
+        }
+
+        .gallery-dots {
+            position: absolute;
+            bottom: 1rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 0.5rem;
+            z-index: 10;
+        }
+
+        .gallery-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-dot.active {
+            background: white;
+            transform: scale(1.3);
+        }
+
+        .gallery-counter {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            z-index: 10;
+        }
+
+        .gallery-autoplay-controls {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            z-index: 10;
+        }
+
+        .autoplay-btn {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            border: none;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s ease;
+        }
+
+        .autoplay-btn:hover {
+            background: rgba(0, 0, 0, 0.9);
+        }
+
+        .autoplay-btn.playing {
+            background: rgba(25, 37, 250, 0.8);
+        }
+
+        .speed-selector {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            border: none;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .speed-selector:hover {
+            background: rgba(0, 0, 0, 0.9);
+        }
+
+        @media (max-width: 768px) {
+            .gallery-nav {
+                padding: 0.5rem;
+            }
+
+            .gallery-autoplay-controls {
+                flex-direction: column;
+                gap: 0.25rem;
+            }
+
+            .speed-selector {
+                font-size: 0.75rem;
+                padding: 0.25rem 0.5rem;
+            }
+
+            .autoplay-btn {
+                padding: 0.4rem;
+            }
+        }
+    </style>
+    <!-- Vercel Web Analytics -->
+    <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+    <style>
+        nav a, nav button { white-space: nowrap; }
+        a.enhanced-btn { display: inline-block; max-width: 100%; }
+        @media (min-width: 768px) and (max-width: 1439px) {
+            nav .max-w-7xl > .flex > .hidden { gap: 2px; }
+            nav .max-w-7xl > .flex > .hidden > * { margin-left: 0 !important; font-size: 12px; padding-left: 6px; padding-right: 6px; }
+            nav .max-w-7xl > .flex > a { font-size: 16px; }
+        }
+        @media (min-width: 768px) and (max-width: 1023px) {
+            nav .max-w-7xl > .flex { flex-wrap: wrap; }
+            nav .max-w-7xl > .flex > .hidden { flex-wrap: wrap; row-gap: 4px; }
+        }
+        @media (max-width: 767px) {
+            a.enhanced-btn { font-size: 15px; padding: 14px 22px; }
+            nav .max-w-7xl > .flex { flex-wrap: wrap; row-gap: 6px; }
+            nav .text-2xl, nav a.text-xl { white-space: normal; font-size: 17px; line-height: 1.25; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full shadow-lg z-50" style="background: #1925FA; backdrop-filter: blur(10px);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="/en/" class="text-white font-black text-xl">English Liberation Movement Headquarters</a>
+                </div>
+                <div class="hidden md:flex space-x-4">
+                    <a href="/en/" class="nav-link">Home</a>
+                    <a href="/en/policy.html" class="nav-link bg-white bg-opacity-20">Policy Proposals</a>
+                    <a href="#parliament" class="nav-link">🏛️ Assembly</a>
+                    <a href="#education" class="nav-link">📚 Education</a>
+                    <a href="#public" class="nav-link">🏢 Public</a>
+                    <a href="#sports" class="nav-link">🏅 Sports</a>
+                    <a href="#defense" class="nav-link">🛡️ Defense</a>
+                    <a href="#english-liberation" class="nav-link">🌏 English Liberation</a>
+                    <a href="/en/#expert" class="nav-link">Expert Opinions</a>
+                    <a href="/en/#comparison" class="nav-link">Compare</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-white p-2">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-blue-900">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="/en/" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">Home</a>
+                <a href="/en/policy.html" class="block px-3 py-2 text-white bg-blue-800 rounded">Policy Proposals</a>
+                <a href="#parliament" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🏛️ Assembly</a>
+                <a href="#education" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">📚 Education</a>
+                <a href="#public" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🏢 Public</a>
+                <a href="#sports" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🏅 Sports</a>
+                <a href="#defense" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🛡️ Defense</a>
+                <a href="#english-liberation" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">🌏 English Liberation</a>
+                <a href="/en/#expert" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">Expert Opinions</a>
+                <a href="/en/#comparison" class="block px-3 py-2 text-white hover:bg-blue-800 rounded">Compare</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient flex items-center justify-center relative pt-20 md:pt-32 py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-black text-white mb-6"> Policy Proposal on the State of Digital Audio<br> and Improving the Hearing Environment </h1>
+            <p class="text-xl md:text-2xl text-white text-opacity-90 mb-8 max-w-3xl mx-auto"> The state of lossy compressed audio in 4 key areas (education, public spaces, sports and defense) and how to solve the problem </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#parliament" class="policy-badge badge-parliament cursor-pointer hover:scale-110 transition-transform">🏛️ Assembly</a>
+                <a href="#education" class="policy-badge badge-education cursor-pointer hover:scale-110 transition-transform">📚 Education</a>
+                <a href="#public" class="policy-badge badge-public cursor-pointer hover:scale-110 transition-transform">🏢 Public</a>
+                <a href="#sports" class="policy-badge badge-sports cursor-pointer hover:scale-110 transition-transform">🏅 Sports</a>
+                <a href="#defense" class="policy-badge badge-defense cursor-pointer hover:scale-110 transition-transform">🛡️ Defense</a>
+                <a href="#english-liberation" class="policy-badge badge-parliament cursor-pointer hover:scale-110 transition-transform">🌏 English Liberation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="bg-white py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- 국회포럼 보고서 -->
+            <section id="parliament" class="mb-16">
+                <div class="glass-card">
+                    <span class="policy-badge badge-parliament">🏛️ National Assembly Forum</span>
+                    <h2 class="text-3xl md:text-4xl font-black mb-6 section-title"> A Strategy for Raising National Competitiveness<br> Through Neurophysiological Optimization of the Hearing Environment </h2>
+
+                    <!-- 핵심 요약 -->
+                    <div class="bg-blue-50 border-l-4 border-blue-600 p-6 mb-8 rounded-r-lg">
+                        <h3 class="text-xl font-bold text-blue-900 mb-3">📌 Key Points</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-blue-600 mr-2">🛡️</span>
+                                <span><strong> Defense</strong> - A 0.087-second delay forfeits 20–30% of the time advantage in close combat; preserving combat power is urgent</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-blue-600 mr-2">📚</span>
+                                <span><strong> Education</strong> - Digital fatigue lowers learning efficiency; audio quality standards are needed for the 2025 AI textbooks</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-blue-600 mr-2">🏢</span>
+                                <span><strong> Public spaces</strong> - Remove "auditory fine dust"; consider mandatory DAC installation in public-use facilities</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-blue-600 mr-2">🏅</span>
+                                <span><strong> Sports</strong> - Olympic medal gap of 0.005 seconds vs. MP3 delay of 0.087 seconds; a strategy for improving performance</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-blue-600 mr-2">⚖️</span>
+                                <span><strong> Legislative proposal</strong> - Legislate mandatory high-resolution audio (48kHz/16bit or higher) and DAC installation rules</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 상세 설명 -->
+                    <div class="bg-white border border-blue-200 p-6 mb-8 rounded-lg">
+                        <p class="text-gray-800 leading-relaxed"> The problem of "auditory fine dust" lies hidden behind the digital transition. Lossy compressed audio such as MP3 increases the brain's cognitive load, delays reaction speed by 0.087 seconds, weakens deltoid muscle strength and causes hormonal imbalance. This leads to reduced combat power, athletic performance and learning efficiency across the nation's 4 key areas: defense, sports, public spaces and education. We must redefine the hearing environment as a core element of national competitiveness and prepare legislative and policy alternatives. </p>
+                    </div>
+
+                    <!-- 이미지 갤러리 -->
+                    <div class="gallery-container" id="gallery-parliament">
+                        <div class="gallery-autoplay-controls">
+                            <button class="autoplay-btn" onclick="toggleAutoplay('gallery-parliament')" id="autoplay-btn-parliament">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </button>
+                            <select class="speed-selector" onchange="changeSpeed('gallery-parliament', this.value)">
+                                <option value="3000">3 sec</option>
+                                <option value="5000" selected>5 sec</option>
+                                <option value="7000">7 sec</option>
+                                <option value="10000">10 sec</option>
+                            </select>
+                        </div>
+                        <div class="gallery-counter">
+                            <span class="current-slide">1</span> / <span class="total-slides">15</span>
+                        </div>
+                        <button class="gallery-nav prev" onclick="changeSlide('gallery-parliament', -1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-slider">
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_1.webp" loading="lazy" alt="National Assembly Forum Material 1"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_2.webp" loading="lazy" alt="National Assembly Forum Material 2"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_3.webp" loading="lazy" alt="National Assembly Forum Material 3"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_4.webp" loading="lazy" alt="National Assembly Forum Material 4"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_5.webp" loading="lazy" alt="National Assembly Forum Material 5"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_6.webp" loading="lazy" alt="National Assembly Forum Material 6"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_7.webp" loading="lazy" alt="National Assembly Forum Material 7"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_8.webp" loading="lazy" alt="National Assembly Forum Material 8"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_9.webp" loading="lazy" alt="National Assembly Forum Material 9"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_10.webp" loading="lazy" alt="National Assembly Forum Material 10"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_11.webp" loading="lazy" alt="National Assembly Forum Material 11"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_12.webp" loading="lazy" alt="National Assembly Forum Material 12"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_13.webp" loading="lazy" alt="National Assembly Forum Material 13"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_14.webp" loading="lazy" alt="National Assembly Forum Material 14"></div>
+                            <div class="gallery-slide"><img src="/docs/소리의_질_혁신_국가_전략_PNG/소리의_질_혁신_국가_전략_15.webp" loading="lazy" alt="National Assembly Forum Material 15"></div>
+                        </div>
+                        <button class="gallery-nav next" onclick="changeSlide('gallery-parliament', 1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-dots" id="dots-parliament"></div>
+                    </div>
+
+                    <div class="key-stat">
+                        <h3 class="text-2xl font-bold text-red-600 mb-2">⚠️ Core Problem</h3>
+                        <p class="text-lg font-bold">10 minutes of MP3 listening → <span class="text-red-600">0.087-second reaction delay</span> (equivalent to a blood alcohol level of 0.05%)</p>
+                        <p class="text-lg font-bold">Immediate <span class="text-red-600">weakening of deltoid muscle strength</span> occurs</p>
+                    </div>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">📊 Impact Analysis by Area</h3>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">🛡️ Defense</h4>
+                            <ul class="space-y-2">
+                                <li>• <strong>0.1-second delay</strong> = a truck at 60 km/h travels an extra 1.67 m</li>
+                                <li>• A Mach 1.5 fighter jet flies 51 m defenseless</li>
+                                <li>• Loss of 20–30% of the time advantage at the decisive moment in close combat</li>
+                                <li>• Unstable rifle shouldering due to deltoid weakening</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">🏅 Sports</h4>
+                            <ul class="space-y-2">
+                                <li>• 2024 Paris Olympics 100 m: gold medal won by <strong>0.005 seconds</strong></li>
+                                <li>• 0.087 seconds = <strong>17.4 times the gold medal margin</strong></li>
+                                <li>• Ban Hyo-jin's shooting gold medal: a <strong>0.1-point</strong> difference</li>
+                                <li>• Deltoid weakening directly affects aiming precision</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">🏢 Public Spaces</h4>
+                            <ul class="space-y-2">
+                                <li>• Gyms: muscles are weakened during the very training meant to strengthen them</li>
+                                <li>• Hospitals: healing music stimulates the sympathetic nervous system</li>
+                                <li>• Kids' cafes: causes emotional instability in children</li>
+                                <li>• "Auditory fine dust" in everyday spaces</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">📚 Education</h4>
+                            <ul class="space-y-2">
+                                <li>• Learning energy wasted on the brain's interpolation work</li>
+                                <li>• No audio quality standard for AI digital textbooks</li>
+                                <li>• CSAT listening: 0.1 seconds determines the correct answer rate</li>
+                                <li>• Low-quality audio = a learning handicap</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 교육 분야 -->
+            <section id="education" class="mb-16">
+                <div class="glass-card">
+                    <span class="policy-badge badge-education">📚 Education</span>
+                    <h2 class="text-3xl md:text-4xl font-black mb-6 section-title"> A Legislative Proposal for Mandatory High-Resolution Audio<br> to Improve the Digital Learning Environment </h2>
+
+                    <!-- 핵심 요약 -->
+                    <div class="bg-green-50 border-l-4 border-green-600 p-6 mb-8 rounded-r-lg">
+                        <h3 class="text-xl font-bold text-green-900 mb-3">📌 Key Points</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">🎓</span>
+                                <span><strong> Higher education</strong> - Low-quality audio needs improvement in LMS VOD for cyber university and regular university online courses, and in K-MOOC</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">📚</span>
+                                <span><strong> Elementary and secondary education</strong> - EBS online lectures, 0.087-second delay in CSAT English listening; standardization of education office online classes is urgent</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">🌐</span>
+                                <span><strong> Language test preparation</strong> - Raise the quality of MP3 materials for YBM and Hackers TOEIC, Neungyule and Cheonilmun, TOEFL and IELTS</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">💼</span>
+                                <span><strong> Adult job and hobby education</strong> - Improve the quality of auditory information on Class101, Fast Campus, Udemy, Inflearn and Millie's Library</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">⚖️</span>
+                                <span><strong> 2025 AI digital textbooks</strong> - No audio quality standard; lossless audio of at least 48kHz/16bit must be made mandatory</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 상세 설명 -->
+                    <div class="bg-white border border-green-200 p-6 mb-8 rounded-lg">
+                        <p class="text-gray-800 leading-relaxed"> The low-quality AAC/MP3 audio used in digital education forces excessive correction work on learners' brains, causing "digital fatigue." As the brain wastes energy restoring broken, staircase-shaped waveforms, concentration and learning efficiency decline. With AI digital textbooks due to be introduced in 2025, lossless audio of at least 48kHz/16bit needs to be legally mandated, also for the sake of accurate speech recognition (STT) and pronunciation correction. </p>
+                    </div>
+
+                    <!-- 이미지 갤러리 -->
+                    <div class="gallery-container" id="gallery-education">
+                        <div class="gallery-autoplay-controls">
+                            <button class="autoplay-btn" onclick="toggleAutoplay('gallery-education')" id="autoplay-btn-education">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </button>
+                            <select class="speed-selector" onchange="changeSpeed('gallery-education', this.value)">
+                                <option value="3000">3 sec</option>
+                                <option value="5000" selected>5 sec</option>
+                                <option value="7000">7 sec</option>
+                                <option value="10000">10 sec</option>
+                            </select>
+                        </div>
+                        <div class="gallery-counter">
+                            <span class="current-slide">1</span> / <span class="total-slides">15</span>
+                        </div>
+                        <button class="gallery-nav prev" onclick="changeSlide('gallery-education', -1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-slider">
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_1.webp" loading="lazy" alt="Education Material 1"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_2.webp" loading="lazy" alt="Education Material 2"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_3.webp" loading="lazy" alt="Education Material 3"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_4.webp" loading="lazy" alt="Education Material 4"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_5.webp" loading="lazy" alt="Education Material 5"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_6.webp" loading="lazy" alt="Education Material 6"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_7.webp" loading="lazy" alt="Education Material 7"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_8.webp" loading="lazy" alt="Education Material 8"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_9.webp" loading="lazy" alt="Education Material 9"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_10.webp" loading="lazy" alt="Education Material 10"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_11.webp" loading="lazy" alt="Education Material 11"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_12.webp" loading="lazy" alt="Education Material 12"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_13.webp" loading="lazy" alt="Education Material 13"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_14.webp" loading="lazy" alt="Education Material 14"></div>
+                            <div class="gallery-slide"><img src="/docs/Digital_Education_Audio_Standards_PNG/Digital_Education_Audio_Standards_15.webp" loading="lazy" alt="Education Material 15"></div>
+                        </div>
+                        <button class="gallery-nav next" onclick="changeSlide('gallery-education', 1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-dots" id="dots-education"></div>
+                    </div>
+
+                    <blockquote class="text-lg"> "Lossy compressed audio wastes learning energy on the brain's correction work and causes digital fatigue and reduced concentration." </blockquote>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">📺 How Audio Is Used in Digital Education</h3>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">🎓 Higher Education (Universities and Cyber Universities)</h4>
+                            <ul class="space-y-2">
+                                <li>• <strong>Cyber universities</strong>: LMS platform VOD, 128kbps AAC compression</li>
+                                <li>• <strong>Regular university online courses</strong>: low-quality Zoom and Teams recordings</li>
+                                <li>• <strong>MOOC (K-MOOC)</strong>: cutting heavy traffic comes first, audio quality second</li>
+                                <li class="text-red-600">→ Accelerates the decline of adult learners' auditory cognitive ability</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">📚 Elementary and Secondary Education (CSAT and School Grades)</h4>
+                            <ul class="space-y-2">
+                                <li>• <strong>EBS online lectures</strong>: essential for middle and high school students, audio provided as MP3</li>
+                                <li>• <strong>CSAT English listening</strong>: next sentence missed due to a 0.087-second delay</li>
+                                <li>• <strong>Education office online classes</strong>: audio quality managed without standards</li>
+                                <li class="text-red-600">→ Learning deficits and grade gaps arise</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">🌐 Language Test Preparation (MP3 Materials)</h4>
+                            <ul class="space-y-2">
+                                <li>• <strong>YBM, Hackers TOEIC</strong>: MP3 files provided, high-speed versions sold for a fee</li>
+                                <li>• <strong>Neungyule, Cheonilmun</strong>: textbook audio offered as MP3 downloads</li>
+                                <li>• <strong>TOEFL, IELTS</strong>: test center acoustics differ from the MP3 environment at home</li>
+                                <li class="text-red-600">→ Impossible to prepare for real test conditions; reduced ability to distinguish pronunciation</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">💼 Adult Job and Hobby Education</h4>
+                            <ul class="space-y-2">
+                                <li>• <strong>Class101, Fast Campus</strong>: 4K video vs. low-quality audio</li>
+                                <li>• <strong>Udemy, Inflearn</strong>: developer courses, listening fatigue from code explanations</li>
+                                <li>• <strong>Audiobooks (Millie's Library)</strong>: cause headaches during long listening</li>
+                                <li class="text-red-600">→ Imbalance: too much visual information, too little auditory information</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="key-stat">
+                        <h3 class="text-xl font-bold text-green-600 mb-3">🚨 Overall Situation</h3>
+                        <p class="mb-2"><strong>Universities and cyber universities</strong>: cost cutting comes first, no audio quality management</p>
+                        <p class="mb-2"><strong>Elementary and secondary education</strong>: customary MP3 use, learning deficits from a 0.1-second delay</p>
+                        <p class="mb-2"><strong>Language materials</strong>: centered on MP3 files, hindering pronunciation learning</p>
+                        <p><strong>Adult education</strong>: emphasis on visuals, neglect of auditory information quality</p>
+                    </div>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">🎓 Audio Quality Standards for the Age of AI Digital Textbooks</h3>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="key-stat">
+                            <h4 class="text-xl font-bold mb-3">📉 Digital Fatigue</h4>
+                            <p class="mb-2"><strong>MP3/AAC audio:</strong> requires continuous correction work by the brain</p>
+                            <p class="mb-2"><strong>Result:</strong> wasted learning energy, reduced concentration</p>
+                            <p class="text-red-600 font-bold">High-resolution audio = saved brain energy = improved learning efficiency</p>
+                        </div>
+
+                        <div class="key-stat">
+                            <h4 class="text-xl font-bold mb-3">📱 2025 AI Digital Textbooks</h4>
+                            <p class="mb-2"><strong>Problem:</strong> no audio quality standard</p>
+                            <p class="mb-2"><strong>Current state:</strong> customary use of 128kbps AAC</p>
+                            <p class="text-blue-600 font-bold">Legal mandate needed: lossless, at least 48kHz/16bit</p>
+                        </div>
+                    </div>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">🔬 Learning Efficiency Analysis</h3>
+
+                    <div class="key-stat">
+                        <h3 class="text-xl font-bold text-blue-600 mb-3">Low-quality audio = a learning handicap</h3>
+                        <ul class="space-y-2">
+                            <li>• CSAT listening: 0.1 seconds determines the correct answer rate</li>
+                            <li>• Language learning: accurate pronunciation and intonation are essential</li>
+                            <li>• Online lectures: fatigue rises sharply during long listening</li>
+                            <li>• Cognitive load on the brain: energy spent restoring audio</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 체육 분야 -->
+            <section id="sports" class="mb-16">
+                <div class="glass-card">
+                    <span class="policy-badge badge-sports">🏅 Sports</span>
+                    <h2 class="text-3xl md:text-4xl font-black mb-6 section-title"> A Hearing Environment Optimization Strategy<br> to Improve National Team Performance </h2>
+
+                    <!-- 핵심 요약 -->
+                    <div class="bg-yellow-50 border-l-4 border-yellow-600 p-6 mb-8 rounded-r-lg">
+                        <h3 class="text-xl font-bold text-yellow-900 mb-3">📌 Key Points</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-yellow-600 mr-2">•</span>
+                                <span><strong> Olympic gold medal margin</strong> - 0.005 seconds vs. MP3 delay of 0.087 seconds (a 17.4-fold difference)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-yellow-600 mr-2">•</span>
+                                <span><strong> Shooting precision</strong> - Unstable aim due to deltoid weakening; a 0.1-point difference changes the color of the medal</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-yellow-600 mr-2">•</span>
+                                <span><strong> National team training environment</strong> - A strategy for improving performance by optimizing the hearing environment</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 상세 설명 -->
+                    <div class="bg-white border border-yellow-200 p-6 mb-8 rounded-lg">
+                        <p class="text-gray-800 leading-relaxed"> Olympic gold medals are decided by 0.005 seconds, yet listening to MP3s causes a reaction delay of 0.087 seconds. That is 17.4 times the gold medal margin. Weakened deltoid muscle strength also lowers performance in precision events, affecting aiming stability in shooting, drawing the bowstring in archery and strokes in swimming. We must introduce "clean hearing zones" at national team training facilities and mandate high-resolution audio and DACs to win contests decided by 0.001 seconds. </p>
+                    </div>
+
+                    <!-- 이미지 갤러리 -->
+                    <div class="gallery-container" id="gallery-sports">
+                        <div class="gallery-autoplay-controls">
+                            <button class="autoplay-btn" onclick="toggleAutoplay('gallery-sports')" id="autoplay-btn-sports">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </button>
+                            <select class="speed-selector" onchange="changeSpeed('gallery-sports', this.value)">
+                                <option value="3000">3 sec</option>
+                                <option value="5000" selected>5 sec</option>
+                                <option value="7000">7 sec</option>
+                                <option value="10000">10 sec</option>
+                            </select>
+                        </div>
+                        <div class="gallery-counter">
+                            <span class="current-slide">1</span> / <span class="total-slides">15</span>
+                        </div>
+                        <button class="gallery-nav prev" onclick="changeSlide('gallery-sports', -1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-slider">
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_1.webp" loading="lazy" alt="Sports Material 1"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_2.webp" loading="lazy" alt="Sports Material 2"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_3.webp" loading="lazy" alt="Sports Material 3"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_4.webp" loading="lazy" alt="Sports Material 4"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_5.webp" loading="lazy" alt="Sports Material 5"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_6.webp" loading="lazy" alt="Sports Material 6"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_7.webp" loading="lazy" alt="Sports Material 7"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_8.webp" loading="lazy" alt="Sports Material 8"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_9.webp" loading="lazy" alt="Sports Material 9"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_10.webp" loading="lazy" alt="Sports Material 10"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_11.webp" loading="lazy" alt="Sports Material 11"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_12.webp" loading="lazy" alt="Sports Material 12"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_13.webp" loading="lazy" alt="Sports Material 13"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_14.webp" loading="lazy" alt="Sports Material 14"></div>
+                            <div class="gallery-slide"><img src="/docs/Marginal_Gains_Auditory_Performance_PNG/Marginal_Gains_Auditory_Performance_15.webp" loading="lazy" alt="Sports Material 15"></div>
+                        </div>
+                        <button class="gallery-nav next" onclick="changeSlide('gallery-sports', 1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-dots" id="dots-sports"></div>
+                    </div>
+
+                    <blockquote class="text-lg"> "In a world where 0.005 seconds decides the gold medal, a 0.087-second reaction delay means banishment from medal contention." </blockquote>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">🥇 Real Olympic Examples</h3>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="key-stat">
+                            <h4 class="text-xl font-bold mb-3">🏃 Noah Lyles (100 m Gold Medal)</h4>
+                            <p class="mb-2"><strong>Time:</strong> 9.784 seconds</p>
+                            <p class="mb-2"><strong>Margin over 2nd place:</strong> 0.005 seconds</p>
+                            <p class="text-red-600 font-bold">MP3 delay (0.087 seconds) = 17.4 times the gold medal margin</p>
+                        </div>
+
+                        <div class="key-stat">
+                            <h4 class="text-xl font-bold mb-3">🎯 Ban Hyo-jin (Shooting Gold Medal)</h4>
+                            <p class="mb-2"><strong>Shoot-off score:</strong> 10.4 points</p>
+                            <p class="mb-2"><strong>Margin over 2nd place:</strong> 0.1 points</p>
+                            <p class="text-red-600 font-bold">Deltoid weakening → unstable aim → change in medal color</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 공중이용시설 분야 -->
+            <section id="public" class="mb-16">
+                <div class="glass-card">
+                    <span class="policy-badge badge-public">🏢 Public-Use Facilities</span>
+                    <h2 class="text-3xl md:text-4xl font-black mb-6 section-title"> Regulating Digital Audio in Public-Use Facilities and<br> Considering Mandatory DAC Installation </h2>
+
+                    <!-- 핵심 요약 -->
+                    <div class="bg-orange-50 border-l-4 border-orange-600 p-6 mb-8 rounded-r-lg">
+                        <h3 class="text-xl font-bold text-orange-900 mb-3">📌 Key Points</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-orange-600 mr-2">•</span>
+                                <span><strong> Double waveform destruction</strong> - YouTube 128kbps AAC + EMI noise from PC sound cards</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-orange-600 mr-2">•</span>
+                                <span><strong> Auditory fine dust</strong> - Sound pollution in everyday spaces such as gyms, hospitals and kids' cafes</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-orange-600 mr-2">•</span>
+                                <span><strong> Mandatory DAC installation</strong> - Legislate DACs as essential environmental appliances, like air purifiers</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 상세 설명 -->
+                    <div class="bg-white border border-orange-200 p-6 mb-8 rounded-lg">
+                        <p class="text-gray-800 leading-relaxed"> When YouTube's 128kbps AAC audio is played on low-cost PCs in public places such as cafes, gyms and hospitals, "double waveform destruction" occurs. Electromagnetic noise (EMI) from the PC sound card is added to the initial compression loss, turning sound into auditory fine dust. This causes reduced muscle strength, disruption of the autonomic nervous system and emotional instability in children. DACs (sound purification devices) must be legislated as essential environmental appliances, like air purifiers, and their installation in public places made mandatory. </p>
+                    </div>
+
+                    <!-- 이미지 갤러리 -->
+                    <div class="gallery-container" id="gallery-public">
+                        <div class="gallery-autoplay-controls">
+                            <button class="autoplay-btn" onclick="toggleAutoplay('gallery-public')" id="autoplay-btn-public">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </button>
+                            <select class="speed-selector" onchange="changeSpeed('gallery-public', this.value)">
+                                <option value="3000">3 sec</option>
+                                <option value="5000" selected>5 sec</option>
+                                <option value="7000">7 sec</option>
+                                <option value="10000">10 sec</option>
+                            </select>
+                        </div>
+                        <div class="gallery-counter">
+                            <span class="current-slide">1</span> / <span class="total-slides">14</span>
+                        </div>
+                        <button class="gallery-nav prev" onclick="changeSlide('gallery-public', -1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-slider">
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_1.webp" loading="lazy" alt="Public Places Material 1"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_2.webp" loading="lazy" alt="Public Places Material 2"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_3.webp" loading="lazy" alt="Public Places Material 3"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_4.webp" loading="lazy" alt="Public Places Material 4"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_5.webp" loading="lazy" alt="Public Places Material 5"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_6.webp" loading="lazy" alt="Public Places Material 6"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_7.webp" loading="lazy" alt="Public Places Material 7"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_8.webp" loading="lazy" alt="Public Places Material 8"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_9.webp" loading="lazy" alt="Public Places Material 9"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_10.webp" loading="lazy" alt="Public Places Material 10"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_11.webp" loading="lazy" alt="Public Places Material 11"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_12.webp" loading="lazy" alt="Public Places Material 12"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_13.webp" loading="lazy" alt="Public Places Material 13"></div>
+                            <div class="gallery-slide"><img src="/docs/소리_청정_공간_설계_PNG/소리_청정_공간_설계_14.webp" loading="lazy" alt="Public Places Material 14"></div>
+                        </div>
+                        <button class="gallery-nav next" onclick="changeSlide('gallery-public', 1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-dots" id="dots-public"></div>
+                    </div>
+
+                    <blockquote class="text-lg"> "We must block the fine dust of sound. A DAC is an essential environmental appliance, just like an air purifier." </blockquote>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">⚠️ Double Waveform Destruction</h3>
+
+                    <div class="key-stat">
+                        <h3 class="text-xl font-bold text-red-600 mb-3">How Sound Pollution Occurs in Public Places</h3>
+                        <p class="mb-2"><strong>1st destruction:</strong> YouTube audio (128kbps AAC) - high frequencies deleted, staircase-shaped waveform</p>
+                        <p><strong>2nd destruction:</strong> PC sound card - electromagnetic noise (EMI) mixed in, waveform distorted</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 국방 분야 -->
+            <section id="defense" class="mb-16">
+                <div class="glass-card">
+                    <span class="policy-badge badge-defense">🛡️ Defense</span>
+                    <h2 class="text-3xl md:text-4xl font-black mb-6 section-title"> Digital Hearing Environment Optimization Rules<br> for Preserving Military Combat Power </h2>
+
+                    <!-- 핵심 요약 -->
+                    <div class="bg-red-50 border-l-4 border-red-600 p-6 mb-8 rounded-r-lg">
+                        <h3 class="text-xl font-bold text-red-900 mb-3">📌 Key Points</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-red-600 mr-2">•</span>
+                                <span><strong> Danger on par with drunk driving</strong> - 0.087-second delay = blood alcohol level of 0.05% (license suspension level)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-600 mr-2">•</span>
+                                <span><strong> Reduced combat power</strong> - A Mach 1.5 fighter jet is defenseless for 51 m; a truck travels an extra 1.67 m</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-600 mr-2">•</span>
+                                <span><strong> OODA loop</strong> - Loss of 20–30% of the time advantage in close combat, handing over the first shot</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 상세 설명 -->
+                    <div class="bg-white border border-red-200 p-6 mb-8 rounded-lg">
+                        <p class="text-gray-800 leading-relaxed"> The 0.087-second reaction delay caused by listening to MP3 for 10 minutes is equivalent to cognitive impairment at a blood alcohol concentration of 0.05% (license suspension level). In close combat, 20–30% of the time advantage is lost; a fighter jet flying at Mach 1.5 travels 51 m defenseless, and a truck moving at 60 km/h travels an additional 1.67 m. In modern warfare, where the speed of the OODA loop determines victory or defeat, optimizing combatants' auditory environment is key to preserving combat power. </p>
+                    </div>
+
+                    <!-- 이미지 갤러리 -->
+                    <div class="gallery-container" id="gallery-defense">
+                        <div class="gallery-autoplay-controls">
+                            <button class="autoplay-btn" onclick="toggleAutoplay('gallery-defense')" id="autoplay-btn-defense">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </button>
+                            <select class="speed-selector" onchange="changeSpeed('gallery-defense', this.value)">
+                                <option value="3000">3 sec</option>
+                                <option value="5000" selected>5 sec</option>
+                                <option value="7000">7 sec</option>
+                                <option value="10000">10 sec</option>
+                            </select>
+                        </div>
+                        <div class="gallery-counter">
+                            <span class="current-slide">1</span> / <span class="total-slides">15</span>
+                        </div>
+                        <button class="gallery-nav prev" onclick="changeSlide('gallery-defense', -1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-slider">
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_1.webp" loading="lazy" alt="Defense Material 1"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_2.webp" loading="lazy" alt="Defense Material 2"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_3.webp" loading="lazy" alt="Defense Material 3"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_4.webp" loading="lazy" alt="Defense Material 4"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_5.webp" loading="lazy" alt="Defense Material 5"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_6.webp" loading="lazy" alt="Defense Material 6"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_7.webp" loading="lazy" alt="Defense Material 7"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_8.webp" loading="lazy" alt="Defense Material 8"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_9.webp" loading="lazy" alt="Defense Material 9"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_10.webp" loading="lazy" alt="Defense Material 10"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_11.webp" loading="lazy" alt="Defense Material 11"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_12.webp" loading="lazy" alt="Defense Material 12"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_13.webp" loading="lazy" alt="Defense Material 13"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_14.webp" loading="lazy" alt="Defense Material 14"></div>
+                            <div class="gallery-slide"><img src="/docs/0_PNG.1_Second_Delay_Combat_Threat/0.1_Second_Delay_Combat_Threat_15.webp" loading="lazy" alt="Defense Material 15"></div>
+                        </div>
+                        <button class="gallery-nav next" onclick="changeSlide('gallery-defense', 1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-dots" id="dots-defense"></div>
+                    </div>
+
+                    <blockquote class="text-lg"> "A 0.1-second delay makes a fighter jet fly 51 m defenseless, makes a truck slide 1.67 m farther, and hands the enemy the first shot in close combat." </blockquote>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">⚔️ The OODA Loop and Cognitive Warfare</h3>
+
+                    <div class="key-stat">
+                        <h3 class="text-xl font-bold text-red-600 mb-3">MP3 = Cognitive Delay on the Level of Drunk Driving</h3>
+                        <p class="mb-2"><strong>0.087-second delay</strong> = blood alcohol concentration of <strong>0.05%</strong> (license suspension level)</p>
+                        <p>The same risk as having all service members stand guard duty "under the influence of alcohol"</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 영어해방 분야 -->
+            <section id="english-liberation" class="mb-16">
+                <div class="glass-card">
+                    <span class="policy-badge badge-parliament">🌏 English Liberation</span>
+                    <h2 class="text-3xl md:text-4xl font-black mb-6 section-title"> A Strategy for Building a High-Quality Audio Environment <br>to Innovate English Education in South Korea </h2>
+
+                    <!-- 핵심 요약 -->
+                    <div class="bg-purple-50 border-l-4 border-purple-600 p-6 mb-8 rounded-r-lg">
+                        <h3 class="text-xl font-bold text-purple-900 mb-3">📌 Key Summary</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-purple-600 mr-2">• </span>
+                                <span><strong>The listening test trap</strong> - Unfairness caused by low-quality audio in exams such as the CSAT (Korean college entrance exam), TOEIC and TOEFL</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-purple-600 mr-2">• </span>
+                                <span><strong>Impaired pronunciation learning</strong> - Subtle pronunciation differences and nuances cannot be recognized</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-purple-600 mr-2">• </span>
+                                <span><strong>Limits on AI learning</strong> - Learning effectiveness is halved by reduced speech recognition (STT) accuracy</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 상세 설명 -->
+                    <div class="bg-white border border-purple-200 p-6 mb-8 rounded-lg">
+                        <p class="text-gray-800 leading-relaxed"> The key to learning English is the ability to distinguish accurate pronunciation and subtle nuances. However, audio with lossy compression, such as MP3, deletes high-frequency bands, blurring subtle pronunciation differences such as 's' versus 'th' and 'l' versus 'r'. In the CSAT English listening test, a 0.087-second reaction delay causes test takers to miss the next sentence, and in learning based on AI speech recognition, it prevents learners from receiving accurate feedback. High-quality lossless audio is essential infrastructure that guarantees fairness and efficiency in English education. </p>
+                    </div>
+
+                    <!-- 이미지 갤러리 -->
+                    <div class="gallery-container" id="gallery-english-liberation">
+                        <div class="gallery-autoplay-controls">
+                            <button class="autoplay-btn" onclick="toggleAutoplay('gallery-english-liberation')" id="autoplay-btn-english-liberation">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </button>
+                            <select class="speed-selector" onchange="changeSpeed('gallery-english-liberation', this.value)">
+                                <option value="3000">3 sec</option>
+                                <option value="5000" selected>5 sec</option>
+                                <option value="7000">7 sec</option>
+                                <option value="10000">10 sec</option>
+                            </select>
+                        </div>
+                        <div class="gallery-counter">
+                            <span class="current-slide">1</span> / <span class="total-slides">15</span>
+                        </div>
+                        <button class="gallery-nav prev" onclick="changeSlide('gallery-english-liberation', -1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-slider">
+                            <div class="gallery-slide"><img src="/docs/english/Slide1.png" loading="lazy" alt="English Liberation Material 1"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide2.png" loading="lazy" alt="English Liberation Material 2"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide3.png" loading="lazy" alt="English Liberation Material 3"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide4.png" loading="lazy" alt="English Liberation Material 4"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide5.png" loading="lazy" alt="English Liberation Material 5"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide6.png" loading="lazy" alt="English Liberation Material 6"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide7.png" loading="lazy" alt="English Liberation Material 7"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide8.png" loading="lazy" alt="English Liberation Material 8"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide9.png" loading="lazy" alt="English Liberation Material 9"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide10.png" loading="lazy" alt="English Liberation Material 10"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide11.png" loading="lazy" alt="English Liberation Material 11"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide12.png" loading="lazy" alt="English Liberation Material 12"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide13.png" loading="lazy" alt="English Liberation Material 13"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide14.png" loading="lazy" alt="English Liberation Material 14"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide15.png" loading="lazy" alt="English Liberation Material 15"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide16.png" loading="lazy" alt="English Liberation Material 16"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide17.png" loading="lazy" alt="English Liberation Material 17"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide18.png" loading="lazy" alt="English Liberation Material 18"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide19.png" loading="lazy" alt="English Liberation Material 19"></div>
+                            <div class="gallery-slide"><img src="/docs/english/Slide20.png" loading="lazy" alt="English Liberation Material 20"></div>
+                        </div>
+                        <button class="gallery-nav next" onclick="changeSlide('gallery-english-liberation', 1)">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                        <div class="gallery-dots" id="dots-english-liberation"></div>
+                    </div>
+
+                    <blockquote class="text-lg"> "Success in learning English begins with hearing accurate sound. High-quality audio is basic infrastructure that guarantees fair educational opportunities." </blockquote>
+
+                    <h3 class="text-2xl font-bold mt-8 mb-4 section-title">🎓 Ways to Innovate English Education</h3>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">📝 Exam Fairness</h4>
+                            <ul class="space-y-2">
+                                <li>• Provide high-quality audio for the CSAT English listening test</li>
+                                <li>• Standardize audio quality for official exams such as TOEIC and TOEFL</li>
+                                <li>• Regulate audio quality in mock exams</li>
+                            </ul>
+                        </div>
+                        <div class="highlight-box">
+                            <h4 class="text-xl font-bold mb-3">🤖 AI Learning Environment</h4>
+                            <ul class="space-y-2">
+                                <li>• Improve speech recognition (STT) accuracy</li>
+                                <li>• Improve the precision of pronunciation correction systems</li>
+                                <li>• Make high-quality audio mandatory for AI tutors</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="key-stat">
+                        <h3 class="text-xl font-bold text-purple-600 mb-3">The Educational Value of High-Quality Audio</h3>
+                        <p class="mb-2"><strong>Ability to distinguish pronunciation</strong>: Subtle pronunciation differences can be recognized</p>
+                        <p class="mb-2"><strong>Learning efficiency</strong>: Better concentration through reduced brain fatigue</p>
+                        <p><strong>Guaranteed fairness</strong>: Equal learning opportunities for all learners</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">WAV Original Sound</h3>
+                    <p class="text-gray-400">Protecting the public's right to health by improving digital audio quality</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/en/" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="#parliament" class="text-gray-400 hover:text-white">National Assembly Forum</a></li>
+                        <li><a href="#education" class="text-gray-400 hover:text-white">Education</a></li>
+                        <li><a href="#sports" class="text-gray-400 hover:text-white">Sports</a></li>
+                        <li><a href="#public" class="text-gray-400 hover:text-white">Public Facilities</a></li>
+                        <li><a href="#defense" class="text-gray-400 hover:text-white">Defense</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact</h3>
+                    <p class="text-gray-400">Policy proposals and partnership inquiries welcome</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>© 2025 WAV Original Sound. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Gallery functionality
+        const galleries = {};
+
+        function initGallery(galleryId) {
+            const gallery = document.getElementById(galleryId);
+            if (!gallery) return;
+
+            const slider = gallery.querySelector('.gallery-slider');
+            const slides = gallery.querySelectorAll('.gallery-slide');
+            const dotsContainer = document.getElementById('dots-' + galleryId.replace('gallery-', ''));
+            const currentSlideEl = gallery.querySelector('.current-slide');
+            const totalSlidesEl = gallery.querySelector('.total-slides');
+
+            galleries[galleryId] = {
+                currentIndex: 0,
+                totalSlides: slides.length,
+                slider: slider,
+                currentSlideEl: currentSlideEl,
+                totalSlidesEl: totalSlidesEl,
+                isPlaying: false,
+                intervalId: null,
+                speed: 5000
+            };
+
+            // Create dots
+            if (dotsContainer) {
+                for (let i = 0; i < slides.length; i++) {
+                    const dot = document.createElement('div');
+                    dot.className = 'gallery-dot';
+                    if (i === 0) dot.classList.add('active');
+                    dot.onclick = () => goToSlide(galleryId, i);
+                    dotsContainer.appendChild(dot);
+                }
+            }
+
+            totalSlidesEl.textContent = slides.length;
+        }
+
+        function changeSlide(galleryId, direction, fromAutoplay = false) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            // Stop autoplay if manually navigating
+            if (gallery.isPlaying && !fromAutoplay) {
+                toggleAutoplay(galleryId);
+            }
+
+            gallery.currentIndex += direction;
+
+            if (gallery.currentIndex < 0) {
+                gallery.currentIndex = gallery.totalSlides - 1;
+            } else if (gallery.currentIndex >= gallery.totalSlides) {
+                gallery.currentIndex = 0;
+            }
+
+            updateGallery(galleryId);
+        }
+
+        function goToSlide(galleryId, index) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            // Stop autoplay when clicking dots
+            if (gallery.isPlaying) {
+                toggleAutoplay(galleryId);
+            }
+
+            gallery.currentIndex = index;
+            updateGallery(galleryId);
+        }
+
+        function updateGallery(galleryId) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            const offset = -gallery.currentIndex * 100;
+            gallery.slider.style.transform = `translateX(${offset}%)`;
+            gallery.currentSlideEl.textContent = gallery.currentIndex + 1;
+
+            // Update dots
+            const dotsContainer = document.getElementById('dots-' + galleryId.replace('gallery-', ''));
+            if (dotsContainer) {
+                const dots = dotsContainer.querySelectorAll('.gallery-dot');
+                dots.forEach((dot, index) => {
+                    if (index === gallery.currentIndex) {
+                        dot.classList.add('active');
+                    } else {
+                        dot.classList.remove('active');
+                    }
+                });
+            }
+        }
+
+        function toggleAutoplay(galleryId) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            const btn = document.getElementById('autoplay-btn-' + galleryId.replace('gallery-', ''));
+            if (!btn) return;
+
+            if (gallery.isPlaying) {
+                // Stop autoplay
+                clearInterval(gallery.intervalId);
+                gallery.isPlaying = false;
+                btn.classList.remove('playing');
+                // Change to play icon
+                btn.innerHTML = `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>`;
+            } else {
+                // Start autoplay
+                gallery.isPlaying = true;
+                btn.classList.add('playing');
+                // Change to pause icon
+                btn.innerHTML = `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 9v6m4-6v6m7-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>`;
+
+                gallery.intervalId = setInterval(() => {
+                    changeSlide(galleryId, 1, true);
+                }, gallery.speed);
+            }
+        }
+
+        function changeSpeed(galleryId, speed) {
+            const gallery = galleries[galleryId];
+            if (!gallery) return;
+
+            gallery.speed = parseInt(speed);
+
+            // If currently playing, restart with new speed
+            if (gallery.isPlaying) {
+                clearInterval(gallery.intervalId);
+                gallery.intervalId = setInterval(() => {
+                    changeSlide(galleryId, 1, true);
+                }, gallery.speed);
+            }
+        }
+
+        // Initialize all galleries
+        document.addEventListener('DOMContentLoaded', () => {
+            initGallery('gallery-parliament');
+            initGallery('gallery-education');
+            initGallery('gallery-sports');
+            initGallery('gallery-public');
+            initGallery('gallery-defense');
+            initGallery('gallery-english-liberation');
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+    <a href="/policy.html" data-lang-switch style="position:fixed;left:12px;bottom:12px;z-index:2147483000;background:#111827;color:#fff;font:600 13px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.3);text-decoration:none">한국어</a>
+</body>
+</html>
