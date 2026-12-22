@@ -2,3 +2,10 @@ node_modules
 .vercel
 .DS_Store
 *.log
+
+# Secrets and keys
+.env
+.env.*
+!.env.example
+github_pat_*
+*.pem

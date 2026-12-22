@@ -1,0 +1,11 @@
+# Keep server-side and private files off the static site
+.env
+.env.*
+**/.env
+**/.env.*
+github_pat_*
+functions
+firebase.json
+firestore.rules
+firestore.indexes.json
+storage.rules
