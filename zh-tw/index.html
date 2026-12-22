@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" class="overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>有益身體的WAV原音。MP3=有損壓縮=大腦疲勞=專注力下降</title>
+    <meta name="description" content="提供WAV原音影片，30天打通英語聽力">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="fb:app_id" content="1234567890">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mp3-free.app/">
+    <meta property="og:title" content="有益身體的WAV原音。MP3=有損壓縮=大腦疲勞=專注力下降">
+    <meta property="og:description" content="提供WAV原音影片，30天打通英語聽力">
+    <meta property="og:image" content="https://mp3-free.app/asset/meta-image-book-cover.png?v=3">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Daechung English 速聽30天">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://mp3-free.app/">
+    <meta property="twitter:title" content="有益身體的WAV原音。MP3=有損壓縮=大腦疲勞=專注力下降">
+    <meta property="twitter:description" content="提供WAV原音影片，30天打通英語聽力">
+    <meta property="twitter:image" content="https://mp3-free.app/asset/meta-image-book-cover.png?v=3">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFNKDVP6VE"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-MFNKDVP6VE');
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-storage-compat.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #ffffff;
+            color: #1a202c;
+            line-height: 1.7;
+        }
+
+        /* Enhanced UI System */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 700px;
+            margin: 0 auto;
+            height: 350px;
+        }
+
+        @media (max-width: 640px) {
+            .chart-container {
+                height: 280px;
+            }
+        }
+
+        /* Enhanced Hero Section */
+        .hero-gradient {
+            background: linear-gradient(135deg, #1925FA 0%, #005A9C 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-gradient::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 15s ease-in-out infinite;
+        }
+
+        .hero-gradient::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.05) 50%, transparent 70%);
+            animation: shimmer 8s ease-in-out infinite;
+        }
+
+        /* Enhanced Glass Card System */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Enhanced Section Title */
+        .section-title {
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #1925FA, #005A9C);
+            border-radius: 2px;
+        }
+
+        /* Enhanced Button */
+        .enhanced-btn {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            z-index: 1;
+        }
+
+        .enhanced-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .enhanced-btn:hover::before {
+            left: 100%;
+        }
+
+        /* Enhanced Image Card */
+        .image-card {
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .image-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .image-card img {
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Enhanced Section Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 0.5;
+            }
+            50% {
+                transform: scale(1.1);
+                opacity: 0.8;
+            }
+        }
+
+        @keyframes shimmer {
+            0% {
+                transform: translateX(-100%);
+            }
+            100% {
+                transform: translateX(100%);
+            }
+        }
+
+        /* Enhanced Progress Bar */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 4px;
+            background: linear-gradient(90deg, #1925FA, #005A9C);
+            z-index: 1000;
+            transition: width 0.1s ease;
+        }
+
+        /* Enhanced Navigation */
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #1925FA, #005A9C);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(0, 90, 156, 0.1);
+            transition: all 0.3s ease;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 70px rgba(0, 90, 156, 0.15);
+        }
+
+        .section-title {
+            color: #005A9C;
+            font-weight: 900;
+        }
+
+        .warning-text {
+            color: #E53E3E;
+            font-weight: 700;
+        }
+
+        .safe-text {
+            color: #38A169;
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 5px solid #005A9C;
+            padding-left: 1.5rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+            color: #2d3748;
+            background: rgba(0, 90, 156, 0.05);
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+        }
+
+        .image-card {
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+            margin-bottom: 1rem;
+        }
+
+        .image-card:hover {
+            transform: scale(1.02);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 1rem;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            margin: 2rem 0;
+        }
+
+        /* 슬라이드 스타일 */
+        #recent-applicants-slider {
+            min-height: 200px;
+        }
+
+        .applicant-slide {
+            min-width: 100%;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .applicant-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            width: 100%;
+            max-width: 400px;
+            color: white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .applicant-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .slider-indicator {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #cbd5e0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .slider-indicator.active {
+            background: #667eea;
+            width: 30px;
+            border-radius: 5px;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .platform-badge {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .platform-badge:hover {
+            border-color: #005A9C;
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 90, 156, 0.2);
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+        }
+
+        .nav-link:hover {
+            background: rgba(0, 90, 156, 0.1);
+            transform: scale(1.05);
+        }
+
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+
+        /* 재생 버튼 반응형 스타일 */
+        #play-overlay {
+            padding: 12px 28px;
+            font-size: 16px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.4);
+        }
+
+        @media (max-width: 640px) {
+            #play-overlay {
+                padding: 10px 20px;
+                font-size: 14px;
+                box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+            }
+        }
+
+        @media (min-width: 768px) {
+            #play-overlay {
+                padding: 16px 36px;
+                font-size: 18px;
+                box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+            }
+        }
+    </style>
+    <style>
+        .hero-slide-image {
+            opacity: 0;
+            transform: translateX(40px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+        .hero-slide-image.show {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .hero-slide-image.slide-out {
+            opacity: 0;
+            transform: translateX(-40px);
+        }
+    </style>
+    <!-- Vercel Web Analytics -->
+    <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+    <style>
+        nav a, nav button { white-space: nowrap; }
+        a.enhanced-btn { display: inline-block; max-width: 100%; }
+        @media (min-width: 768px) and (max-width: 1439px) {
+            nav .max-w-7xl > .flex > .hidden { gap: 2px; }
+            nav .max-w-7xl > .flex > .hidden > * { margin-left: 0 !important; font-size: 12px; padding-left: 6px; padding-right: 6px; }
+            nav .max-w-7xl > .flex > a { font-size: 16px; }
+        }
+        @media (min-width: 768px) and (max-width: 1023px) {
+            nav .max-w-7xl > .flex { flex-wrap: wrap; }
+            nav .max-w-7xl > .flex > .hidden { flex-wrap: wrap; row-gap: 4px; }
+        }
+        @media (max-width: 767px) {
+            a.enhanced-btn { font-size: 15px; padding: 14px 22px; }
+            nav .max-w-7xl > .flex { flex-wrap: wrap; row-gap: 6px; }
+            nav .text-2xl, nav a.text-xl { white-space: normal; font-size: 17px; line-height: 1.25; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>html body, body * { font-family: 'Noto Sans TC','PingFang TC','Microsoft JhengHei', sans-serif !important; }</style>
+</head>
+<body class="smooth-scroll bg-gray-50 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full shadow-lg z-50" style="background: #1925FA; backdrop-filter: blur(10px);">
+        <div class="max-w-7xl mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <a href="/admin.html" class="text-2xl font-bold text-white hover:opacity-80 cursor-pointer">Daechung English</a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="#hero" class="nav-link text-white hover:bg-white hover:bg-opacity-20">首頁</a>
+                    <a href="#evidence" class="nav-link text-white hover:bg-white hover:bg-opacity-20">節目實驗</a>
+                    <a href="#earlybird" class="nav-link text-white bg-yellow-400 bg-opacity-30 hover:bg-opacity-50">🎁 早鳥優惠</a>
+                    <a href="#expert" class="nav-link text-white hover:bg-white hover:bg-opacity-20">專家</a>
+                    <a href="#comparison" class="nav-link text-white hover:bg-white hover:bg-opacity-20">速聽比較</a>
+                    <a href="#choice" class="nav-link text-white hover:bg-white hover:bg-opacity-20">我們的選擇</a>
+                    <a href="/zh-tw/policy.html" class="bg-yellow-400 text-black font-bold hover:bg-yellow-500 px-4 py-2 rounded-lg transition-all">政策建議</a>
+                    <a href="/zh-tw/archive/mp3-info.html" class="bg-blue-500 text-white font-bold hover:bg-blue-600 px-4 py-2 rounded-lg transition-all">📊 MP3 Archive</a>
+                    <a href="https://www.k-beauty-english.app" target="_blank" rel="noopener noreferrer"
+                       class="bg-gradient-to-r from-pink-500 to-purple-600 text-white px-4 py-2 rounded-lg font-bold hover:from-pink-600 hover:to-purple-700 transform hover:scale-105 transition-all shadow-lg"> 📱 體驗App </a>
+                    <button id="desktop-menu-btn" class="text-white p-2 hover:bg-white hover:bg-opacity-20 rounded">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button and APP Button -->
+                <div class="md:hidden flex items-center gap-1.5">
+                    <a href="/zh-tw/policy.html" class="text-black text-xs font-bold bg-yellow-400 hover:bg-yellow-500 px-2 py-1.5 rounded-lg shadow-md transform hover:scale-105 transition-all whitespace-nowrap"> 政策建議 </a>
+                    <a href="/zh-tw/archive/mp3-info.html" class="bg-blue-500 text-white text-xs font-bold hover:bg-blue-600 px-2 py-1.5 rounded-lg shadow-md transform hover:scale-105 transition-all whitespace-nowrap"> 📊 MP3 </a>
+                    <a href="https://www.k-beauty-english.app" target="_blank" rel="noopener noreferrer"
+                       class="bg-gradient-to-r from-pink-500 to-purple-600 text-white px-2 py-1.5 rounded-lg text-xs font-bold hover:from-pink-600 hover:to-purple-700 transition-all shadow-lg whitespace-nowrap"> 📱 App </a>
+                    <button id="mobile-menu-btn" class="text-white p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu (now works on all screen sizes) -->
+            <div id="mobile-menu" class="hidden mt-4 pb-4 space-y-2">
+                <a href="#hero" class="block text-white hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded">首頁</a>
+                <a href="#evidence" class="block text-white hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded">節目實驗</a>
+                <a href="#earlybird" class="block text-white bg-yellow-400 bg-opacity-30 hover:bg-opacity-50 px-4 py-2 rounded">🎁 早鳥優惠</a>
+                <a href="#expert" class="block text-white hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded">專家</a>
+                <a href="#comparison" class="block text-white hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded">速聽比較</a>
+                <a href="#choice" class="block text-white hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded">我們的選擇</a>
+                <a href="/zh-tw/policy.html" class="block bg-yellow-400 text-black font-bold hover:bg-yellow-500 px-4 py-2 rounded">政策建議</a>
+                <a href="/zh-tw/archive/mp3-info.html" class="block bg-blue-500 text-white font-bold hover:bg-blue-600 px-4 py-2 rounded">📊 MP3 Archive</a>
+                <a href="https://www.k-beauty-english.app" target="_blank" rel="noopener noreferrer"
+                   class="block bg-gradient-to-r from-pink-500 to-purple-600 text-white px-4 py-2 rounded-lg font-bold text-center hover:from-pink-600 hover:to-purple-700 transition-all shadow-lg"> 📱 體驗App </a>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function setupHeroMediaCycle() {
+            const firstImage = document.getElementById('hero-image-1');
+            const gifImage = document.getElementById('hero-image-2');
+            const youtubeWrapper = document.getElementById('hero-youtube');
+            const youtubeIframe = document.getElementById('hero-youtube-iframe');
+            const playOverlay = document.getElementById('play-overlay');
+            const mediaWrapper = document.getElementById('hero-media-container');
+            const videoUrl = 'https://www.youtube-nocookie.com/embed/6xhwSSWzceQ?rel=0&modestbranding=1&autoplay=1';
+
+            if (!firstImage || !gifImage || !youtubeWrapper || !mediaWrapper) return;
+
+            const showElement = (el) => { 
+                if (!el) return; 
+                el.classList.remove('slide-out');
+                el.style.display = 'block'; 
+                requestAnimationFrame(() => el.classList.add('show'));
+            };
+            const hideElement = (el) => { 
+                if (!el) return;
+                el.classList.remove('show');
+                el.classList.add('slide-out');
+                setTimeout(() => { 
+                    el.style.display = 'none'; 
+                    el.classList.remove('slide-out');
+                }, 600);
+            };
+
+            const startSequence = () => {
+                showElement(firstImage);
+                hideElement(gifImage);
+                hideElement(youtubeWrapper);
+                playOverlay.style.display = 'block';
+
+                setTimeout(() => {
+                    hideElement(firstImage);
+                    showElement(gifImage);
+
+                    const gifDuration = parseInt(gifImage.dataset.duration, 10) || 5000;
+                    setTimeout(() => {
+                        hideElement(gifImage);
+                        showElement(youtubeWrapper);
+                        youtubeIframe.src = videoUrl;
+                        playOverlay.style.display = 'none';
+                    }, gifDuration);
+                }, 3000);
+            };
+
+            startSequence();
+
+            mediaWrapper.addEventListener('click', () => {
+                hideElement(firstImage);
+                hideElement(gifImage);
+                showElement(youtubeWrapper);
+                youtubeIframe.src = videoUrl;
+                playOverlay.style.display = 'none';
+            });
+        });
+
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Desktop menu toggle (hamburger menu for PC)
+        document.getElementById('desktop-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-gradient flex items-center justify-center relative pt-20 md:pt-40 py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-4 text-center relative z-10">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-white mb-8 fade-in-up"> 英語學習的差異，始於<br><span class="text-yellow-300 font-bold">「聲音」</span></h1>
+            <p class="text-xl md:text-3xl text-gray-200 mb-8 fade-in-up max-w-4xl mx-auto px-4"> 為什麼Daechung English選擇WAV，而不是MP3？ </p>
+            <a href="#prenatal" class="enhanced-btn bg-white text-blue-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-blue-50 transition-all transform hover:scale-105 shadow-2xl fade-in-up">
+                <span class="relative z-10">MBC《生命之聲》- 胎兒對MP3的反應 ↓</span>
+            </a>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent"></div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="bg-white">
+        <div class="max-w-7xl mx-auto px-4 py-4 md:p-8">
+
+            <!-- Bookstore Image Section -->
+            <section class="mb-12" id="hero-media-section">
+                <div class="glass-card max-w-3xl md:max-w-5xl mx-auto">
+                    <div class="image-card" id="hero-media-container" style="position: relative; cursor: pointer; overflow: hidden;">
+                        <!-- Image carousel items -->
+                        <img id="hero-image-1" src="/asset/bookevent3.png" alt="Daechung English活動說明圖片" loading="lazy" class="w-full h-auto hero-slide-image show">
+                        <img id="hero-image-2" src="/asset/bookstore3.gif" alt="《Daechung English 速聽30天》書店陳列" loading="lazy" class="w-full h-auto hero-slide-image" style="display: none;" data-duration="8000">
+
+                        <!-- YouTube 플레이어 (숨김) -->
+                        <div id="hero-youtube" class="video-container" style="display: none; margin: 0; position: relative;">
+                            <iframe id="hero-youtube-iframe"
+                                    src=""
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen
+                                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                            </iframe>
+                            <!-- 재생 버튼 오버레이 (항상 표시) -->
+                            <div id="play-overlay" style="display: block; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: rgba(255, 59, 48, 0.95); color: white; padding: 12px 28px; border-radius: 50px; z-index: 1000; cursor: pointer; font-size: 16px; font-weight: bold; box-shadow: 0 6px 24px rgba(0,0,0,0.4); transition: all 0.3s ease; backdrop-filter: blur(10px);"> 🔊 開始播放 </div>
+                        </div>
+                    </div>
+                    <p class="text-center text-gray-700 font-semibold mt-4 text-lg"> 購書活動：早鳥100名，體驗課程優惠 + 提供WAV原音影片 </p>
+
+                    <!-- Enhanced Action Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-6 mt-8 justify-center">
+                        <a href="https://mp3-free.app/#earlybird" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white bg-gradient-to-r from-amber-500 to-orange-600 rounded-lg shadow-lg hover:from-amber-600 hover:to-orange-700 transform hover:scale-105 transition-all duration-200"> 🎓 Daechung English體驗課程活動 </a>
+                        <a href="https://product.kyobobook.co.kr/detail/S000218549943"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white bg-gradient-to-r from-blue-600 to-blue-700 rounded-lg shadow-lg hover:from-blue-700 hover:to-blue-800 transform hover:scale-105 transition-all duration-200"> 📚 教保文庫購書 </a>
+                    </div>
+
+                    <!-- YouTube 영상 -->
+                    <div class="mt-8">
+                        <div class="video-container">
+                            <iframe
+                                src="https://www.youtube-nocookie.com/embed/YTzTnUBTzTE?rel=0&modestbranding=1"
+                                title="《Daechung English 速聽30天》介紹影片"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen
+                                referrerpolicy="strict-origin-when-cross-origin">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Expert Section -->
+            <section id="expert" class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 1. 《生命之聲》製作人南宇善為Daechung English出版撰寫的推薦文 </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-6"> 當年提出「MP3有害論」、締造四冠王神話的《生命之聲》製作人南宇善（現任仁川貝多芬之家負責人、音響評論家）特別捎來推薦文，支持我們Daechung English App的選擇。 </p>
+
+                <div class="glass-card bg-blue-50 border-l-4 border-blue-400">
+                    <div class="flex flex-col md:flex-row items-center gap-6 mb-6">
+                        <div class="image-card w-64 h-64 md:w-72 md:h-72 flex-shrink-0">
+                            <img src="/asset/nam-woosun.png" alt="製作人南宇善" class="w-full h-full object-cover rounded-lg">
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2 text-blue-700">製作人南宇善</h3>
+                            <p class="text-lg text-gray-700"> 前MBC製作人 /《生命之聲》導演<br> 現任仁川貝多芬之家負責人、音響評論家 </p>
+                        </div>
+                    </div>
+
+                    <blockquote class="bg-white">
+                        <p class="text-lg mb-4"> 「幾乎所有英語App都以效率為優先，用資料量小的MP3檔製作語音資料，這次開發的速聽英語App卻堂堂正正地完成了<strong class="text-blue-700">以『WAV檔（無損音源）』作為音源的壯舉</strong>。」 </p>
+                        <p class="text-lg mb-4"> 「這就好比不用乾肉片做牛排，而是<strong class="text-blue-700">用肉汁四溢的韓牛菲力來做牛排，差別就有這麼大</strong>。」 </p>
+                        <p class="text-lg mb-4"> 「速聽英語App的音源以WAV製作成影片，並在YouTube上使用，因此<strong class="text-blue-700">即使快速播放也能聽得更清楚</strong>。以無損音源製作的英語語音，<strong class="text-blue-700">減輕了長時間聆聽的疲勞，讓更有效率的英語學習</strong>成為可能。謹向作者這種科學的思維與認知致敬。」 </p>
+                        <cite class="block text-right font-bold text-gray-700 mt-4"> - 南宇善（前MBC製作人 /《生命之聲》導演） </cite>
+                    </blockquote>
+                </div>
+
+                <!-- Book Cover Section -->
+                <div class="glass-card mt-8 bg-gradient-to-br from-purple-50 to-blue-50">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">📚 進一步了解WAV速聽學習法</h3>
+                    <div class="flex flex-col md:flex-row items-center gap-8">
+                        <div class="image-card w-full md:w-1/3 max-w-xs">
+                            <img src="/asset/bookstore1.gif" alt="Daechung English速聽學習法書籍封面" loading="lazy" class="w-full h-auto rounded-lg shadow-2xl">
+                        </div>
+                        <div class="flex-1 text-center md:text-left">
+                            <h4 class="text-xl md:text-2xl font-bold text-blue-700 mb-4"> WAV無損音源與<br>速聽學習的科學原理 </h4>
+                            <p class="text-lg text-gray-700 leading-relaxed mb-4"> 製作人南宇善推薦、以WAV音源為基礎的速聽學習法，所有內容都能在本書中詳細了解。 </p>
+                            <ul class="text-left space-y-2 text-gray-700 mb-6">
+                                <li class="flex items-start">
+                                    <span class="text-blue-600 mr-2">✓</span>
+                                    <span>無損音源對學習效果的影響</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-blue-600 mr-2">✓</span>
+                                    <span>速聽訓練的科學原理與實戰方法</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-blue-600 mr-2">✓</span>
+                                    <span>MP3 vs WAV比較實驗結果</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Comparison Section -->
+            <section id="comparison" class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 2. 我們的發現：「速聽」證明了WAV的優越性 </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> 在我們的核心訓練法「2~4倍速速聽」過程中，我們發現了MP3的致命局限。高倍速播放時，MP3因資訊流失而聲音糊成一團，WAV則保留原始資訊，維持了清晰度。 </p>
+
+                <!-- 속청 비교 차트 -->
+                <div class="glass-card">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">各倍速音源清晰度比較</h3>
+                    <div class="chart-container" style="max-width: 800px;">
+                        <canvas id="speedChart"></canvas>
+                    </div>
+                    <p class="mt-4 text-center text-lg"> 倍速越高，MP3的資訊流失越明顯，<span class="warning-text">辨識率急遽下降</span>。相較之下，WAV即使在高倍速下也能<span class="safe-text">維持清晰的聲音</span>，將速聽學習效果發揮到極致。 </p>
+                </div>
+
+                <!-- WAV & MP3 한글속청 영상 비교 -->
+                <div class="glass-card mt-8">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">📺 以WAV製作的韓語速聽實際影片</h3>
+
+                    <!-- 2-column grid for desktop, 1-column for mobile -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <!-- WAV 영상 -->
+                        <div>
+                            <div class="video-container">
+                                <iframe
+                                    src="https://www.youtube-nocookie.com/embed/6xhwSSWzceQ?rel=0&modestbranding=1"
+                                    title="以WAV製作的韓語速聽影片"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    allowfullscreen
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <p class="text-center text-gray-600 mt-4 font-semibold"> ✅ WAV無損音源 - 高倍速下音質依然清晰 </p>
+                        </div>
+
+                        <!-- MP3 영상 -->
+                        <div>
+                            <div class="video-container">
+                                <iframe
+                                    src="https://www.youtube-nocookie.com/embed/4JU_nKGYVH4?rel=0&modestbranding=1"
+                                    title="以MP3製作的韓語速聽影片"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    allowfullscreen
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <p class="text-center text-gray-600 mt-4 font-semibold"> ⚠️ 以MP3製作的影片 - 高倍速下音質下降 </p>
+                        </div>
+                    </div>
+
+                    <p class="text-center text-lg text-gray-700"> 請比較兩支影片，親自確認WAV與MP3的音質差異 </p>
+                </div>
+            </section>
+
+            <!-- K-Beauty-Mobile App Section -->
+            <section class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> Daechung English App：用WAV無損音源學習 </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> K-Beauty-Mobile App以WAV無損音源為基礎，透過速聽訓練與有趣的資料集，提出英語學習的新典範 </p>
+
+                <!-- 앱 주요 기능 -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div class="glass-card text-center transform hover:scale-105 transition-transform">
+                        <div class="text-6xl mb-4">🎵</div>
+                        <h3 class="text-2xl font-bold mb-3 section-title">WAV無損音源</h3>
+                        <p class="text-lg text-gray-700 leading-relaxed"> 所有學習內容皆以WAV格式提供，保證<span class="font-bold text-blue-700">高倍速下音質依然清晰</span> </p>
+                    </div>
+
+                    <div class="glass-card text-center transform hover:scale-105 transition-transform">
+                        <div class="text-6xl mb-4">⚡</div>
+                        <h3 class="text-2xl font-bold mb-3 section-title">速聽訓練功能</h3>
+                        <p class="text-lg text-gray-700 leading-relaxed"> 透過2~4倍速速聽訓練，<span class="font-bold text-blue-700">快速銘刻大腦的英語迴路</span>，將聽力發揮到極致 </p>
+                    </div>
+
+                    <div class="glass-card text-center transform hover:scale-105 transition-transform">
+                        <div class="text-6xl mb-4">📊</div>
+                        <h3 class="text-2xl font-bold mb-3 section-title">3種資料集</h3>
+                        <p class="text-lg text-gray-700 leading-relaxed"> 透過K-Beauty、美劇《慾望城市》、《KPop獵魔女團》等<span class="font-bold text-blue-700">有趣的內容</span>，開心學英語 </p>
+                    </div>
+                </div>
+
+                <!-- 앱 스크린샷 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                    <a href="https://k-beauty-english.app/" target="_blank" rel="noopener noreferrer" class="glass-card transform hover:scale-105 transition-transform cursor-pointer">
+                        <div class="image-card">
+                            <img src="/asset/app-intro.jpg" alt="Daechung English App介面" loading="lazy" class="w-full h-auto rounded-lg">
+                        </div>
+                        <p class="text-center text-sm text-blue-600 mt-2 font-semibold">點擊查看App →</p>
+                    </a>
+                    <a href="https://k-beauty-english.app/" target="_blank" rel="noopener noreferrer" class="glass-card transform hover:scale-105 transition-transform cursor-pointer">
+                        <div class="image-card">
+                            <img src="/asset/app-intro1.jpg" alt="Daechung English速聽訓練畫面" loading="lazy" class="w-full h-auto rounded-lg">
+                        </div>
+                        <p class="text-center text-sm text-blue-600 mt-2 font-semibold">點擊查看App →</p>
+                    </a>
+                </div>
+
+                <!-- 앱 상세 정보 -->
+                <div class="glass-card max-w-4xl mx-auto bg-gradient-to-br from-blue-50 to-purple-50">
+                    <h3 class="text-3xl font-bold mb-6 text-center section-title">為什麼選擇Daechung English App？</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <span class="text-3xl flex-shrink-0">✅</span>
+                                <div>
+                                    <h4 class="text-xl font-bold text-blue-700 mb-2">WAV播放專用App</h4>
+                                    <p class="text-gray-700">業界首款所有學習音源皆以WAV格式提供的英語學習App</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-3xl flex-shrink-0">✅</span>
+                                <div>
+                                    <h4 class="text-xl font-bold text-blue-700 mb-2">專家推薦</h4>
+                                    <p class="text-gray-700">《生命之聲》製作人南宇善親自推薦的科學方法</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-3xl flex-shrink-0">✅</span>
+                                <div>
+                                    <h4 class="text-xl font-bold text-blue-700 mb-2">速聽訓練系統</h4>
+                                    <p class="text-gray-700">高倍速播放時WAV音質依然清晰，學習更有效率</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <span class="text-3xl flex-shrink-0">✅</span>
+                                <div>
+                                    <h4 class="text-xl font-bold text-blue-700 mb-2">K-Beauty資料集</h4>
+                                    <p class="text-gray-700">學習韓國化妝品、肌膚保養相關的英語表達</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-3xl flex-shrink-0">✅</span>
+                                <div>
+                                    <h4 class="text-xl font-bold text-blue-700 mb-2">美劇《慾望城市》</h4>
+                                    <p class="text-gray-700">透過熱門美劇學習生活英語表達與文化</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-3xl flex-shrink-0">✅</span>
+                                <div>
+                                    <h4 class="text-xl font-bold text-blue-700 mb-2">《KPop獵魔女團》</h4>
+                                    <p class="text-gray-700">學習K-POP與娛樂相關的英語表達</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 text-center p-6 bg-white rounded-xl">
+                        <h4 class="text-2xl font-bold mb-4 section-title">現在就開始吧！</h4>
+                        <p class="text-lg text-gray-700 mb-6"> 用WAV無損音源，體驗截然不同層次的英語學習 </p>
+                        <div class="flex flex-col sm:flex-row justify-center gap-4">
+                            <a href="https://k-beauty-english.app/" target="_blank" rel="noopener noreferrer" class="inline-block bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-blue-700 hover:to-purple-700 transition-all transform hover:scale-105 shadow-2xl"> 🌐 前往網頁版 </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Choice Section -->
+            <section id="choice" class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 3. 我們的承諾：為學習者發表「無損（WAV）」宣言 </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> 如今，就連欣賞音樂也以「無損」為標準。足以改變一個人一生的「學習」內容，不能用30年前的有損格式來提供。<span class="font-bold">廣播主持人裴哲秀批評「MP3音樂如同垃圾」的原因</span>，以及製作人南宇善以「韓牛菲力」作比喻的原因，正在於此。 </p>
+
+                <div class="glass-card max-w-3xl mx-auto border-t-4 border-blue-700">
+                    <h3 class="text-2xl font-bold mb-4 text-center section-title">Daechung English堅持使用WAV的理由</h3>
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex items-start">
+                            <span class="text-3xl mr-4">🚀</span>
+                            <div>
+                                <strong class="text-blue-700">學習效率最大化：</strong> 進行「速聽」訓練時，<span class="font-bold">即使3~4倍速也能傳遞清晰的聲音</span>，準確銘刻大腦的英語迴路。 </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-3xl mr-4">🧠</span>
+                            <div>
+                                <strong class="text-blue-700">減輕大腦疲勞：</strong> 傳遞原音的所有資訊（包含高頻），在長時間學習時<span class="font-bold">減輕聽覺疲勞與壓力</span>。 </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-3xl mr-4">🏆</span>
+                            <div>
+                                <strong class="text-blue-700">遵循專家標準：</strong> 採用Apple、Melon等專家群體認可的「無損」格式，提供<span class="font-bold">最高品質的教育內容</span>。 </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+            <!-- Evidence Section -->
+            <section id="evidence" class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 4. MBC、KBS紀錄片：<br> 「MP3對身體不好」 </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> 2006年，MBC與KBS播出了令人震驚的實驗結果。這是一項警告：「經過加工的數位MP3聲音」不只是單純的音質問題，還可能直接影響我們的身體。 </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                    <!-- KBS 스펀지 -->
+                    <div class="glass-card">
+                        <div class="image-card">
+                            <img src="/asset/kbs-sponge.png" alt="KBS《海綿》MP3實驗" loading="lazy" class="w-full h-auto object-contain">
+                        </div>
+                        <p class="text-center text-gray-700 font-semibold mt-2">聽MP3 10分鐘影響神經</p>
+                        <div class="image-card mt-4">
+                            <img src="/asset/jang-dongmin-sponge.png" alt="張東民《海綿》MP3肌力測試" loading="lazy" class="w-full h-auto object-contain">
+                        </div>
+                        <p class="text-center text-gray-700 font-semibold mt-2">聽MP3 15分鐘以上有害健康</p>
+                        <h3 class="text-2xl font-bold mb-3 mt-4 text-red-600">KBS《海綿》（2006）</h3>
+                        <p class="text-lg"> 節目播出了受試者聽MP3 10分鐘以上後<span class="warning-text">肌力明顯下降</span>的現象。 </p>
+                    </div>
+
+                    <!-- MBC 생명의 소리 -->
+                    <div class="glass-card">
+                        <div class="image-card">
+                            <img src="/asset/mbc-reactionspeed.png" alt="MBC《生命之聲》反應速度實驗" loading="lazy" class="w-full h-auto object-contain">
+                        </div>
+                        <p class="text-center text-gray-700 font-semibold mt-2">反應速度大幅變慢0.1秒</p>
+                        <div class="image-card mt-4">
+                            <img src="/asset/mbc-mp3-muscle.png" alt="MBC《生命之聲》肌力測試" loading="lazy" class="w-full h-auto object-contain">
+                        </div>
+                        <p class="text-center text-gray-700 font-semibold mt-2">肌肉活化程度下降30-40%</p>
+                        <h3 class="text-2xl font-bold mb-3 mt-4 text-red-600">MBC《生命之聲：類比》</h3>
+                        <p class="text-lg mb-4"> 節目觀察到，聽MP3時<span class="warning-text">反應速度竟慢了0.1秒</span>，肌力也有所下降；不僅如此，聽了MP3的<span class="warning-text">植物，生長也受到抑制</span>。 </p>
+                    </div>
+                </div>
+
+                <!-- 근력 테스트 차트 -->
+                <div class="glass-card">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">肌力測試比較（依據MBC實驗）</h3>
+                    <div class="chart-container">
+                        <canvas id="muscleChart"></canvas>
+                    </div>
+                    <p class="mt-4 text-center text-lg"> 聽LP（類比）音源時維持100%的肌力，而聽MP3（數位）音源時，肌力則呈現<span class="warning-text">約30-40%的下降</span>趨勢。 </p>
+                </div>
+
+                <!-- YouTube 영상 추가 -->
+                <div class="glass-card mt-8">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">📺 MBC紀錄片：《生命之聲：類比》第1集</h3>
+                    <div class="video-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/CtgjPG11eII"
+                            title="MBC紀錄片：《生命之聲：類比》"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                    <p class="text-center text-gray-600 mt-4"> 提出「MP3有害論」、締造四冠王神話的《生命之聲：類比》第1集「數位音樂的警告」 </p>
+
+                    <!-- 식물 실험 이미지 -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                        <div>
+                            <div class="image-card">
+                                <img src="/asset/mbc-mp3-plant.png" alt="MBC《生命之聲》MP3植物實驗" loading="lazy" class="w-full h-auto rounded-lg">
+                            </div>
+                            <p class="text-center text-gray-700 font-semibold mt-1">MBC：MP3使植物生長減緩</p>
+                        </div>
+                        <div>
+                            <div class="image-card">
+                                <img src="/asset/mbc-plant-hormone.png" alt="MBC《生命之聲》植物激素實驗" loading="lazy" class="w-full h-auto rounded-lg">
+                            </div>
+                            <p class="text-center text-gray-700 font-semibold mt-1">MBC：植物生長激素下降</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Prenatal Test Section -->
+            <section id="prenatal" class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 5. 連胎兒也能感受到的音質差異 </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> 聲音不只是單純的欣賞，我們的身體也會對聲音的差異產生敏感反應。MBC《生命之聲》的胎教實驗結果顯示，類比音源與數位音源可能對胎兒的反應產生相反的影響。 </p>
+
+                <div class="glass-card">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">胎教實驗反應比較</h3>
+                    <div class="chart-container">
+                        <canvas id="prenatalChart"></canvas>
+                    </div>
+                    <p class="mt-6 text-center text-lg"> 播放類比的韓國傳統音樂或大自然的聲音時，胎兒表現出<span class="safe-text">穩定的反應</span>；相較之下，聽MP3音源時，則觀察到有胎兒出現<span class="warning-text">壓力反應</span>的情況。 </p>
+
+                    <!-- 태교 관련 추가 이미지 -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+                        <div>
+                            <div class="image-card">
+                                <img src="/asset/mbc-mp3-hate-baby.png" alt="MBC：胎兒對MP3的抗拒反應" loading="lazy" class="w-full h-auto rounded-lg">
+                            </div>
+                            <p class="text-center text-gray-700 font-semibold mt-3">討厭MP3音樂的胎兒</p>
+                        </div>
+                        <div>
+                            <div class="image-card">
+                                <img src="/asset/no-cd-in-music-class.png" alt="音樂課禁止使用CD" loading="lazy" class="w-full h-auto rounded-lg">
+                            </div>
+                            <p class="text-center text-gray-700 font-semibold mt-3">澳洲小學音樂課禁止使用CD</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 태교 실험 YouTube 영상 추가 -->
+                <div class="glass-card mt-8">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">📺 《生命之聲》第2集：類比的奧祕</h3>
+                    <div class="video-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/HWqsFwWlW-4"
+                            title="MBC紀錄片：《生命之聲》第2集：類比的奧祕"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                    <p class="text-center text-gray-600 mt-4"> MBC《生命之聲：類比》第2集 - 胎教與音質的相關性實驗 </p>
+                </div>
+            </section>
+
+            <!-- Sisain Article Section -->
+            <section class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 6. 「賈伯斯為什麼聽LP」 </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> 2012年，《時事IN》雜誌透過製作人南宇善的專欄，探討了MP3有害的爭議，以及蘋果創辦人史蒂夫·賈伯斯偏愛LP的原因。 </p>
+
+                <div class="glass-card bg-gradient-to-br from-blue-50 to-purple-50">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="text-5xl">📰</div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-blue-700">《時事IN》雜誌專題</h3>
+                            <p class="text-gray-600">「史蒂夫·賈伯斯為什麼聽LP」（2012）</p>
+                            <p class="text-sm text-gray-500 mt-1">作者：南宇善（大邱MBC製作人，《生命之聲》導演）</p>
+                            <a href="https://www.sisain.co.kr/news/articleView.html?idxno=13440" target="_blank" rel="noopener noreferrer" class="inline-block mt-2 text-sm text-blue-600 hover:text-blue-800 hover:underline"> 📄 查看原文 → </a>
+                        </div>
+                    </div>
+
+                    <!-- 모바일: 배철수 이미지 (기사원문보기 아래 표시) -->
+                    <div class="md:hidden mb-6">
+                        <div class="image-card">
+                            <img src="/asset/baecheolsoo.jpg" alt="音樂評論家裴哲秀" loading="lazy" class="w-full h-auto rounded-lg">
+                        </div>
+                        <p class="text-center text-gray-700 font-semibold mt-3">廣播主持人裴哲秀：「MP3是如同垃圾的音樂」</p>
+                    </div>
+
+                    <!-- 배철수 이미지 + 주요 내용 -->
+                    <div class="bg-white p-6 rounded-xl mb-6 flex flex-col md:flex-row gap-6">
+                        <!-- 좌측: 이미지 (PC 버전에서만 표시) -->
+                        <div class="hidden md:block md:w-2/5 flex-shrink-0">
+                            <div class="image-card sticky top-24">
+                                <img src="/asset/baecheolsoo.jpg" alt="音樂評論家裴哲秀" loading="lazy" class="w-full h-auto rounded-lg">
+                            </div>
+                            <p class="text-center text-gray-700 font-semibold mt-3 text-sm">廣播主持人裴哲秀：「MP3是如同垃圾的音樂」</p>
+                        </div>
+
+                        <!-- 우측: 주요 내용 -->
+                        <div class="flex-1">
+                            <h4 class="text-xl font-bold mb-4 text-blue-700">主要內容</h4>
+
+                            <div class="space-y-4">
+                                <div class="flex items-start gap-3">
+                                    <span class="text-2xl">🎙️</span>
+                                    <div>
+                                        <h5 class="font-bold text-gray-800 mb-1">廣播主持人裴哲秀的當頭棒喝</h5>
+                                        <p class="text-gray-700"> 電台DJ兼音樂評論家裴哲秀直言批評MP3是<span class="font-bold text-red-600">「如同垃圾的音樂」</span>。這代表了音樂專家對MP3低音質的共同擔憂。 </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <span class="text-2xl">🌱</span>
+                                    <div>
+                                        <h5 class="font-bold text-gray-800 mb-1">植物生長實驗</h5>
+                                        <p class="text-gray-700"> 在MBC紀錄片中，MP3音源<span class="warning-text">抑制了植物生長</span>，並觀察到植物將其視為威脅而異常提早開花的現象。 </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <span class="text-2xl">💪</span>
+                                    <div>
+                                        <h5 class="font-bold text-gray-800 mb-1">肌力下降實驗</h5>
+                                        <p class="text-gray-700"> 2006年，KBS《海綿》播出了一項實驗結果：用手機聽MP3<span class="warning-text">10分鐘以上時，肌力會減弱</span>。 </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <span class="text-2xl">🎧</span>
+                                    <div>
+                                        <h5 class="font-bold text-gray-800 mb-1">史蒂夫·賈伯斯的選擇</h5>
+                                        <p class="text-gray-700"> 諷刺的是，以iPod開啟MP3時代的史蒂夫·賈伯斯，私下卻<span class="font-bold text-blue-700">偏愛類比LP唱片</span>。這是因為他比任何人都更清楚數位音源的局限。 </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <blockquote class="bg-white mt-6">
+                        <p class="text-lg mb-4"> 「儘管這些節目引起了迴響，MP3仍迅速擴散到整個社會。然而，<strong class="text-blue-700">音質的根本問題</strong>依然存在。」 </p>
+                        <cite class="block text-right font-bold text-gray-700 mt-4"> - 南宇善，《時事IN》雜誌（2012） </cite>
+                    </blockquote>
+
+                    <div class="mt-6 p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded">
+                        <p class="text-gray-800">
+                            <span class="font-bold text-yellow-700">💡 核心訊息：</span> 這是一項警告：為了便利而犧牲音質的MP3，不只是單純的「聽的問題」，還可能影響我們的身心。 </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- What Was Lost Section -->
+            <section class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 7. 有損壓縮的祕密 </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> MP3為了縮小檔案，採用「有損壓縮」方式。在這個過程中，原音（WAV、LP）所包含的寬廣音域，尤其是被認為人類「難以聽見」的<span class="font-bold text-red-600">高頻範圍資料會被大量刪除</span>。 </p>
+
+                <div class="glass-card">
+                    <h3 class="text-2xl font-bold text-center mb-8 section-title">類比原音 vs MP3壓縮音源</h3>
+                    <div class="flex flex-col md:flex-row justify-around items-center gap-8">
+                        <div class="w-full md:w-2/5 p-6 rounded-2xl bg-gradient-to-br from-green-400 to-blue-500 text-white shadow-2xl transform hover:scale-105 transition-transform">
+                            <h4 class="text-2xl font-bold mb-3">✅ WAV / LP（無損）</h4>
+                            <p class="mb-4 text-lg">包含豐富的高頻</p>
+                            <div class="text-sm font-mono mt-2 p-4 bg-white bg-opacity-20 rounded-lg"> [低頻]...[中頻]...<span class="font-bold text-yellow-300">[高頻]</span>...<span class="font-bold text-yellow-300">[超高頻]</span>
+                            </div>
+                        </div>
+
+                        <div class="text-6xl font-bold text-red-500 my-4 md:my-0">➡️✂️</div>
+
+                        <div class="w-full md:w-2/5 p-6 rounded-2xl bg-gradient-to-br from-red-500 to-pink-500 text-white shadow-2xl transform hover:scale-105 transition-transform">
+                            <h4 class="text-2xl font-bold mb-3">❌ MP3（有損）</h4>
+                            <p class="mb-4 text-lg">大部分高頻遭刪除</p>
+                            <div class="text-sm font-mono mt-2 p-4 bg-white bg-opacity-20 rounded-lg"> [低頻]...[中頻]...<span class="line-through opacity-50">[高頻]</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 p-6 bg-gradient-to-r from-purple-50 to-pink-50 rounded-xl">
+                        <p class="text-lg text-gray-800 text-center leading-relaxed">問題在於，這些「被刪除」的高頻範圍並不只是噪音。<br>根據 MBC 紀錄片，美國正在進行一項研究，運用莫札特音樂中的高頻音來<span class="font-bold text-purple-700">治療精神疾病、幫助活化大腦</span>。</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Market Section -->
+            <section class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title">8. Apple、Melon 為何走向「無損」？</h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8">對「聲音」最為敏銳的音樂產業領導者（Apple、Melon、Genie）已經開始捨棄 MP3，將服務轉換為「無損音訊（FLAC）」。這反過來證明，業界自己也承認 MP3 的侷限。</p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
+                    <div class="platform-badge text-center">
+                        <h3 class="text-2xl font-bold mb-2">Apple Music</h3>
+                        <p class="text-lg safe-text">ALAC<br>「無損壓縮音訊」</p>
+                    </div>
+                    <div class="platform-badge text-center">
+                        <h3 class="text-2xl font-bold mb-2">Melon</h3>
+                        <p class="text-lg safe-text">FLAC<br>「無損壓縮音訊」</p>
+                    </div>
+                    <div class="platform-badge text-center">
+                        <h3 class="text-2xl font-bold mb-2">Genie</h3>
+                        <p class="text-lg safe-text">FLAC<br>「無損壓縮音訊」</p>
+                    </div>
+                </div>
+
+                <div class="glass-card bg-gradient-to-r from-blue-50 to-purple-50">
+                    <h3 class="text-3xl font-bold mb-4 text-center section-title">黑膠唱片的復興</h3>
+                    <div class="flex flex-col md:flex-row items-center gap-6">
+                        <div class="image-card w-full md:w-1/2">
+                            <img src="/asset/lp-cd.jpg" alt="黑膠銷售額超越 CD" loading="lazy" class="w-full h-auto rounded-lg">
+                        </div>
+                        <div class="flex-1 text-center md:text-left">
+                            <p class="text-lg leading-relaxed">2020 年，美國的<span class="font-bold text-blue-700">黑膠唱片銷售額超越 CD</span>，為 34 年來首見。這證明大眾對高音質類比聲音的懷念，並非只是一時流行。</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Earlybird Event Section -->
+            <section id="earlybird" class="mb-8 md:mb-12 px-4 md:px-0">
+                <h2 class="text-2xl md:text-3xl lg:text-5xl font-black text-center mb-4 md:mb-6 section-title">🎁 早鳥特別活動：<br>教保文庫購買 3 本以上專屬好禮</h2>
+                <p class="text-base md:text-lg text-center max-w-3xl mx-auto mb-6 md:mb-8 px-2">在教保文庫購買「Daechung English」的讀者，前 <span class="font-bold text-red-600">100 名</span>可獲得<span class="font-bold text-blue-700">讓英語聽力開竅速度加快 2 倍以上的 WAV 速聽影片原始檔</span>！</p>
+
+                <div class="mb-6 md:mb-8">
+                    <!-- 이벤트 안내 -->
+                    <div class="glass-card bg-gradient-to-br from-yellow-50 to-orange-50 max-w-4xl mx-auto">
+                        <div class="text-center mb-4 md:mb-6">
+                            <div class="text-4xl md:text-6xl mb-3 md:mb-4">🎯</div>
+                            <h3 class="text-xl md:text-2xl font-bold section-title mb-3 md:mb-4 px-4">早鳥優惠</h3>
+                        </div>
+                        <ul class="space-y-3 md:space-y-4 text-base md:text-lg px-2">
+                            <li class="flex items-start">
+                                <span class="text-2xl md:text-3xl mr-3 md:mr-4 flex-shrink-0">✅</span>
+                                <div>
+                                    <strong class="text-blue-700 text-base md:text-lg">WAV 無損速聽原始檔</strong><br>
+                                    <span class="text-gray-600 text-sm md:text-base">以高音質無損音訊製作的速聽學習檔案</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-2xl md:text-3xl mr-3 md:mr-4 flex-shrink-0">⚡</span>
+                                <div>
+                                    <strong class="text-blue-700 text-base md:text-lg">2～4 倍速最佳化音訊</strong><br>
+                                    <span class="text-gray-600 text-sm md:text-base">高倍速下依然清晰的學習效果</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-2xl md:text-3xl mr-3 md:mr-4 flex-shrink-0">🎧</span>
+                                <div>
+                                    <strong class="text-blue-700 text-base md:text-lg">將聽覺疲勞降到最低</strong><br>
+                                    <span class="text-gray-600 text-sm md:text-base">長時間學習也舒適的高品質音訊</span>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="mt-4 md:mt-6 p-3 md:p-4 bg-white rounded-lg">
+                            <h3 id="round-display" class="text-lg md:text-xl font-bold text-center mb-2 text-blue-600">早鳥</h3>
+                            <p class="text-xs md:text-sm text-gray-600 mt-1 md:mt-2 text-center">限額前 100 名！</p>
+                        </div>
+                    </div>
+
+                    <!-- 최근 신청자 슬라이드 -->
+                    <div class="glass-card max-w-4xl mx-auto mt-6">
+                        <h3 class="text-xl md:text-2xl font-bold section-title mb-4 md:mb-6 text-center px-4">🎊 最新申請狀況</h3>
+                        <div class="relative overflow-hidden px-2 md:px-0">
+                            <!-- 슬라이드 컨테이너 -->
+                            <div id="recent-applicants-slider" class="flex transition-transform duration-500 ease-in-out">
+                                <!-- 동적으로 채워짐 -->
+                            </div>
+                            <!-- 좌우 화살표 버튼 -->
+                            <button id="prev-btn" class="absolute left-0 md:left-2 top-1/2 -translate-y-1/2 bg-white bg-opacity-80 hover:bg-opacity-100 rounded-full p-1.5 md:p-2 shadow-lg z-10 transition-all">
+                                <svg class="w-5 h-5 md:w-6 md:h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                                </svg>
+                            </button>
+                            <button id="next-btn" class="absolute right-0 md:right-2 top-1/2 -translate-y-1/2 bg-white bg-opacity-80 hover:bg-opacity-100 rounded-full p-1.5 md:p-2 shadow-lg z-10 transition-all">
+                                <svg class="w-5 h-5 md:w-6 md:h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <!-- 인디케이터 -->
+                        <div id="slider-indicators" class="flex justify-center gap-1.5 md:gap-2 mt-3 md:mt-4">
+                            <!-- 동적으로 채워짐 -->
+                        </div>
+                        <p class="text-center text-xs md:text-sm text-gray-500 mt-3 md:mt-4 px-4">💡 為保護個人資料，僅顯示姓名的最後 1 個字</p>
+                    </div>
+
+                    <!-- 신청 폼 -->
+                    <div class="glass-card max-w-4xl mx-auto">
+                        <h3 class="text-xl md:text-2xl font-bold section-title mb-4 md:mb-6 text-center px-4">📝 立即申請</h3>
+
+                        <form id="earlybird-form" class="space-y-4">
+                            <!-- 영수증 업로드 -->
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">📷 購買收據 <span class="text-red-600">*</span>
+                                </label>
+                                <input type="file" id="receipt" accept="image/*,application/pdf" required
+                                    class="w-full p-3 border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none">
+                                <p class="text-sm text-gray-500 mt-1">教保文庫購買收據照片（JPG、PNG、PDF）</p>
+                            </div>
+
+                            <!-- 이름 -->
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">姓名 <span class="text-red-600">*</span>
+                                </label>
+                                <input type="text" id="name" required
+                                    class="w-full p-3 border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none"
+                                    placeholder="王小明">
+                            </div>
+
+                            <!-- 이메일 -->
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">電子郵件 <span class="text-red-600">*</span>
+                                </label>
+                                <input type="email" id="email" required
+                                    class="w-full p-3 border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none"
+                                    placeholder="example@email.com">
+                                <p class="text-sm text-gray-500 mt-1">用來接收速聽檔案的電子郵件地址</p>
+                            </div>
+
+                            <!-- 전화번호 -->
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">電話號碼 <span class="text-red-600">*</span>
+                                </label>
+                                <input type="tel" id="phone" required
+                                    class="w-full p-3 border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none"
+                                    placeholder="010-1234-5678">
+                            </div>
+
+                            <!-- 영어 학습 목표 -->
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">英語學習目標 <span class="text-gray-500 text-sm">（可複選）</span>
+                                </label>
+                                <div class="space-y-2">
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="goals" value="회화" class="mr-2">
+                                        <span>精通日常會話</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="goals" value="비즈니스" class="mr-2">
+                                        <span>商用英語</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="goals" value="듣기" class="mr-2">
+                                        <span>提升英語聽力</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="goals" value="시험" class="mr-2">
+                                        <span>準備多益／托福等考試</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="goals" value="유학" class="mr-2">
+                                        <span>留學／移民準備</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="goals" value="취미" class="mr-2">
+                                        <span>興趣／自我成長</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- 연령대 -->
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">年齡層 <span class="text-gray-500 text-sm">（可複選）</span>
+                                </label>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="age" value="10대" class="mr-2">
+                                        <span>10～19 歲</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="age" value="20대" class="mr-2">
+                                        <span>20～29 歲</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="age" value="30대" class="mr-2">
+                                        <span>30～39 歲</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="age" value="40대" class="mr-2">
+                                        <span>40～49 歲</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="age" value="50대" class="mr-2">
+                                        <span>50～59 歲</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="age" value="60대 이상" class="mr-2">
+                                        <span>60 歲以上</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- 제출 버튼 -->
+                            <button type="submit" id="submit-btn"
+                                class="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-4 px-6 rounded-lg font-bold text-lg hover:from-blue-700 hover:to-purple-700 transition-all transform hover:scale-105 shadow-lg">🎁 申請參加活動</button>
+
+                            <!-- 로딩 및 결과 메시지 -->
+                            <div id="form-message" class="hidden text-center p-4 rounded-lg"></div>
+                        </form>
+                    </div>
+                </div>
+
+            </section>
+
+    <footer class="text-center p-6 bg-gray-800 text-gray-300">
+        <p class="text-sm">本內容以 MBC、KBS 的播出內容為基礎，為傳達教育理念而製作。</p>
+        <p class="text-sm mt-2">© 2025 Daechung English. All rights reserved.</p>
+    </footer>
+
+    <!-- Charts Script -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const colors = {
+                red: '#E53E3E',
+                green: '#38A169',
+                blue: '#005A9C',
+                darkBlue: '#1a202c'
+            };
+
+            const defaultChartOptions = {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        labels: {
+                            color: colors.darkBlue,
+                            font: {
+                                size: 16,
+                                family: "'Noto Sans KR', sans-serif",
+                                weight: '700'
+                            }
+                        }
+                    },
+                    tooltip: {
+                        bodyFont: {
+                            family: "'Noto Sans KR', sans-serif"
+                        },
+                        titleFont: {
+                            family: "'Noto Sans KR', sans-serif"
+                        }
+                    }
+                }
+            };
+
+            // 근력 테스트 차트
+            const ctxMuscle = document.getElementById('muscleChart').getContext('2d');
+            new Chart(ctxMuscle, {
+                type: 'bar',
+                data: {
+                    labels: ["黑膠唱片（類比）", "MP3（數位）"],
+                    datasets: [{
+                        label: "肌力維持率（%）",
+                        data: [100, 65],
+                        backgroundColor: [colors.green, colors.red],
+                        borderColor: [colors.green, colors.red],
+                        borderWidth: 2,
+                        borderRadius: 8
+                    }]
+                },
+                options: {
+                    ...defaultChartOptions,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 110,
+                            ticks: {
+                                color: colors.darkBlue,
+                                font: {
+                                    family: "'Noto Sans KR', sans-serif"
+                                },
+                                callback: function(value) {
+                                    return value + '%';
+                                }
+                            }
+                        },
+                        x: {
+                            ticks: {
+                                color: colors.darkBlue,
+                                font: {
+                                    family: "'Noto Sans KR', sans-serif",
+                                    size: 14
+                                }
+                            }
+                        }
+                    },
+                    plugins: {
+                        ...defaultChartOptions.plugins,
+                        legend: {
+                            display: false
+                        }
+                    }
+                }
+            });
+
+            // 태교 실험 차트
+            const ctxPrenatal = document.getElementById('prenatalChart').getContext('2d');
+            new Chart(ctxPrenatal, {
+                type: 'doughnut',
+                data: {
+                    labels: ["胎兒安定（類比／自然音）", "胎兒壓力反應（MP3）"],
+                    datasets: [{
+                        data: [80, 20],
+                        backgroundColor: [
+                            'rgba(56, 161, 105, 0.8)',
+                            'rgba(229, 62, 62, 0.8)'
+                        ],
+                        borderColor: [
+                            'rgba(56, 161, 105, 1)',
+                            'rgba(229, 62, 62, 1)'
+                        ],
+                        borderWidth: 3,
+                        hoverOffset: 8
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                color: colors.darkBlue,
+                                font: {
+                                    size: 14,
+                                    family: "'Noto Sans KR', sans-serif",
+                                    weight: '600'
+                                },
+                                padding: 20
+                            }
+                        },
+                        tooltip: {
+                            backgroundColor: 'rgba(0, 0, 0, 0.8)',
+                            padding: 12,
+                            bodyFont: {
+                                family: "'Noto Sans KR', sans-serif",
+                                size: 14
+                            },
+                            titleFont: {
+                                family: "'Noto Sans KR', sans-serif",
+                                size: 16
+                            },
+                            callbacks: {
+                                label: function(context) {
+                                    return context.label + ': ' + context.parsed + '%';
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            // 속청 비교 차트
+            const ctxSpeed = document.getElementById('speedChart').getContext('2d');
+            new Chart(ctxSpeed, {
+                type: 'bar',
+                data: {
+                    labels: ["2 倍速", "3 倍速", "4 倍速"],
+                    datasets: [
+                        {
+                            label: "MP3 清晰度（辨識率）",
+                            data: [80, 50, 20],
+                            backgroundColor: colors.red,
+                            borderRadius: 8
+                        },
+                        {
+                            label: "PCM/WAV 清晰度（辨識率）",
+                            data: [100, 95, 85],
+                            backgroundColor: colors.green,
+                            borderRadius: 8
+                        }
+                    ]
+                },
+                options: {
+                    ...defaultChartOptions,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 110,
+                            ticks: {
+                                color: colors.darkBlue,
+                                font: {
+                                    family: "'Noto Sans KR', sans-serif"
+                                },
+                                callback: function(value) {
+                                    return value + '%';
+                                }
+                            }
+                        },
+                        x: {
+                            ticks: {
+                                color: colors.darkBlue,
+                                font: {
+                                    family: "'Noto Sans KR', sans-serif",
+                                    size: 14
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            // 스크롤 애니메이션
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.glass-card').forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = 'all 0.6s ease-out';
+                observer.observe(card);
+            });
+        });
+    </script>
+
+    <!-- Hero GIF → YouTube 수동 재생 스크립트 -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const heroGif = document.getElementById('hero-gif');
+            const heroYoutube = document.getElementById('hero-youtube');
+            const heroMediaContainer = document.getElementById('hero-media-container');
+            const playOverlay = document.getElementById('play-overlay');
+            const iframe = document.getElementById('hero-youtube-iframe');
+            
+            let hasTransitioned = false;
+            let isPlaying = false;
+
+            // GIF 재생 완료 시간
+            const GIF_DURATION = 8000; // 8초
+
+            // GIF 1회 재생 완료 후 YouTube 썸네일로 전환
+            setTimeout(() => {
+                if (!hasTransitioned) {
+                    console.log('✅ GIF 재생 완료 → YouTube 썸네일 표시');
+                    showYouTubeThumbnail();
+                }
+            }, GIF_DURATION);
+
+            // YouTube 썸네일 표시 (재생 안함)
+            function showYouTubeThumbnail() {
+                if (hasTransitioned) return;
+
+                hasTransitioned = true;
+
+                // GIF 숨기기
+                if (heroGif) {
+                    heroGif.style.display = 'none';
+                }
+
+                // YouTube 표시 (iframe은 비어있음, 버튼만 표시)
+                if (heroYoutube) {
+                    heroYoutube.style.display = 'block';
+                    // 썸네일 배경 설정 (선택사항)
+                    heroYoutube.style.background = `url('https://img.youtube.com/vi/6xhwSSWzceQ/maxresdefault.jpg') center/cover`;
+                }
+                
+                console.log('🖼️ YouTube 썸네일 표시, 버튼 대기 중');
+            }
+
+            // 재생 버튼 클릭 이벤트
+            if (playOverlay) {
+                // 호버 효과
+                playOverlay.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translate(-50%, -50%) scale(1.05)';
+                    this.style.background = 'rgba(255, 59, 48, 1)';
+                });
+                
+                playOverlay.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translate(-50%, -50%) scale(1)';
+                    this.style.background = 'rgba(255, 59, 48, 0.95)';
+                });
+                
+                // 클릭 시 YouTube 재생
+                playOverlay.addEventListener('click', function() {
+                    if (!isPlaying && iframe) {
+                        isPlaying = true;
+                        
+                        console.log('🔊 사용자 클릭 → YouTube 재생 시작');
+                        
+                        // YouTube 재생 (소리 켜짐)
+                        const videoId = '6xhwSSWzceQ';
+                        iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=0&rel=0&enablejsapi=1&controls=1`;
+                        
+                        // 버튼 페이드아웃
+                        this.style.opacity = '0';
+                        setTimeout(() => {
+                            this.style.display = 'none';
+                        }, 300);
+                        
+                        // 썸네일 배경 제거
+                        heroYoutube.style.background = 'none';
+                    }
+                });
+            }
+
+            // GIF 클릭 시 즉시 YouTube 썸네일로 전환
+            if (heroMediaContainer) {
+                heroMediaContainer.addEventListener('click', () => {
+                    if (heroGif && heroGif.style.display !== 'none') {
+                        console.log('👆 GIF 클릭 → YouTube 썸네일로 즉시 전환');
+                        showYouTubeThumbnail();
+                    }
+                });
+            }
+
+            console.log('🎬 Hero GIF → YouTube 수동 재생 스크립트 초기화 완료');
+            console.log('⏱️ GIF 재생 시간:', GIF_DURATION / 1000, '초');
+        });
+    </script>
+
+    <!-- Firebase 및 Earlybird 스크립트 -->
+    <script src="/js/firebase-config.js"></script>
+    <script src="/zh-tw/js/earlybird-form.js"></script>
+    <script src="/js/visitor-tracker.js"></script>
+    <a href="/" data-lang-switch style="position:fixed;left:12px;bottom:12px;z-index:2147483000;background:#111827;color:#fff;font:600 13px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.3);text-decoration:none">한국어</a>
+</body>
+</html>
