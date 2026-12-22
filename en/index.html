@@ -1,0 +1,1715 @@
+<!DOCTYPE html>
+<html lang="en" class="overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAV original sound, good for your body. MP3 = lossy compression = brain fatigue = reduced concentration</title>
+    <meta name="description" content="WAV original-sound videos provided, 30 days to unlocking your ears for English">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="fb:app_id" content="1234567890">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mp3-free.app/">
+    <meta property="og:title" content="WAV original sound, good for your body. MP3 = lossy compression = brain fatigue = reduced concentration">
+    <meta property="og:description" content="WAV original-sound videos provided, 30 days to unlocking your ears for English">
+    <meta property="og:image" content="https://mp3-free.app/asset/meta-image-book-cover.png?v=3">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Daechung English: 30 Days of Speed Listening">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://mp3-free.app/">
+    <meta property="twitter:title" content="WAV original sound, good for your body. MP3 = lossy compression = brain fatigue = reduced concentration">
+    <meta property="twitter:description" content="WAV original-sound videos provided, 30 days to unlocking your ears for English">
+    <meta property="twitter:image" content="https://mp3-free.app/asset/meta-image-book-cover.png?v=3">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFNKDVP6VE"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-MFNKDVP6VE');
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-storage-compat.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #ffffff;
+            color: #1a202c;
+            line-height: 1.7;
+        }
+
+        /* Enhanced UI System */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 700px;
+            margin: 0 auto;
+            height: 350px;
+        }
+
+        @media (max-width: 640px) {
+            .chart-container {
+                height: 280px;
+            }
+        }
+
+        /* Enhanced Hero Section */
+        .hero-gradient {
+            background: linear-gradient(135deg, #1925FA 0%, #005A9C 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-gradient::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 15s ease-in-out infinite;
+        }
+
+        .hero-gradient::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.05) 50%, transparent 70%);
+            animation: shimmer 8s ease-in-out infinite;
+        }
+
+        /* Enhanced Glass Card System */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Enhanced Section Title */
+        .section-title {
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #1925FA, #005A9C);
+            border-radius: 2px;
+        }
+
+        /* Enhanced Button */
+        .enhanced-btn {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            z-index: 1;
+        }
+
+        .enhanced-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .enhanced-btn:hover::before {
+            left: 100%;
+        }
+
+        /* Enhanced Image Card */
+        .image-card {
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .image-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .image-card img {
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Enhanced Section Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 0.5;
+            }
+            50% {
+                transform: scale(1.1);
+                opacity: 0.8;
+            }
+        }
+
+        @keyframes shimmer {
+            0% {
+                transform: translateX(-100%);
+            }
+            100% {
+                transform: translateX(100%);
+            }
+        }
+
+        /* Enhanced Progress Bar */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 4px;
+            background: linear-gradient(90deg, #1925FA, #005A9C);
+            z-index: 1000;
+            transition: width 0.1s ease;
+        }
+
+        /* Enhanced Navigation */
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #1925FA, #005A9C);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(0, 90, 156, 0.1);
+            transition: all 0.3s ease;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 70px rgba(0, 90, 156, 0.15);
+        }
+
+        .section-title {
+            color: #005A9C;
+            font-weight: 900;
+        }
+
+        .warning-text {
+            color: #E53E3E;
+            font-weight: 700;
+        }
+
+        .safe-text {
+            color: #38A169;
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 5px solid #005A9C;
+            padding-left: 1.5rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+            color: #2d3748;
+            background: rgba(0, 90, 156, 0.05);
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+        }
+
+        .image-card {
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+            margin-bottom: 1rem;
+        }
+
+        .image-card:hover {
+            transform: scale(1.02);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 1rem;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            margin: 2rem 0;
+        }
+
+        /* 슬라이드 스타일 */
+        #recent-applicants-slider {
+            min-height: 200px;
+        }
+
+        .applicant-slide {
+            min-width: 100%;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .applicant-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            width: 100%;
+            max-width: 400px;
+            color: white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .applicant-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .slider-indicator {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #cbd5e0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .slider-indicator.active {
+            background: #667eea;
+            width: 30px;
+            border-radius: 5px;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .platform-badge {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .platform-badge:hover {
+            border-color: #005A9C;
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 90, 156, 0.2);
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+        }
+
+        .nav-link:hover {
+            background: rgba(0, 90, 156, 0.1);
+            transform: scale(1.05);
+        }
+
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+
+        /* 재생 버튼 반응형 스타일 */
+        #play-overlay {
+            padding: 12px 28px;
+            font-size: 16px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.4);
+        }
+
+        @media (max-width: 640px) {
+            #play-overlay {
+                padding: 10px 20px;
+                font-size: 14px;
+                box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+            }
+        }
+
+        @media (min-width: 768px) {
+            #play-overlay {
+                padding: 16px 36px;
+                font-size: 18px;
+                box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+            }
+        }
+    </style>
+    <style>
+        .hero-slide-image {
+            opacity: 0;
+            transform: translateX(40px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+        .hero-slide-image.show {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .hero-slide-image.slide-out {
+            opacity: 0;
+            transform: translateX(-40px);
+        }
+    </style>
+    <!-- Vercel Web Analytics -->
+    <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+    <style>
+        nav a, nav button { white-space: nowrap; }
+        a.enhanced-btn { display: inline-block; max-width: 100%; }
+        @media (min-width: 768px) and (max-width: 1439px) {
+            nav .max-w-7xl > .flex > .hidden { gap: 2px; }
+            nav .max-w-7xl > .flex > .hidden > * { margin-left: 0 !important; font-size: 12px; padding-left: 6px; padding-right: 6px; }
+            nav .max-w-7xl > .flex > a { font-size: 16px; }
+        }
+        @media (min-width: 768px) and (max-width: 1023px) {
+            nav .max-w-7xl > .flex { flex-wrap: wrap; }
+            nav .max-w-7xl > .flex > .hidden { flex-wrap: wrap; row-gap: 4px; }
+        }
+        @media (max-width: 767px) {
+            a.enhanced-btn { font-size: 15px; padding: 14px 22px; }
+            nav .max-w-7xl > .flex { flex-wrap: wrap; row-gap: 6px; }
+            nav .text-2xl, nav a.text-xl { white-space: normal; font-size: 17px; line-height: 1.25; }
+        }
+    </style>
+</head>
+<body class="smooth-scroll bg-gray-50 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full shadow-lg z-50" style="background: #1925FA; backdrop-filter: blur(10px);">
+        <div class="max-w-7xl mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <a href="/admin.html" class="text-2xl font-bold text-white hover:opacity-80 cursor-pointer">Daechung English</a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="#hero" class="nav-link text-white hover:bg-white hover:bg-opacity-20">Home</a>
+                    <a href="#evidence" class="nav-link text-white hover:bg-white hover:bg-opacity-20">TV experiments</a>
+                    <a href="#earlybird" class="nav-link text-white bg-yellow-400 bg-opacity-30 hover:bg-opacity-50">🎁 Early Bird</a>
+                    <a href="#expert" class="nav-link text-white hover:bg-white hover:bg-opacity-20">Experts</a>
+                    <a href="#comparison" class="nav-link text-white hover:bg-white hover:bg-opacity-20">Compare Speeds</a>
+                    <a href="#choice" class="nav-link text-white hover:bg-white hover:bg-opacity-20">Our Choice</a>
+                    <a href="/en/policy.html" class="bg-yellow-400 text-black font-bold hover:bg-yellow-500 px-4 py-2 rounded-lg transition-all">Policy Proposal</a>
+                    <a href="/en/archive/mp3-info.html" class="bg-blue-500 text-white font-bold hover:bg-blue-600 px-4 py-2 rounded-lg transition-all">📊 MP3 Archive</a>
+                    <a href="https://www.k-beauty-english.app" target="_blank" rel="noopener noreferrer"
+                       class="bg-gradient-to-r from-pink-500 to-purple-600 text-white px-4 py-2 rounded-lg font-bold hover:from-pink-600 hover:to-purple-700 transform hover:scale-105 transition-all shadow-lg"> 📱 Try the App </a>
+                    <button id="desktop-menu-btn" class="text-white p-2 hover:bg-white hover:bg-opacity-20 rounded">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button and APP Button -->
+                <div class="md:hidden flex items-center gap-1.5">
+                    <a href="/en/policy.html" class="text-black text-xs font-bold bg-yellow-400 hover:bg-yellow-500 px-2 py-1.5 rounded-lg shadow-md transform hover:scale-105 transition-all whitespace-nowrap"> Policy Proposal </a>
+                    <a href="/en/archive/mp3-info.html" class="bg-blue-500 text-white text-xs font-bold hover:bg-blue-600 px-2 py-1.5 rounded-lg shadow-md transform hover:scale-105 transition-all whitespace-nowrap"> 📊 MP3 </a>
+                    <a href="https://www.k-beauty-english.app" target="_blank" rel="noopener noreferrer"
+                       class="bg-gradient-to-r from-pink-500 to-purple-600 text-white px-2 py-1.5 rounded-lg text-xs font-bold hover:from-pink-600 hover:to-purple-700 transition-all shadow-lg whitespace-nowrap"> 📱 APP </a>
+                    <button id="mobile-menu-btn" class="text-white p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu (now works on all screen sizes) -->
+            <div id="mobile-menu" class="hidden mt-4 pb-4 space-y-2">
+                <a href="#hero" class="block text-white hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded">Home</a>
+                <a href="#evidence" class="block text-white hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded">TV experiments</a>
+                <a href="#earlybird" class="block text-white bg-yellow-400 bg-opacity-30 hover:bg-opacity-50 px-4 py-2 rounded">🎁 Early Bird</a>
+                <a href="#expert" class="block text-white hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded">Experts</a>
+                <a href="#comparison" class="block text-white hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded">Compare Speeds</a>
+                <a href="#choice" class="block text-white hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded">Our Choice</a>
+                <a href="/en/policy.html" class="block bg-yellow-400 text-black font-bold hover:bg-yellow-500 px-4 py-2 rounded">Policy Proposal</a>
+                <a href="/en/archive/mp3-info.html" class="block bg-blue-500 text-white font-bold hover:bg-blue-600 px-4 py-2 rounded">📊 MP3 Archive</a>
+                <a href="https://www.k-beauty-english.app" target="_blank" rel="noopener noreferrer"
+                   class="block bg-gradient-to-r from-pink-500 to-purple-600 text-white px-4 py-2 rounded-lg font-bold text-center hover:from-pink-600 hover:to-purple-700 transition-all shadow-lg"> 📱 Try the App </a>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function setupHeroMediaCycle() {
+            const firstImage = document.getElementById('hero-image-1');
+            const gifImage = document.getElementById('hero-image-2');
+            const youtubeWrapper = document.getElementById('hero-youtube');
+            const youtubeIframe = document.getElementById('hero-youtube-iframe');
+            const playOverlay = document.getElementById('play-overlay');
+            const mediaWrapper = document.getElementById('hero-media-container');
+            const videoUrl = 'https://www.youtube-nocookie.com/embed/6xhwSSWzceQ?rel=0&modestbranding=1&autoplay=1';
+
+            if (!firstImage || !gifImage || !youtubeWrapper || !mediaWrapper) return;
+
+            const showElement = (el) => { 
+                if (!el) return; 
+                el.classList.remove('slide-out');
+                el.style.display = 'block'; 
+                requestAnimationFrame(() => el.classList.add('show'));
+            };
+            const hideElement = (el) => { 
+                if (!el) return;
+                el.classList.remove('show');
+                el.classList.add('slide-out');
+                setTimeout(() => { 
+                    el.style.display = 'none'; 
+                    el.classList.remove('slide-out');
+                }, 600);
+            };
+
+            const startSequence = () => {
+                showElement(firstImage);
+                hideElement(gifImage);
+                hideElement(youtubeWrapper);
+                playOverlay.style.display = 'block';
+
+                setTimeout(() => {
+                    hideElement(firstImage);
+                    showElement(gifImage);
+
+                    const gifDuration = parseInt(gifImage.dataset.duration, 10) || 5000;
+                    setTimeout(() => {
+                        hideElement(gifImage);
+                        showElement(youtubeWrapper);
+                        youtubeIframe.src = videoUrl;
+                        playOverlay.style.display = 'none';
+                    }, gifDuration);
+                }, 3000);
+            };
+
+            startSequence();
+
+            mediaWrapper.addEventListener('click', () => {
+                hideElement(firstImage);
+                hideElement(gifImage);
+                showElement(youtubeWrapper);
+                youtubeIframe.src = videoUrl;
+                playOverlay.style.display = 'none';
+            });
+        });
+
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Desktop menu toggle (hamburger menu for PC)
+        document.getElementById('desktop-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-gradient flex items-center justify-center relative pt-20 md:pt-40 py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-4 text-center relative z-10">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-white mb-8 fade-in-up"> The difference in English learning begins with <br><span class="text-yellow-300 font-bold">'sound'</span> </h1>
+            <p class="text-xl md:text-3xl text-gray-200 mb-8 fade-in-up max-w-4xl mx-auto px-4"> Why did 'Daechung English' choose WAV instead of MP3? </p>
+            <a href="#prenatal" class="enhanced-btn bg-white text-blue-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-blue-50 transition-all transform hover:scale-105 shadow-2xl fade-in-up">
+                <span class="relative z-10">MBC Sound of Life - Fetal Response to MP3 ↓</span>
+            </a>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent"></div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="bg-white">
+        <div class="max-w-7xl mx-auto px-4 py-4 md:p-8">
+
+            <!-- Bookstore Image Section -->
+            <section class="mb-12" id="hero-media-section">
+                <div class="glass-card max-w-3xl md:max-w-5xl mx-auto">
+                    <div class="image-card" id="hero-media-container" style="position: relative; cursor: pointer; overflow: hidden;">
+                        <!-- Image carousel items -->
+                        <img id="hero-image-1" src="/asset/bookevent3.png" alt="Daechung English event information image" loading="lazy" class="w-full h-auto hero-slide-image show">
+                        <img id="hero-image-2" src="/asset/bookstore3.gif" alt="Daechung English: 30 Days of Speed Listening on display in a bookstore" loading="lazy" class="w-full h-auto hero-slide-image" style="display: none;" data-duration="8000">
+
+                        <!-- YouTube 플레이어 (숨김) -->
+                        <div id="hero-youtube" class="video-container" style="display: none; margin: 0; position: relative;">
+                            <iframe id="hero-youtube-iframe"
+                                    src=""
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen
+                                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                            </iframe>
+                            <!-- 재생 버튼 오버레이 (항상 표시) -->
+                            <div id="play-overlay" style="display: block; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: rgba(255, 59, 48, 0.95); color: white; padding: 12px 28px; border-radius: 50px; z-index: 1000; cursor: pointer; font-size: 16px; font-weight: bold; box-shadow: 0 6px 24px rgba(0,0,0,0.4); transition: all 0.3s ease; backdrop-filter: blur(10px);"> 🔊 Play </div>
+                        </div>
+                    </div>
+                    <p class="text-center text-gray-700 font-semibold mt-4 text-lg"> Book purchase event: first 100 Early Birds, trial course discount + WAV original-sound videos provided </p>
+
+                    <!-- Enhanced Action Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-6 mt-8 justify-center">
+                        <a href="https://mp3-free.app/#earlybird" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white bg-gradient-to-r from-amber-500 to-orange-600 rounded-lg shadow-lg hover:from-amber-600 hover:to-orange-700 transform hover:scale-105 transition-all duration-200"> 🎓 Daechung English Trial Course Event </a>
+                        <a href="https://product.kyobobook.co.kr/detail/S000218549943"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white bg-gradient-to-r from-blue-600 to-blue-700 rounded-lg shadow-lg hover:from-blue-700 hover:to-blue-800 transform hover:scale-105 transition-all duration-200"> 📚 Buy at Kyobo Book Centre </a>
+                    </div>
+
+                    <!-- YouTube 영상 -->
+                    <div class="mt-8">
+                        <div class="video-container">
+                            <iframe
+                                src="https://www.youtube-nocookie.com/embed/YTzTnUBTzTE?rel=0&modestbranding=1"
+                                title="Introductory video for Daechung English: 30 Days of Speed Listening"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen
+                                referrerpolicy="strict-origin-when-cross-origin">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Expert Section -->
+            <section id="expert" class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 1. 'Sound of Life' Producer Nam Woo-sun's Endorsement for the Publication of Daechung English </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-6"> Producer Nam Woo-sun of 'Sound of Life' (now CEO of Beethoven House Incheon and an audio critic), who raised &lt;the "MP3 is harmful" theory&gt; at the time and achieved the legendary feat of winning four awards, has sent us an endorsement supporting the choice made for our 'Daechung English' app. </p>
+
+                <div class="glass-card bg-blue-50 border-l-4 border-blue-400">
+                    <div class="flex flex-col md:flex-row items-center gap-6 mb-6">
+                        <div class="image-card w-64 h-64 md:w-72 md:h-72 flex-shrink-0">
+                            <img src="/asset/nam-woosun.png" alt="Producer Nam Woo-sun" class="w-full h-full object-cover rounded-lg">
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2 text-blue-700">Producer Nam Woo-sun</h3>
+                            <p class="text-lg text-gray-700"> Former MBC producer / Director of 'Sound of Life'<br> Now CEO of Beethoven House Incheon, audio critic </p>
+                        </div>
+                    </div>
+
+                    <blockquote class="bg-white">
+                        <p class="text-lg mb-4"> "While almost all English apps put efficiency first and create their voice data as mp3 files with small data sizes, this newly developed speed listening English app has proudly accomplished <strong class="text-blue-700">the remarkable feat of using 'wave files (lossless audio)' as its audio source</strong>." </p>
+                        <p class="text-lg mb-4"> "It shows a difference like that of not making steak out of dry jerky, but <strong class="text-blue-700">cooking a steak from Korean Hanwoo beef tenderloin overflowing with juices</strong>." </p>
+                        <p class="text-lg mb-4"> "The audio for the speed listening English app was made into videos using WAV and is used on YouTube, so it has become <strong class="text-blue-700">easier to hear even at fast playback speeds</strong>. English speech produced with lossless audio has <strong class="text-blue-700">reduced fatigue during long listening sessions, making more efficient English learning</strong> possible. I pay tribute to the author's scientific thinking and awareness." </p>
+                        <cite class="block text-right font-bold text-gray-700 mt-4"> - Nam Woo-sun (Former MBC producer / Director of 'Sound of Life') </cite>
+                    </blockquote>
+                </div>
+
+                <!-- Book Cover Section -->
+                <div class="glass-card mt-8 bg-gradient-to-br from-purple-50 to-blue-50">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">📚 Learn More About the WAV Speed Listening Method</h3>
+                    <div class="flex flex-col md:flex-row items-center gap-8">
+                        <div class="image-card w-full md:w-1/3 max-w-xs">
+                            <img src="/asset/bookstore1.gif" alt="Cover of the Daechung English speed listening method book" loading="lazy" class="w-full h-auto rounded-lg shadow-2xl">
+                        </div>
+                        <div class="flex-1 text-center md:text-left">
+                            <h4 class="text-xl md:text-2xl font-bold text-blue-700 mb-4"> WAV Lossless Audio and <br>the Scientific Principles of Speed Listening </h4>
+                            <p class="text-lg text-gray-700 leading-relaxed mb-4"> In this book, you can explore in detail everything about the WAV-based speed listening method recommended by Producer Nam Woo-sun. </p>
+                            <ul class="text-left space-y-2 text-gray-700 mb-6">
+                                <li class="flex items-start">
+                                    <span class="text-blue-600 mr-2">✓</span>
+                                    <span>The impact of lossless audio on learning effectiveness</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-blue-600 mr-2">✓</span>
+                                    <span>Scientific principles and practical methods of speed listening training</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-blue-600 mr-2">✓</span>
+                                    <span>Results of MP3 vs WAV comparison experiments</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Comparison Section -->
+            <section id="comparison" class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 2. Our Discovery: The Superiority of WAV, Proven by 'Speed Listening' </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> In the course of our core training method, 'speed listening at 2x to 4x,' we discovered a critical limitation of MP3. At high playback speeds, MP3 loses information and the sound becomes muddled, whereas WAV retained the original information and preserved clarity. </p>
+
+                <!-- 속청 비교 차트 -->
+                <div class="glass-card">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">Audio Clarity by Playback Speed</h3>
+                    <div class="chart-container" style="max-width: 800px;">
+                        <canvas id="speedChart"></canvas>
+                    </div>
+                    <p class="mt-4 text-center text-lg"> With MP3, information loss becomes more pronounced as playback speed increases, and <span class="warning-text">recognition rates drop sharply</span>. In contrast, WAV <span class="safe-text">maintains clear sound</span> even at high playback speeds, maximizing the effect of speed listening. </p>
+                </div>
+
+                <!-- WAV & MP3 한글속청 영상 비교 -->
+                <div class="glass-card mt-8">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">📺 Actual Korean Speed Listening Videos Made with WAV</h3>
+
+                    <!-- 2-column grid for desktop, 1-column for mobile -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <!-- WAV 영상 -->
+                        <div>
+                            <div class="video-container">
+                                <iframe
+                                    src="https://www.youtube-nocookie.com/embed/6xhwSSWzceQ?rel=0&modestbranding=1"
+                                    title="Korean speed listening video made with WAV"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    allowfullscreen
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <p class="text-center text-gray-600 mt-4 font-semibold"> ✅ WAV lossless audio - clear sound quality even at high playback speeds </p>
+                        </div>
+
+                        <!-- MP3 영상 -->
+                        <div>
+                            <div class="video-container">
+                                <iframe
+                                    src="https://www.youtube-nocookie.com/embed/4JU_nKGYVH4?rel=0&modestbranding=1"
+                                    title="Korean speed listening video made with MP3"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    allowfullscreen
+                                    referrerpolicy="strict-origin-when-cross-origin">
+                                </iframe>
+                            </div>
+                            <p class="text-center text-gray-600 mt-4 font-semibold"> ⚠️ Video made with MP3 - degraded sound quality at high playback speeds </p>
+                        </div>
+                    </div>
+
+                    <p class="text-center text-lg text-gray-700"> Compare the two videos and hear the difference in sound quality between WAV and MP3 for yourself </p>
+                </div>
+            </section>
+
+            <!-- K-Beauty-Mobile App Section -->
+            <section class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> Daechung English App: Learn with WAV Lossless Audio </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> The K-Beauty-Mobile app presents a new paradigm for English learning with speed listening training based on WAV lossless audio and engaging datasets </p>
+
+                <!-- 앱 주요 기능 -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div class="glass-card text-center transform hover:scale-105 transition-transform">
+                        <div class="text-6xl mb-4">🎵</div>
+                        <h3 class="text-2xl font-bold mb-3 section-title">WAV Lossless Audio</h3>
+                        <p class="text-lg text-gray-700 leading-relaxed"> All learning content is provided in WAV format, guaranteeing <span class="font-bold text-blue-700">clear sound quality even at high playback speeds</span> </p>
+                    </div>
+
+                    <div class="glass-card text-center transform hover:scale-105 transition-transform">
+                        <div class="text-6xl mb-4">⚡</div>
+                        <h3 class="text-2xl font-bold mb-3 section-title">Speed Listening Training</h3>
+                        <p class="text-lg text-gray-700 leading-relaxed"> Speed listening training at 2x to 4x <span class="font-bold text-blue-700">quickly imprints English circuits in the brain</span> and maximizes listening ability </p>
+                    </div>
+
+                    <div class="glass-card text-center transform hover:scale-105 transition-transform">
+                        <div class="text-6xl mb-4">📊</div>
+                        <h3 class="text-2xl font-bold mb-3 section-title">3 Datasets</h3>
+                        <p class="text-lg text-gray-700 leading-relaxed"> Have fun learning English with <span class="font-bold text-blue-700">engaging content</span> such as K-Beauty, the American TV series Sex and the City, and KPop Demon Hunters </p>
+                    </div>
+                </div>
+
+                <!-- 앱 스크린샷 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                    <a href="https://k-beauty-english.app/" target="_blank" rel="noopener noreferrer" class="glass-card transform hover:scale-105 transition-transform cursor-pointer">
+                        <div class="image-card">
+                            <img src="/asset/app-intro.jpg" alt="Daechung English app interface" loading="lazy" class="w-full h-auto rounded-lg">
+                        </div>
+                        <p class="text-center text-sm text-blue-600 mt-2 font-semibold">Click to view the app →</p>
+                    </a>
+                    <a href="https://k-beauty-english.app/" target="_blank" rel="noopener noreferrer" class="glass-card transform hover:scale-105 transition-transform cursor-pointer">
+                        <div class="image-card">
+                            <img src="/asset/app-intro1.jpg" alt="Daechung English speed listening training screen" loading="lazy" class="w-full h-auto rounded-lg">
+                        </div>
+                        <p class="text-center text-sm text-blue-600 mt-2 font-semibold">Click to view the app →</p>
+                    </a>
+                </div>
+
+                <!-- 앱 상세 정보 -->
+                <div class="glass-card max-w-4xl mx-auto bg-gradient-to-br from-blue-50 to-purple-50">
+                    <h3 class="text-3xl font-bold mb-6 text-center section-title">Why the Daechung English App?</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <span class="text-3xl flex-shrink-0">✅</span>
+                                <div>
+                                    <h4 class="text-xl font-bold text-blue-700 mb-2">Dedicated WAV Playback App</h4>
+                                    <p class="text-gray-700">The industry's first English learning app to provide all learning audio in WAV format</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-3xl flex-shrink-0">✅</span>
+                                <div>
+                                    <h4 class="text-xl font-bold text-blue-700 mb-2">Expert Recommended</h4>
+                                    <p class="text-gray-700">A scientific approach personally recommended by Producer Nam Woo-sun of 'Sound of Life'</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-3xl flex-shrink-0">✅</span>
+                                <div>
+                                    <h4 class="text-xl font-bold text-blue-700 mb-2">Speed Listening Training System</h4>
+                                    <p class="text-gray-700">Efficient learning with WAV sound quality that stays clear even at high playback speeds</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <span class="text-3xl flex-shrink-0">✅</span>
+                                <div>
+                                    <h4 class="text-xl font-bold text-blue-700 mb-2">K-Beauty Dataset</h4>
+                                    <p class="text-gray-700">Learn English expressions related to Korean cosmetics and skincare</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-3xl flex-shrink-0">✅</span>
+                                <div>
+                                    <h4 class="text-xl font-bold text-blue-700 mb-2">The American TV Series Sex and the City</h4>
+                                    <p class="text-gray-700">Learn everyday English expressions and culture through a popular American TV series</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-3xl flex-shrink-0">✅</span>
+                                <div>
+                                    <h4 class="text-xl font-bold text-blue-700 mb-2">KPop Demon Hunters</h4>
+                                    <p class="text-gray-700">Learn English expressions related to K-POP and entertainment</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 text-center p-6 bg-white rounded-xl">
+                        <h4 class="text-2xl font-bold mb-4 section-title">Start Right Now!</h4>
+                        <p class="text-lg text-gray-700 mb-6"> Experience English learning on a whole different level with WAV lossless audio </p>
+                        <div class="flex flex-col sm:flex-row justify-center gap-4">
+                            <a href="https://k-beauty-english.app/" target="_blank" rel="noopener noreferrer" class="inline-block bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-blue-700 hover:to-purple-700 transition-all transform hover:scale-105 shadow-2xl"> 🌐 Go to Web Version </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Choice Section -->
+            <section id="choice" class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 3. Our Promise: A 'Lossless (WAV)' Declaration for Learners </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> We live in an era when 'lossless' is becoming the standard even for listening to music. We cannot provide 'learning' content that will change a person's life in a lossy format from 30 years ago. This is <span class="font-bold">why broadcaster Bae Chul-soo criticized MP3s, saying "MP3 music is like garbage"</span>, and why Producer Nam Woo-sun made the comparison to 'Hanwoo beef tenderloin.' </p>
+
+                <div class="glass-card max-w-3xl mx-auto border-t-4 border-blue-700">
+                    <h3 class="text-2xl font-bold mb-4 text-center section-title">Why 'Daechung English' Insists on WAV</h3>
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex items-start">
+                            <span class="text-3xl mr-4">🚀</span>
+                            <div>
+                                <strong class="text-blue-700">Maximized learning efficiency:</strong> During 'speed listening' training, it delivers <span class="font-bold">clear sound even at 3x to 4x</span>, accurately imprinting English circuits in the brain. </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-3xl mr-4">🧠</span>
+                            <div>
+                                <strong class="text-blue-700">Reduced brain fatigue:</strong> By delivering all the information in the original (including high frequencies), it <span class="font-bold">reduces auditory fatigue and stress</span> during long study sessions. </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-3xl mr-4">🏆</span>
+                            <div>
+                                <strong class="text-blue-700">Meeting expert standards:</strong> Using the 'lossless' format recognized by expert groups such as Apple and Melon, we provide <span class="font-bold">educational content of the highest quality</span>. </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+            <!-- Evidence Section -->
+            <section id="evidence" class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 4. MBC and KBS Documentaries:<br> "MP3 Is Not Good for the Body" </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> In 2006, MBC and KBS broadcast shocking experimental results. They were a warning that 'processed digital MP3 sound' could go beyond a simple matter of sound quality and directly affect our bodies. </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                    <!-- KBS 스펀지 -->
+                    <div class="glass-card">
+                        <div class="image-card">
+                            <img src="/asset/kbs-sponge.png" alt="KBS Sponge MP3 experiment" loading="lazy" class="w-full h-auto object-contain">
+                        </div>
+                        <p class="text-center text-gray-700 font-semibold mt-2">10 minutes of MP3 listening affects the nerves</p>
+                        <div class="image-card mt-4">
+                            <img src="/asset/jang-dongmin-sponge.png" alt="Jang Dong-min in the Sponge MP3 muscle strength test" loading="lazy" class="w-full h-auto object-contain">
+                        </div>
+                        <p class="text-center text-gray-700 font-semibold mt-2">Listening to MP3 for 15 minutes or more is harmful to health</p>
+                        <h3 class="text-2xl font-bold mb-3 mt-4 text-red-600">KBS 'Sponge' (2006)</h3>
+                        <p class="text-lg"> The program broadcast a phenomenon in which subjects who listened to MP3 for 10 minutes or more showed <span class="warning-text">a noticeable decline in muscle strength</span>. </p>
+                    </div>
+
+                    <!-- MBC 생명의 소리 -->
+                    <div class="glass-card">
+                        <div class="image-card">
+                            <img src="/asset/mbc-reactionspeed.png" alt="MBC Sound of Life reaction speed experiment" loading="lazy" class="w-full h-auto object-contain">
+                        </div>
+                        <p class="text-center text-gray-700 font-semibold mt-2">Reaction speed slowed significantly, by 0.1 seconds</p>
+                        <div class="image-card mt-4">
+                            <img src="/asset/mbc-mp3-muscle.png" alt="MBC Sound of Life muscle strength test" loading="lazy" class="w-full h-auto object-contain">
+                        </div>
+                        <p class="text-center text-gray-700 font-semibold mt-2">Muscle activation down 30-40%</p>
+                        <h3 class="text-2xl font-bold mb-3 mt-4 text-red-600">MBC 'Sound of Life' Analog</h3>
+                        <p class="text-lg mb-4"> The program observed that when listening to MP3, <span class="warning-text">reactions were a full 0.1 seconds slower</span> and muscle strength declined, and also that <span class="warning-text">growth was inhibited in plants</span> exposed to MP3. </p>
+                    </div>
+                </div>
+
+                <!-- 근력 테스트 차트 -->
+                <div class="glass-card">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">Muscle Strength Test Comparison (Based on MBC Experiment)</h3>
+                    <div class="chart-container">
+                        <canvas id="muscleChart"></canvas>
+                    </div>
+                    <p class="mt-4 text-center text-lg"> Whereas 100% of muscle strength was maintained when listening to LP (analog) audio, muscle strength tended to <span class="warning-text">decrease by about 30-40%</span> when listening to MP3 (digital) audio. </p>
+                </div>
+
+                <!-- YouTube 영상 추가 -->
+                <div class="glass-card mt-8">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">📺 MBC Documentary: Sound of Life (Analog), Part 1</h3>
+                    <div class="video-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/CtgjPG11eII"
+                            title="MBC Documentary: Sound of Life (Analog)"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                    <p class="text-center text-gray-600 mt-4"> 'Sound of Life (Analog), Part 1: The Warning of Digital Music,' which raised the "MP3 is harmful" theory and achieved the legendary feat of winning four awards </p>
+
+                    <!-- 식물 실험 이미지 -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                        <div>
+                            <div class="image-card">
+                                <img src="/asset/mbc-mp3-plant.png" alt="MBC Sound of Life MP3 plant experiment" loading="lazy" class="w-full h-auto rounded-lg">
+                            </div>
+                            <p class="text-center text-gray-700 font-semibold mt-1">MBC: Plant growth slowed by MP3</p>
+                        </div>
+                        <div>
+                            <div class="image-card">
+                                <img src="/asset/mbc-plant-hormone.png" alt="MBC Sound of Life plant hormone experiment" loading="lazy" class="w-full h-auto rounded-lg">
+                            </div>
+                            <p class="text-center text-gray-700 font-semibold mt-1">MBC: Decline in plant growth hormones</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Prenatal Test Section -->
+            <section id="prenatal" class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 5. Even Fetuses Sense the Difference in Sound Quality </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> Beyond simple listening enjoyment, our bodies respond sensitively to differences in sound. The results of the taegyo (Korean prenatal education) experiment on MBC's 'Sound of Life' show that analog and digital audio can have opposite effects on fetal responses. </p>
+
+                <div class="glass-card">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">Comparison of Responses in the Taegyo (Korean Prenatal Education) Experiment</h3>
+                    <div class="chart-container">
+                        <canvas id="prenatalChart"></canvas>
+                    </div>
+                    <p class="mt-6 text-center text-lg"> When analog traditional Korean music or sounds of nature were played, fetuses showed <span class="safe-text">stable responses</span>, whereas when listening to MP3 audio, cases of <span class="warning-text">stress responses</span> were observed. </p>
+
+                    <!-- 태교 관련 추가 이미지 -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+                        <div>
+                            <div class="image-card">
+                                <img src="/asset/mbc-mp3-hate-baby.png" alt="MBC: Fetal rejection response to MP3" loading="lazy" class="w-full h-auto rounded-lg">
+                            </div>
+                            <p class="text-center text-gray-700 font-semibold mt-3">Fetus that dislikes MP3 music</p>
+                        </div>
+                        <div>
+                            <div class="image-card">
+                                <img src="/asset/no-cd-in-music-class.png" alt="CDs banned in music classes" loading="lazy" class="w-full h-auto rounded-lg">
+                            </div>
+                            <p class="text-center text-gray-700 font-semibold mt-3">Australian elementary school bans CDs in music classes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 태교 실험 YouTube 영상 추가 -->
+                <div class="glass-card mt-8">
+                    <h3 class="text-2xl font-bold text-center mb-6 section-title">📺 Sound of Life, Part 2: The Mystery of Analog</h3>
+                    <div class="video-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/HWqsFwWlW-4"
+                            title="MBC Documentary: Sound of Life, Part 2: The Mystery of Analog"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                    <p class="text-center text-gray-600 mt-4"> MBC 'Sound of Life (Analog), Part 2' - Experiment on the correlation between taegyo (Korean prenatal education) and sound quality </p>
+                </div>
+            </section>
+
+            <!-- Sisain Article Section -->
+            <section class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 6. "Why Did Jobs Listen to LPs?" </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> In 2012, SisaIN magazine, through a column by Producer Nam Woo-sun, shed light on the controversy over MP3 harm and the reason Apple founder Steve Jobs preferred LPs. </p>
+
+                <div class="glass-card bg-gradient-to-br from-blue-50 to-purple-50">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="text-5xl">📰</div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-blue-700">SisaIN Magazine Feature</h3>
+                            <p class="text-gray-600">"Why Did Steve Jobs Listen to LPs?" (2012)</p>
+                            <p class="text-sm text-gray-500 mt-1">Author: Nam Woo-sun (Daegu MBC producer, director of 'Sound of Life')</p>
+                            <a href="https://www.sisain.co.kr/news/articleView.html?idxno=13440" target="_blank" rel="noopener noreferrer" class="inline-block mt-2 text-sm text-blue-600 hover:text-blue-800 hover:underline"> 📄 Read Original Article → </a>
+                        </div>
+                    </div>
+
+                    <!-- 모바일: 배철수 이미지 (기사원문보기 아래 표시) -->
+                    <div class="md:hidden mb-6">
+                        <div class="image-card">
+                            <img src="/asset/baecheolsoo.jpg" alt="Music critic Bae Chul-soo" loading="lazy" class="w-full h-auto rounded-lg">
+                        </div>
+                        <p class="text-center text-gray-700 font-semibold mt-3">Broadcaster Bae Chul-soo: "MP3 is music that is like garbage"</p>
+                    </div>
+
+                    <!-- 배철수 이미지 + 주요 내용 -->
+                    <div class="bg-white p-6 rounded-xl mb-6 flex flex-col md:flex-row gap-6">
+                        <!-- 좌측: 이미지 (PC 버전에서만 표시) -->
+                        <div class="hidden md:block md:w-2/5 flex-shrink-0">
+                            <div class="image-card sticky top-24">
+                                <img src="/asset/baecheolsoo.jpg" alt="Music critic Bae Chul-soo" loading="lazy" class="w-full h-auto rounded-lg">
+                            </div>
+                            <p class="text-center text-gray-700 font-semibold mt-3 text-sm">Broadcaster Bae Chul-soo: "MP3 is music that is like garbage"</p>
+                        </div>
+
+                        <!-- 우측: 주요 내용 -->
+                        <div class="flex-1">
+                            <h4 class="text-xl font-bold mb-4 text-blue-700">Key Points</h4>
+
+                            <div class="space-y-4">
+                                <div class="flex items-start gap-3">
+                                    <span class="text-2xl">🎙️</span>
+                                    <div>
+                                        <h5 class="font-bold text-gray-800 mb-1">Broadcaster Bae Chul-soo's Pointed Criticism</h5>
+                                        <p class="text-gray-700"> Bae Chul-soo, a radio DJ and music critic, bluntly criticized MP3 as <span class="font-bold text-red-600">"music that is like garbage"</span>. This speaks for the shared concern among music experts about the low sound quality of MP3. </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <span class="text-2xl">🌱</span>
+                                    <div>
+                                        <h5 class="font-bold text-gray-800 mb-1">Plant Growth Experiment</h5>
+                                        <p class="text-gray-700"> In the MBC documentary, MP3 audio <span class="warning-text">inhibited plant growth</span>, and a phenomenon was observed in which plants perceived it as a threat and bloomed abnormally early. </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <span class="text-2xl">💪</span>
+                                    <div>
+                                        <h5 class="font-bold text-gray-800 mb-1">Muscle Strength Decline Experiment</h5>
+                                        <p class="text-gray-700"> In 2006, KBS's 'Sponge' broadcast experimental results showing that <span class="warning-text">muscle strength weakens after listening for 10 minutes or more</span> to MP3 on a mobile phone. </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <span class="text-2xl">🎧</span>
+                                    <div>
+                                        <h5 class="font-bold text-gray-800 mb-1">Steve Jobs's Choice</h5>
+                                        <p class="text-gray-700"> Ironically, Steve Jobs, who ushered in the MP3 era with the iPod, personally <span class="font-bold text-blue-700">preferred analog LP records</span>. This was because he knew the limitations of digital audio better than anyone. </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <blockquote class="bg-white mt-6">
+                        <p class="text-lg mb-4"> "Despite the impact of these programs, MP3 spread rapidly throughout society. However, <strong class="text-blue-700">the fundamental problem of sound quality</strong> still remains." </p>
+                        <cite class="block text-right font-bold text-gray-700 mt-4"> - Nam Woo-sun, SisaIN Magazine (2012) </cite>
+                    </blockquote>
+
+                    <div class="mt-6 p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded">
+                        <p class="text-gray-800">
+                            <span class="font-bold text-yellow-700">💡 Key Message:</span> This is a warning that MP3, which sacrificed sound quality for convenience, can go beyond a simple 'listening issue' and affect our bodies and minds. </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- What Was Lost Section -->
+            <section class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title"> 7. The Secret of Lossy Compression </h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8"> MP3 uses 'lossy compression' to reduce file size. In this process, from the vast frequency range contained in the original sound (WAV, LP), <span class="font-bold text-red-600">large amounts of data in the high frequency range are deleted</span>, especially those frequencies considered 'difficult to hear' for humans. </p>
+
+                <div class="glass-card">
+                    <h3 class="text-2xl font-bold text-center mb-8 section-title">Analog Original Sound vs MP3 Compressed Audio</h3>
+                    <div class="flex flex-col md:flex-row justify-around items-center gap-8">
+                        <div class="w-full md:w-2/5 p-6 rounded-2xl bg-gradient-to-br from-green-400 to-blue-500 text-white shadow-2xl transform hover:scale-105 transition-transform">
+                            <h4 class="text-2xl font-bold mb-3">✅ WAV / LP (Lossless)</h4>
+                            <p class="mb-4 text-lg">Contains rich high frequencies</p>
+                            <div class="text-sm font-mono mt-2 p-4 bg-white bg-opacity-20 rounded-lg"> [Low frequency]...[Mid frequency]...<span class="font-bold text-yellow-300">[High frequency]</span>...<span class="font-bold text-yellow-300">[Ultra-high frequency]</span>
+                            </div>
+                        </div>
+
+                        <div class="text-6xl font-bold text-red-500 my-4 md:my-0">➡️✂️</div>
+
+                        <div class="w-full md:w-2/5 p-6 rounded-2xl bg-gradient-to-br from-red-500 to-pink-500 text-white shadow-2xl transform hover:scale-105 transition-transform">
+                            <h4 class="text-2xl font-bold mb-3">❌ MP3 (Lossy)</h4>
+                            <p class="mb-4 text-lg">Most high frequencies deleted</p>
+                            <div class="text-sm font-mono mt-2 p-4 bg-white bg-opacity-20 rounded-lg"> [Low frequency]...[Mid frequency]...<span class="line-through opacity-50">[High frequency]</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 p-6 bg-gradient-to-r from-purple-50 to-pink-50 rounded-xl">
+                        <p class="text-lg text-gray-800 text-center leading-relaxed">The problem is that this "deleted" high-frequency range is not mere noise.<br> According to an MBC documentary, research is under way in the United States that uses the high-frequency sounds in Mozart's music to <span class="font-bold text-purple-700">treat mental illness and help activate the brain</span>. </p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Market Section -->
+            <section class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-center mb-6 section-title">8. Why Are Apple and Melon Going "Lossless"?</h2>
+                <p class="text-lg text-center max-w-3xl mx-auto mb-8">The leaders of the music industry, which handles "sound" with the greatest sensitivity (Apple, Melon, Genie), are already abandoning MP3 and switching their services to "lossless audio (FLAC)". This is evidence that the industry itself acknowledges the limitations of MP3.</p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
+                    <div class="platform-badge text-center">
+                        <h3 class="text-2xl font-bold mb-2">Apple Music</h3>
+                        <p class="text-lg safe-text">ALAC<br>"Lossless compressed audio"</p>
+                    </div>
+                    <div class="platform-badge text-center">
+                        <h3 class="text-2xl font-bold mb-2">Melon</h3>
+                        <p class="text-lg safe-text">FLAC<br>"Lossless compressed audio"</p>
+                    </div>
+                    <div class="platform-badge text-center">
+                        <h3 class="text-2xl font-bold mb-2">Genie</h3>
+                        <p class="text-lg safe-text">FLAC<br>"Lossless compressed audio"</p>
+                    </div>
+                </div>
+
+                <div class="glass-card bg-gradient-to-r from-blue-50 to-purple-50">
+                    <h3 class="text-3xl font-bold mb-4 text-center section-title">The LP Revival</h3>
+                    <div class="flex flex-col md:flex-row items-center gap-6">
+                        <div class="image-card w-full md:w-1/2">
+                            <img src="/asset/lp-cd.jpg" alt="LP Sales Overtake CD Sales" loading="lazy" class="w-full h-auto rounded-lg">
+                        </div>
+                        <div class="flex-1 text-center md:text-left">
+                            <p class="text-lg leading-relaxed">In 2020, for the first time in 34 years, <span class="font-bold text-blue-700">LP sales overtook CD sales</span> in the United States. This proves that the public's nostalgia for high-quality analog sound is not just a passing fad.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Earlybird Event Section -->
+            <section id="earlybird" class="mb-8 md:mb-12 px-4 md:px-0">
+                <h2 class="text-2xl md:text-3xl lg:text-5xl font-black text-center mb-4 md:mb-6 section-title">🎁 Early Bird Special Event: <br>Exclusive Bonus for Buyers of 3 or More Books at Kyobo Book Centre</h2>
+                <p class="text-base md:text-lg text-center max-w-3xl mx-auto mb-6 md:mb-8 px-2">The first <span class="font-bold text-red-600">100 people</span> to purchase Daechung English at Kyobo Book Centre will receive the <span class="font-bold text-blue-700">original WAV speed listening videos that unlock your ears for English more than twice as fast</span>!</p>
+
+                <div class="mb-6 md:mb-8">
+                    <!-- 이벤트 안내 -->
+                    <div class="glass-card bg-gradient-to-br from-yellow-50 to-orange-50 max-w-4xl mx-auto">
+                        <div class="text-center mb-4 md:mb-6">
+                            <div class="text-4xl md:text-6xl mb-3 md:mb-4">🎯</div>
+                            <h3 class="text-xl md:text-2xl font-bold section-title mb-3 md:mb-4 px-4">Early Bird Benefits</h3>
+                        </div>
+                        <ul class="space-y-3 md:space-y-4 text-base md:text-lg px-2">
+                            <li class="flex items-start">
+                                <span class="text-2xl md:text-3xl mr-3 md:mr-4 flex-shrink-0">✅</span>
+                                <div>
+                                    <strong class="text-blue-700 text-base md:text-lg">Original WAV lossless speed listening files</strong><br>
+                                    <span class="text-gray-600 text-sm md:text-base">Speed listening study files made with high-quality lossless audio</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-2xl md:text-3xl mr-3 md:mr-4 flex-shrink-0">⚡</span>
+                                <div>
+                                    <strong class="text-blue-700 text-base md:text-lg">Audio optimized for 2x–4x playback speed</strong><br>
+                                    <span class="text-gray-600 text-sm md:text-base">Clear learning results even at high playback speed</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-2xl md:text-3xl mr-3 md:mr-4 flex-shrink-0">🎧</span>
+                                <div>
+                                    <strong class="text-blue-700 text-base md:text-lg">Minimized listening fatigue</strong><br>
+                                    <span class="text-gray-600 text-sm md:text-base">High-quality audio that stays comfortable even during long study sessions</span>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="mt-4 md:mt-6 p-3 md:p-4 bg-white rounded-lg">
+                            <h3 id="round-display" class="text-lg md:text-xl font-bold text-center mb-2 text-blue-600">Early Bird</h3>
+                            <p class="text-xs md:text-sm text-gray-600 mt-1 md:mt-2 text-center">Limited to the first 100 people!</p>
+                        </div>
+                    </div>
+
+                    <!-- 최근 신청자 슬라이드 -->
+                    <div class="glass-card max-w-4xl mx-auto mt-6">
+                        <h3 class="text-xl md:text-2xl font-bold section-title mb-4 md:mb-6 text-center px-4">🎊 Recent Applicants</h3>
+                        <div class="relative overflow-hidden px-2 md:px-0">
+                            <!-- 슬라이드 컨테이너 -->
+                            <div id="recent-applicants-slider" class="flex transition-transform duration-500 ease-in-out">
+                                <!-- 동적으로 채워짐 -->
+                            </div>
+                            <!-- 좌우 화살표 버튼 -->
+                            <button id="prev-btn" class="absolute left-0 md:left-2 top-1/2 -translate-y-1/2 bg-white bg-opacity-80 hover:bg-opacity-100 rounded-full p-1.5 md:p-2 shadow-lg z-10 transition-all">
+                                <svg class="w-5 h-5 md:w-6 md:h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                                </svg>
+                            </button>
+                            <button id="next-btn" class="absolute right-0 md:right-2 top-1/2 -translate-y-1/2 bg-white bg-opacity-80 hover:bg-opacity-100 rounded-full p-1.5 md:p-2 shadow-lg z-10 transition-all">
+                                <svg class="w-5 h-5 md:w-6 md:h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <!-- 인디케이터 -->
+                        <div id="slider-indicators" class="flex justify-center gap-1.5 md:gap-2 mt-3 md:mt-4">
+                            <!-- 동적으로 채워짐 -->
+                        </div>
+                        <p class="text-center text-xs md:text-sm text-gray-500 mt-3 md:mt-4 px-4">💡 To protect personal information, only the last character of each name is shown</p>
+                    </div>
+
+                    <!-- 신청 폼 -->
+                    <div class="glass-card max-w-4xl mx-auto">
+                        <h3 class="text-xl md:text-2xl font-bold section-title mb-4 md:mb-6 text-center px-4">📝 Apply Now</h3>
+
+                        <form id="earlybird-form" class="space-y-4">
+                            <!-- 영수증 업로드 -->
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">📷 Purchase Receipt <span class="text-red-600">*</span>
+                                </label>
+                                <input type="file" id="receipt" accept="image/*,application/pdf" required
+                                    class="w-full p-3 border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none">
+                                <p class="text-sm text-gray-500 mt-1">Photo of your Kyobo Book Centre receipt (JPG, PNG, PDF)</p>
+                            </div>
+
+                            <!-- 이름 -->
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">Name <span class="text-red-600">*</span>
+                                </label>
+                                <input type="text" id="name" required
+                                    class="w-full p-3 border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none"
+                                    placeholder="Hong Gil-dong">
+                            </div>
+
+                            <!-- 이메일 -->
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">Email <span class="text-red-600">*</span>
+                                </label>
+                                <input type="email" id="email" required
+                                    class="w-full p-3 border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none"
+                                    placeholder="example@email.com">
+                                <p class="text-sm text-gray-500 mt-1">Email address to receive the speed listening files</p>
+                            </div>
+
+                            <!-- 전화번호 -->
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">Phone Number <span class="text-red-600">*</span>
+                                </label>
+                                <input type="tel" id="phone" required
+                                    class="w-full p-3 border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none"
+                                    placeholder="010-1234-5678">
+                            </div>
+
+                            <!-- 영어 학습 목표 -->
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">English Learning Goals <span class="text-gray-500 text-sm">(select all that apply)</span>
+                                </label>
+                                <div class="space-y-2">
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="goals" value="회화" class="mr-2">
+                                        <span>Master everyday conversation</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="goals" value="비즈니스" class="mr-2">
+                                        <span>Business English</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="goals" value="듣기" class="mr-2">
+                                        <span>Improve English listening</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="goals" value="시험" class="mr-2">
+                                        <span>Prepare for TOEIC/TOEFL and other tests</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="goals" value="유학" class="mr-2">
+                                        <span>Prepare to study abroad/emigrate</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="goals" value="취미" class="mr-2">
+                                        <span>Hobby/self-improvement</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- 연령대 -->
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">Age Group <span class="text-gray-500 text-sm">(select all that apply)</span>
+                                </label>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="age" value="10대" class="mr-2">
+                                        <span>Teens</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="age" value="20대" class="mr-2">
+                                        <span>20s</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="age" value="30대" class="mr-2">
+                                        <span>30s</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="age" value="40대" class="mr-2">
+                                        <span>40s</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="age" value="50대" class="mr-2">
+                                        <span>50s</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" name="age" value="60대 이상" class="mr-2">
+                                        <span>60 and over</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- 제출 버튼 -->
+                            <button type="submit" id="submit-btn"
+                                class="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-4 px-6 rounded-lg font-bold text-lg hover:from-blue-700 hover:to-purple-700 transition-all transform hover:scale-105 shadow-lg">🎁 Enter the Event</button>
+
+                            <!-- 로딩 및 결과 메시지 -->
+                            <div id="form-message" class="hidden text-center p-4 rounded-lg"></div>
+                        </form>
+                    </div>
+                </div>
+
+            </section>
+
+    <footer class="text-center p-6 bg-gray-800 text-gray-300">
+        <p class="text-sm">This content is based on MBC and KBS broadcasts and was produced to share our educational beliefs.</p>
+        <p class="text-sm mt-2">© 2025 Daechung English. All rights reserved.</p>
+    </footer>
+
+    <!-- Charts Script -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const colors = {
+                red: '#E53E3E',
+                green: '#38A169',
+                blue: '#005A9C',
+                darkBlue: '#1a202c'
+            };
+
+            const defaultChartOptions = {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        labels: {
+                            color: colors.darkBlue,
+                            font: {
+                                size: 16,
+                                family: "'Noto Sans KR', sans-serif",
+                                weight: '700'
+                            }
+                        }
+                    },
+                    tooltip: {
+                        bodyFont: {
+                            family: "'Noto Sans KR', sans-serif"
+                        },
+                        titleFont: {
+                            family: "'Noto Sans KR', sans-serif"
+                        }
+                    }
+                }
+            };
+
+            // 근력 테스트 차트
+            const ctxMuscle = document.getElementById('muscleChart').getContext('2d');
+            new Chart(ctxMuscle, {
+                type: 'bar',
+                data: {
+                    labels: ["LP (Analog)", "MP3 (Digital)"],
+                    datasets: [{
+                        label: "Muscle Strength Retention (%)",
+                        data: [100, 65],
+                        backgroundColor: [colors.green, colors.red],
+                        borderColor: [colors.green, colors.red],
+                        borderWidth: 2,
+                        borderRadius: 8
+                    }]
+                },
+                options: {
+                    ...defaultChartOptions,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 110,
+                            ticks: {
+                                color: colors.darkBlue,
+                                font: {
+                                    family: "'Noto Sans KR', sans-serif"
+                                },
+                                callback: function(value) {
+                                    return value + '%';
+                                }
+                            }
+                        },
+                        x: {
+                            ticks: {
+                                color: colors.darkBlue,
+                                font: {
+                                    family: "'Noto Sans KR', sans-serif",
+                                    size: 14
+                                }
+                            }
+                        }
+                    },
+                    plugins: {
+                        ...defaultChartOptions.plugins,
+                        legend: {
+                            display: false
+                        }
+                    }
+                }
+            });
+
+            // 태교 실험 차트
+            const ctxPrenatal = document.getElementById('prenatalChart').getContext('2d');
+            new Chart(ctxPrenatal, {
+                type: 'doughnut',
+                data: {
+                    labels: ["Fetal Calm (Analog/Natural Sounds)", "Fetal Stress Response (MP3)"],
+                    datasets: [{
+                        data: [80, 20],
+                        backgroundColor: [
+                            'rgba(56, 161, 105, 0.8)',
+                            'rgba(229, 62, 62, 0.8)'
+                        ],
+                        borderColor: [
+                            'rgba(56, 161, 105, 1)',
+                            'rgba(229, 62, 62, 1)'
+                        ],
+                        borderWidth: 3,
+                        hoverOffset: 8
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                color: colors.darkBlue,
+                                font: {
+                                    size: 14,
+                                    family: "'Noto Sans KR', sans-serif",
+                                    weight: '600'
+                                },
+                                padding: 20
+                            }
+                        },
+                        tooltip: {
+                            backgroundColor: 'rgba(0, 0, 0, 0.8)',
+                            padding: 12,
+                            bodyFont: {
+                                family: "'Noto Sans KR', sans-serif",
+                                size: 14
+                            },
+                            titleFont: {
+                                family: "'Noto Sans KR', sans-serif",
+                                size: 16
+                            },
+                            callbacks: {
+                                label: function(context) {
+                                    return context.label + ': ' + context.parsed + '%';
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            // 속청 비교 차트
+            const ctxSpeed = document.getElementById('speedChart').getContext('2d');
+            new Chart(ctxSpeed, {
+                type: 'bar',
+                data: {
+                    labels: ["2x", "3x", "4x"],
+                    datasets: [
+                        {
+                            label: "MP3 Clarity (Recognition Rate)",
+                            data: [80, 50, 20],
+                            backgroundColor: colors.red,
+                            borderRadius: 8
+                        },
+                        {
+                            label: "PCM/WAV Clarity (Recognition Rate)",
+                            data: [100, 95, 85],
+                            backgroundColor: colors.green,
+                            borderRadius: 8
+                        }
+                    ]
+                },
+                options: {
+                    ...defaultChartOptions,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 110,
+                            ticks: {
+                                color: colors.darkBlue,
+                                font: {
+                                    family: "'Noto Sans KR', sans-serif"
+                                },
+                                callback: function(value) {
+                                    return value + '%';
+                                }
+                            }
+                        },
+                        x: {
+                            ticks: {
+                                color: colors.darkBlue,
+                                font: {
+                                    family: "'Noto Sans KR', sans-serif",
+                                    size: 14
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            // 스크롤 애니메이션
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.glass-card').forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = 'all 0.6s ease-out';
+                observer.observe(card);
+            });
+        });
+    </script>
+
+    <!-- Hero GIF → YouTube 수동 재생 스크립트 -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const heroGif = document.getElementById('hero-gif');
+            const heroYoutube = document.getElementById('hero-youtube');
+            const heroMediaContainer = document.getElementById('hero-media-container');
+            const playOverlay = document.getElementById('play-overlay');
+            const iframe = document.getElementById('hero-youtube-iframe');
+            
+            let hasTransitioned = false;
+            let isPlaying = false;
+
+            // GIF 재생 완료 시간
+            const GIF_DURATION = 8000; // 8초
+
+            // GIF 1회 재생 완료 후 YouTube 썸네일로 전환
+            setTimeout(() => {
+                if (!hasTransitioned) {
+                    console.log('✅ GIF 재생 완료 → YouTube 썸네일 표시');
+                    showYouTubeThumbnail();
+                }
+            }, GIF_DURATION);
+
+            // YouTube 썸네일 표시 (재생 안함)
+            function showYouTubeThumbnail() {
+                if (hasTransitioned) return;
+
+                hasTransitioned = true;
+
+                // GIF 숨기기
+                if (heroGif) {
+                    heroGif.style.display = 'none';
+                }
+
+                // YouTube 표시 (iframe은 비어있음, 버튼만 표시)
+                if (heroYoutube) {
+                    heroYoutube.style.display = 'block';
+                    // 썸네일 배경 설정 (선택사항)
+                    heroYoutube.style.background = `url('https://img.youtube.com/vi/6xhwSSWzceQ/maxresdefault.jpg') center/cover`;
+                }
+                
+                console.log('🖼️ YouTube 썸네일 표시, 버튼 대기 중');
+            }
+
+            // 재생 버튼 클릭 이벤트
+            if (playOverlay) {
+                // 호버 효과
+                playOverlay.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translate(-50%, -50%) scale(1.05)';
+                    this.style.background = 'rgba(255, 59, 48, 1)';
+                });
+                
+                playOverlay.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translate(-50%, -50%) scale(1)';
+                    this.style.background = 'rgba(255, 59, 48, 0.95)';
+                });
+                
+                // 클릭 시 YouTube 재생
+                playOverlay.addEventListener('click', function() {
+                    if (!isPlaying && iframe) {
+                        isPlaying = true;
+                        
+                        console.log('🔊 사용자 클릭 → YouTube 재생 시작');
+                        
+                        // YouTube 재생 (소리 켜짐)
+                        const videoId = '6xhwSSWzceQ';
+                        iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=0&rel=0&enablejsapi=1&controls=1`;
+                        
+                        // 버튼 페이드아웃
+                        this.style.opacity = '0';
+                        setTimeout(() => {
+                            this.style.display = 'none';
+                        }, 300);
+                        
+                        // 썸네일 배경 제거
+                        heroYoutube.style.background = 'none';
+                    }
+                });
+            }
+
+            // GIF 클릭 시 즉시 YouTube 썸네일로 전환
+            if (heroMediaContainer) {
+                heroMediaContainer.addEventListener('click', () => {
+                    if (heroGif && heroGif.style.display !== 'none') {
+                        console.log('👆 GIF 클릭 → YouTube 썸네일로 즉시 전환');
+                        showYouTubeThumbnail();
+                    }
+                });
+            }
+
+            console.log('🎬 Hero GIF → YouTube 수동 재생 스크립트 초기화 완료');
+            console.log('⏱️ GIF 재생 시간:', GIF_DURATION / 1000, '초');
+        });
+    </script>
+
+    <!-- Firebase 및 Earlybird 스크립트 -->
+    <script src="/js/firebase-config.js"></script>
+    <script src="/en/js/earlybird-form.js"></script>
+    <script src="/js/visitor-tracker.js"></script>
+    <a href="/" data-lang-switch style="position:fixed;left:12px;bottom:12px;z-index:2147483000;background:#111827;color:#fff;font:600 13px/1 system-ui,sans-serif;padding:10px 14px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.3);text-decoration:none">한국어</a>
+</body>
+</html>
